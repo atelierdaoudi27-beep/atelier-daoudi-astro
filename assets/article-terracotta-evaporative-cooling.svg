@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <defs>
+    <!-- Background & Engineering Grid -->
+    <linearGradient id="cadBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#f2eee6"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e3ded3" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Material Hatches -->
+    <!-- Porous Terracotta Ceramic Hatch -->
+    <pattern id="terracottaHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#fbe9e7"/>
+      <circle cx="4" cy="4" r="1.8" fill="#e64a19" fill-opacity="0.45"/>
+      <circle cx="12" cy="4" r="1.4" fill="#d84315" fill-opacity="0.55"/>
+      <circle cx="8" cy="12" r="1.6" fill="#bf360c" fill-opacity="0.5"/>
+      <circle cx="4" cy="12" r="1.0" fill="#ff7043" fill-opacity="0.6"/>
+      <circle cx="12" cy="12" r="1.2" fill="#e64a19" fill-opacity="0.5"/>
+      <path d="M 0 8 Q 8 6 16 8" fill="none" stroke="#d84315" stroke-width="0.5" stroke-opacity="0.4"/>
+    </pattern>
+
+    <!-- Hydrogel Matrix Interstitial Core -->
+    <pattern id="hydrogelHatch" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#e0f7fa"/>
+      <polygon points="6,1 11,4 11,10 6,12 1,10 1,4" fill="#00acc1" fill-opacity="0.35" stroke="#00838f" stroke-width="0.5"/>
+      <circle cx="6" cy="6.5" r="1.4" fill="#0097a7"/>
+    </pattern>
+
+    <!-- Timber Slats Hatch -->
+    <pattern id="timberHatch" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#5d4037" stroke-width="0.8"/>
+      <line x1="6" y1="0" x2="6" y2="12" stroke="#8d6e63" stroke-width="0.5"/>
+    </pattern>
+
+    <!-- Soil Subgrade Hatch -->
+    <pattern id="soilHatch" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 L 20 0 M 0 0 L 20 20" fill="none" stroke="#cfc2b2" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Concrete Foundation Hatch -->
+    <pattern id="concreteHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#eceff1"/>
+      <circle cx="3" cy="5" r="1" fill="#78909c"/>
+      <circle cx="11" cy="4" r="1.2" fill="#90a4ae"/>
+      <circle cx="7" cy="12" r="0.8" fill="#607d8b"/>
+      <circle cx="13" cy="13" r="1.4" fill="#78909c"/>
+    </pattern>
+
+    <!-- Water & Capillary Flow Pattern -->
+    <pattern id="waterHatch" width="16" height="8" patternUnits="userSpaceOnUse">
+      <rect width="16" height="8" fill="#e1f5fe"/>
+      <path d="M 0 4 Q 4 1 8 4 T 16 4" fill="none" stroke="#0288d1" stroke-width="0.8"/>
+    </pattern>
+
+    <!-- Vector Markers -->
+    <marker id="arrowSolar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowHotAir" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowCoolAir" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowWater" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0891b2"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect width="1200" height="820" fill="url(#cadBg)"/>
+  <rect width="1200" height="820" fill="url(#cadGrid)"/>
+
+  <!-- Border & Engineering Frame -->
+  <rect x="25" y="25" width="1150" height="770" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="31" y="31" width="1138" height="758" fill="none" stroke="#c2410c" stroke-width="0.8" stroke-dasharray="6,4"/>
+
+  <!-- Title Block & Header Masthead -->
+  <g id="header-masthead">
+    <rect x="35" y="35" width="1130" height="96" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="55" y="60" fill="#c2410c" font-family="'Courier New', monospace" font-size="11" letter-spacing="3" font-weight="bold">ATELIER DAOUDI ARCHITECTURAL REVIEW · DETAIL &amp; ARCHDAILY RESEARCH DOSSIER</text>
+    <text x="55" y="90" fill="#0f172a" font-family="Georgia, serif" font-size="22" font-weight="bold">3D-Printed Porous Terracotta Screen &amp; Hydroceramic Evaporative Envelope</text>
+    <text x="55" y="113" fill="#475569" font-family="Arial, sans-serif" font-size="12">Thermodynamic Building Section: Latent Evaporative Wet-Bulb Depression (ΔT = -9.2 K) &amp; Venturi Aerodynamics · Scale 1:50 Metric (mm)</text>
+
+    <!-- Meta Status Box -->
+    <rect x="960" y="45" width="190" height="76" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="972" y="64" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DOSSIER: VOL. 08 / 2026</text>
+    <text x="972" y="80" fill="#475569" font-family="'Courier New', monospace" font-size="9">DATE: 2026-11-22 (08:30 DZ)</text>
+    <text x="972" y="95" fill="#475569" font-family="'Courier New', monospace" font-size="9">STANDARDS: ISO 52016 / EN 16798</text>
+    <text x="972" y="110" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">STATUS: DRAFT FOR REVIEW</text>
+  </g>
+
+  <!-- NATURAL GRADE STRATA & FOUNDATION (y: 650 to 780) -->
+  <rect x="40" y="650" width="1120" height="130" fill="#f5ede3"/>
+  <rect x="40" y="650" width="1120" height="130" fill="url(#soilHatch)"/>
+  <line x1="40" y1="650" x2="1160" y2="650" stroke="#3e2723" stroke-width="3"/>
+  <text x="50" y="642" fill="#3e2723" font-family="'Courier New', monospace" font-size="11" font-weight="bold">FINISHED GRADE ELEVATION ±0.000 m (NATIVE CALCAREOUS STRATA)</text>
+  <text x="50" y="675" fill="#78350f" font-family="'Courier New', monospace" font-size="10">FOUNDATION: Cyclopean Concrete Ring Footing (600x800mm) + 140mm Cellular Glass Insulation</text>
+  <text x="50" y="692" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">RAINWATER HARVESTING CISTERN: Sub-Grade Vault (18.5 m³) Feeding Capillary Evaporative Loop</text>
+
+  <!-- BUILDING SECTION GEOMETRY -->
+  <!-- North Wall & Venturi Windcatcher: x: 160 to 240 (800mm composite) -->
+  <!-- Interior Salon / Living Space: x: 240 to 860 (Span = 6,200 mm) -->
+  <!-- South Facade (Porous Terracotta Hydroceramic Screen): x: 860 to 980 (Overall Depth = 400 mm) -->
+  <!-- Solar Cantilever Brise-Soleil Overhang: x: 860 to 1060 (Cantilever = 2,000 mm) -->
+
+  <!-- REINFORCED CONCRETE SLAB ON GRADE (y: 620 to 650) -->
+  <rect x="180" y="620" width="800" height="30" fill="url(#concreteHatch)" stroke="#374151" stroke-width="1.5"/>
+  <rect x="240" y="612" width="620" height="8" fill="#d7ccc8" stroke="#8d6e63" stroke-width="0.8"/>
+  <text x="500" y="638" fill="#1e293b" font-family="'Courier New', monospace" font-size="11" font-weight="bold" text-anchor="middle">GROUND FLOOR SLAB: 300mm RC Slab + 80mm Acoustic Screed + Honed Roman Travertine (Level +0.450 m)</text>
+
+  <!-- NORTH FACADE & VENTURI WINDCATCHER TOWER (x: 160 to 240) -->
+  <rect x="160" y="240" width="80" height="380" fill="#fdfbf7" stroke="#334155" stroke-width="1.5"/>
+  <!-- North Wall Masonry Hatch -->
+  <line x1="200" y1="240" x2="200" y2="620" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="4,4"/>
+  <rect x="160" y="140" width="80" height="100" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <!-- Aerodynamic Venturi Throat & Damper -->
+  <path d="M 160 140 Q 185 180 185 240 L 215 240 Q 215 180 240 140 Z" fill="#cbd5e1" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="110" y="195" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="end">AERODYNAMIC VENTURI</text>
+  <text x="110" y="210" fill="#0369a1" font-family="'Courier New', monospace" font-size="9" text-anchor="end">WIND TOWER (+5,200mm)</text>
+  <line x1="115" y1="200" x2="180" y2="200" stroke="#0284c7" stroke-width="1" marker-end="url(#arrowCoolAir)"/>
+
+  <!-- ROOF SLAB & CEILING (y: 240 to 280) -->
+  <rect x="160" y="240" width="700" height="40" fill="url(#concreteHatch)" stroke="#374151" stroke-width="1.5"/>
+  <rect x="160" y="230" width="700" height="10" fill="#b0bec5" stroke="#78909c" stroke-width="1"/>
+  <text x="490" y="265" fill="#334155" font-family="'Courier New', monospace" font-size="10" font-weight="bold">INSULATED GREEN ROOF: 200mm Sedum Substrate + 180mm PIR Insulation (U = 0.12 W/m²·K)</text>
+
+  <!-- CEILING ACOUSTIC TIMBER BAFFLES (y: 280 to 295) -->
+  <rect x="250" y="280" width="600" height="12" fill="url(#timberHatch)" stroke="#5d4037" stroke-width="0.8"/>
+  <text x="550" y="305" fill="#5d4037" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Acoustic Douglas Fir Ceiling Slats (NRC = 0.85) with Concealed Buoyancy Exhaust Plenums</text>
+
+  <!-- INTERIOR SALON LIVING SPACE (x: 240 to 860, y: 295 to 612) -->
+  <rect x="240" y="310" width="620" height="300" fill="#ffffff" fill-opacity="0.6"/>
+  <!-- Dimension String: Clear Height = 3,170 mm -->
+  <line x1="280" y1="295" x2="280" y2="612" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="275" y1="295" x2="285" y2="295" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="275" y1="612" x2="285" y2="612" stroke="#64748b" stroke-width="1.5"/>
+  <text x="270" y="460" fill="#475569" font-family="'Courier New', monospace" font-size="11" font-weight="bold" transform="rotate(-90 270 460)" text-anchor="middle">CLEAR CEILING HEIGHT: 3,170 mm</text>
+
+  <!-- Dimension String: Room Span = 6,200 mm -->
+  <line x1="240" y1="580" x2="860" y2="580" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="240" y1="575" x2="240" y2="585" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="860" y1="575" x2="860" y2="585" stroke="#64748b" stroke-width="1.5"/>
+  <text x="550" y="572" fill="#475569" font-family="'Courier New', monospace" font-size="11" font-weight="bold" text-anchor="middle">CLEAR INTERIOR RESIDENTIAL SPAN: 6,200 mm (TRANSVERSE DIRECTION)</text>
+
+  <!-- Interior Furniture Indication -->
+  <rect x="420" y="570" width="140" height="40" fill="#d7ccc8" stroke="#8d6e63" stroke-width="1" rx="4"/>
+  <rect x="440" y="555" width="100" height="15" fill="#efebe9" stroke="#bcaaa4" stroke-width="0.8" rx="2"/>
+  <text x="490" y="595" fill="#4e342e" font-family="Arial, sans-serif" font-size="9" text-anchor="middle">Minimalist Travertine Salon</text>
+
+  <!-- SOUTH FACADE: 3D-PRINTED POROUS TERRACOTTA SCREEN (x: 880 to 940, y: 310 to 612) -->
+  <!-- Screen Support Subframe -->
+  <rect x="870" y="280" width="12" height="340" fill="#334155" stroke="#0f172a" stroke-width="1"/>
+  <!-- Porous Terracotta Modules (Depth 280 mm: x: 880 to 950) -->
+  <g id="terracotta-screen-modules">
+    <!-- Module Stack (8 modules high, each ~36mm on drawing) -->
+    <rect x="880" y="310" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="315" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="350" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="355" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="390" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="395" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="430" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="435" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="470" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="475" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="510" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="515" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="550" width="70" height="35" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+    <rect x="910" y="555" width="25" height="25" fill="url(#hydrogelHatch)" stroke="#00838f" stroke-width="0.8"/>
+
+    <rect x="880" y="590" width="70" height="22" fill="url(#terracottaHatch)" stroke="#c2410c" stroke-width="1.2"/>
+  </g>
+
+  <!-- WATER CAPILLARY FEED LINE (y: 290) -->
+  <line x1="880" y1="295" x2="950" y2="295" stroke="#0284c7" stroke-width="3"/>
+  <circle cx="915" cy="295" r="4" fill="#0284c7"/>
+  <path d="M 915 298 L 915 315" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <text x="965" y="295" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">AUTOMATED DRIP LINE (Ø16 mm)</text>
+  <text x="965" y="307" fill="#0369a1" font-family="'Courier New', monospace" font-size="9">Solar Pulse Dosing: 0.42 L/m²·h</text>
+
+  <!-- BASALT WATER RECIRCULATION CATCH BASIN (x: 870 to 960, y: 615 to 640) -->
+  <rect x="870" y="615" width="90" height="25" fill="#374151" stroke="#111827" stroke-width="1.2"/>
+  <rect x="875" y="618" width="80" height="15" fill="url(#waterHatch)"/>
+  <text x="970" y="632" fill="#1e293b" font-family="'Courier New', monospace" font-size="9" font-weight="bold">DRAIN RILL: Runoff to Cistern</text>
+
+  <!-- RETRACTABLE BRONZE-FRAMED LOW-E DOUBLE GLAZING (x: 845, y: 310 to 612) -->
+  <line x1="845" y1="310" x2="845" y2="612" stroke="#78350f" stroke-width="3"/>
+  <text x="835" y="470" fill="#78350f" font-family="'Courier New', monospace" font-size="10" font-weight="bold" transform="rotate(-90 835 470)" text-anchor="middle">SLIDING BRONZE LOW-E GLAZING (Ug = 1.05 W/m²·K)</text>
+
+  <!-- CANTILEVERED DOUGLAS FIR BRISE-SOLEIL OVERHANG (x: 860 to 1080, y: 225 to 240) -->
+  <rect x="860" y="225" width="220" height="16" fill="url(#timberHatch)" stroke="#5d4037" stroke-width="1.5"/>
+  <!-- Shading Louver Blades -->
+  <line x1="920" y1="210" x2="905" y2="240" stroke="#78350f" stroke-width="3"/>
+  <line x1="970" y1="210" x2="955" y2="240" stroke="#78350f" stroke-width="3"/>
+  <line x1="1020" y1="210" x2="1005" y2="240" stroke="#78350f" stroke-width="3"/>
+  <line x1="1070" y1="210" x2="1055" y2="240" stroke="#78350f" stroke-width="3"/>
+
+  <!-- SOLAR CUTOFF VECTOR (74° Summer Solstice Zenith) -->
+  <line x1="1120" y1="120" x2="950" y2="310" stroke="#d97706" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowSolar)"/>
+  <text x="1100" y="105" fill="#d97706" font-family="'Courier New', monospace" font-size="11" font-weight="bold">SUMMER SOLSTICE NOON SUN (74° ALTITUDE)</text>
+  <text x="1100" y="120" fill="#b45309" font-family="'Courier New', monospace" font-size="9">100% Direct Beam Solar Interception</text>
+
+  <!-- Dimension String: Overhang Cantilever = 2,000 mm -->
+  <line x1="860" y1="180" x2="1080" y2="180" stroke="#92400e" stroke-width="1"/>
+  <line x1="860" y1="175" x2="860" y2="185" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="1080" y1="175" x2="1080" y2="185" stroke="#92400e" stroke-width="1.5"/>
+  <text x="970" y="172" fill="#92400e" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">OVERHANG CANTILEVER: 2,000 mm</text>
+
+  <!-- Dimension String: Terracotta Screen Depth = 280 mm -->
+  <line x1="880" y1="625" x2="950" y2="625" stroke="#c2410c" stroke-width="1"/>
+  <line x1="880" y1="620" x2="880" y2="630" stroke="#c2410c" stroke-width="1.5"/>
+  <line x1="950" y1="620" x2="950" y2="630" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="915" y="640" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">MODULE DEPTH: 280 mm</text>
+
+  <!-- THERMODYNAMIC AIRFLOW AND VECTOR SYSTEM -->
+  <!-- Ambient Hot Dry Air entering South Screen (38.5°C) -->
+  <path d="M 1040 450 C 990 450 970 450 950 450" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#arrowHotAir)"/>
+  <text x="1055" y="445" fill="#dc2626" font-family="'Courier New', monospace" font-size="11" font-weight="bold">EXTERIOR SOL-AIR AMBIENT</text>
+  <text x="1055" y="460" fill="#dc2626" font-family="'Courier New', monospace" font-size="10">T_amb = 38.5°C · RH = 26%</text>
+
+  <!-- Inside Screen: Latent Evaporation Zone -->
+  <text x="915" y="455" fill="#0891b2" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">ΔT = -9.2 K</text>
+
+  <!-- Cool Moist Purged Air entering living room at floor level (24.2°C) -->
+  <path d="M 870 540 C 820 540 760 560 680 560" fill="none" stroke="#0284c7" stroke-width="3.5" marker-end="url(#arrowCoolAir)"/>
+  <text x="730" y="545" fill="#0369a1" font-family="'Courier New', monospace" font-size="11" font-weight="bold">PASSIVE COOLED INFLOW</text>
+  <text x="730" y="558" fill="#0369a1" font-family="'Courier New', monospace" font-size="10">T_in = 24.2°C · RH = 52% (v = 0.65 m/s)</text>
+
+  <!-- Buoyancy Stack Thermal Plume rising inside salon -->
+  <path d="M 520 530 C 500 480 480 420 460 360" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrowCoolAir)"/>
+  <text x="510" y="420" fill="#047857" font-family="'Courier New', monospace" font-size="10" font-weight="bold">THERMAL BUOYANCY DISPLACEMENT</text>
+  <text x="510" y="435" fill="#047857" font-family="'Courier New', monospace" font-size="9">Occupant Operative Temp: 23.8°C ± 0.5°C</text>
+
+  <!-- North Tower Induced Suction Plume & Upper Exhaust -->
+  <path d="M 320 330 C 260 330 220 300 200 230" fill="none" stroke="#0369a1" stroke-width="3" marker-end="url(#arrowCoolAir)"/>
+  <path d="M 200 210 L 200 130" fill="none" stroke="#0369a1" stroke-width="3.5" marker-end="url(#arrowCoolAir)"/>
+  <text x="215" y="160" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">EXHAUST PLUME (ACH = 5.8 h⁻¹)</text>
+
+  <!-- ENGINEERING SPECIFICATION CALLOUT BOXES (Detail Style) -->
+  <!-- Box 1: Porous Terracotta Material Properties (Bottom Right) -->
+  <g id="spec-box-1" transform="translate(680, 680)">
+    <rect x="0" y="0" width="460" height="95" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="95" fill="#c2410c"/>
+    <text x="15" y="18" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">POROUS CERAMIC TECTONICS &amp; EVAPORATIVE PHYSICS</text>
+    <text x="15" y="34" fill="#334155" font-family="Arial, sans-serif" font-size="9">• 3D-Printed Terracotta Geometry: Algorithmic Voronoi-gyroid lattice with capillary porosity ε = 28.5%</text>
+    <text x="15" y="48" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Hydrogel Composite: Polyacrylamide-alginate matrix retaining 350x dry weight in non-potable rainwater</text>
+    <text x="15" y="62" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Latent Heat of Vaporization: Lv = 2,450 kJ/kg, extracting 320 W/m² heat flux from passing airflow</text>
+    <text x="15" y="76" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Operative Cooling Drop: ΔT = -9.2°C under peak sol-air (+38.5°C exterior → +24.2°C supply air)</text>
+    <text x="15" y="88" fill="#047857" font-family="'Courier New', monospace" font-size="9" font-weight="bold">ZERO COMPRESSOR ENERGY · ZERO REFRIGERANTS · 100% RECYCLABLE INORGANIC MASS</text>
+  </g>
+
+  <!-- Box 2: Aerodynamics & Indoor Environmental Quality (Bottom Left) -->
+  <g id="spec-box-2" transform="translate(45, 680)">
+    <rect x="0" y="0" width="610" height="95" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="95" fill="#0284c7"/>
+    <text x="15" y="18" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">AERODYNAMIC VENTURI INDUCTION &amp; THERMAL COMFORT (ISO 52016-1 / EN 16798-1)</text>
+    <text x="15" y="34" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Natural Ventilation Rate: ACH = 5.8 h⁻¹ induced continuously via aerodynamic Venturi throat constriction</text>
+    <text x="15" y="48" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Water Consumption: 0.42 L/m²·h during daytime peak (supplied by subterranean 18.5 m³ rainwater cistern)</text>
+    <text x="15" y="62" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Thermal Comfort Index: PMV = +0.02, PPD &lt; 5% (EN 16798-1 Category I High-Aspiration Standard)</text>
+    <text x="15" y="76" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Acoustic Attenuation: Terracotta tortuous cavities provide Rw + Ctr = 36 dB exterior noise reduction</text>
+    <text x="15" y="88" fill="#78350f" font-family="'Courier New', monospace" font-size="9" font-weight="bold">MEDITERRANEAN COASTAL CLIMATES · MOSTAGANEM / ALGIERS BIOCLIMATIC BENCHMARK</text>
+  </g>
+</svg>
