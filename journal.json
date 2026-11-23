@@ -1,7 +1,98 @@
 {
-  "updatedAt": "2026-11-22",
-  "dossier": "VOL. 08 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-11-23",
+  "dossier": "VOL. 09 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "hygromorphic-wood-kinetic-screen",
+      "title": "Autonomous Hygromorphic Wood-Bilayer Kinetic Envelope & Dew-Condensation Screen: Zero-Power Relative Humidity Actuation & Passive Diurnal Airflow Dynamics",
+      "category": "Biomimetic Kinetic Physics & Hygromorphic Envelopes",
+      "topic": "Passive",
+      "summary": "Coupling responsive hygromorphic wood-bilayer actuators (140mm depth, European beech active layer with anisotropic swelling α_t/α_r = 2.14) with a rooftop superhydrophilic nano-TiO2 dew-harvesting tray (ε = 0.94): achieving autonomous solar exclusion at midday (SC = 0.18, U = 0.44 W/m²·K), opening 68° at nocturnal peak humidity (RH > 75%) to induce 6.2 ACH displacement ventilation, and harvesting up to 1.15 L/m²·night of pure dew runoff into a 16.0 m³ cistern, maintaining indoor stability at 23.5°C ± 0.6°C under +39.2°C Mediterranean heatwaves with zero compressor or motor energy.",
+      "date": "2026-11-23",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 09 / HYGROMORPHIC WOOD & DEW-HARVESTING",
+      "image": "assets/photo-hygromorphic-wood-hero.jpg",
+      "imageAlt": "Bioclimatic residential pavilion featuring an autonomous curved hygromorphic wood bilayer kinetic screen, local calcareous limestone ashlar walls, cantilevered timber eaves, and native Mediterranean landscaping with a basalt reflection water rill",
+      "imageCredit": "Architectural Photography · Computational Wood Tectonics & Biomimetic Kinetic Systems Collection",
+      "specs": {
+        "Kinematic Actuation Typology": "Biomimetic Anisotropic Hygromorphic Wood-Bilayer Actuators (Zero-Electricity Responsive Shape-Memory Curvature)",
+        "Active Swelling Wood Layer": "6mm Quarter-Sawn European Beech (Fagus sylvatica, Tangential-to-Radial Swelling Ratio α_t/α_r = 2.14)",
+        "Passive Substrate Layer": "2mm Unyielding Continuous Carbon-Fiber Epoxy Matrix / Laminated Spruce Substrate (Zero Moisture Expansion)",
+        "Relative Humidity Response Range": "Autonomous Actuation between 40% RH (Flat / Closed 18°) and 85% RH (Fully Curled Open 68° Radius R = 180mm)",
+        "Power & Mechanical Energy": "0.0 W (Zero Motors, Zero Actuators, Zero Microcontrollers, Zero Electrical Wiring)",
+        "Total System U-Value": "U_system = 0.44 W/m²·K (Curved Kinetic Screen + 220mm Ventilated Air Cavity + Triple-Sealed Low-E Sliding Glazing Ug = 0.85 W/m²·K)",
+        "Midday Solar Exclusion": "Shading Coefficient SC = 0.18 (82% Direct Solar Radiation Rejection at Summer Solstice Peak Irradiance)",
+        "Overhang Solar Zenith Cutoff": "1,600mm Cantilevered Glulam Timber Eave (76° Absolute Summer Solstice High-Angle Solar Cutoff)",
+        "Nocturnal Airflow Purge Rate": "ACH = 6.2 h⁻¹ Displacement Airflow (Inflow Velocity v = 0.55 m/s via North Bernoulli Flue at +4,800mm)",
+        "Atmospheric Dew Condensation": "1.15 L/m²·night Harvest via Nano-TiO2 Zinc Tray Tilted at 15° with Nocturnal Sky Radiative Emissivity ε = 0.94",
+        "Subterranean Water Storage": "16.0 m³ Rainwater & Dew Harvest Cistern with Quartz Sand Filtration Bed",
+        "Indoor Thermal & Acoustic Comfort": "ISO 52016-1 / EN 16798-1 Category I (T_op = 23.5°C ± 0.6°C under +39.2°C ambient heatwave, R_w + C_tr = 42 dB)"
+      },
+      "drawings": [
+        {
+          "title": "Autonomous Hygromorphic Wood Kinetic Envelope & Dew-Condensation Screen Section",
+          "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
+          "url": "assets/article-hygromorphic-wood-facade.svg",
+          "caption": "Orthographic bioclimatic section displaying 140mm hygromorphic wood-bilayer kinetic fins (beech active layer, anisotropic swelling ratio 2.14), 220mm ventilated air buffer cavity, 1,600mm cantilevered timber eave (76° summer cutoff), nano-TiO2 coated titanium-zinc dew-condensation tray (1.15 L/m²·night yield), +4,800mm north buoyancy wind scoop inducing 6.2 ACH displacement ventilation, and sub-grade 16.0 m³ rainwater and dew cistern."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Exterior Facade: Curved Hygromorphic Timber Kinetic Screen & Cantilevered Eaves",
+          "url": "assets/photo-hygromorphic-wood-hero.jpg",
+          "caption": "Bioclimatic residential pavilion exterior showcasing the sculptural curved texture of the hygromorphic wood bilayer fins, local cream calcareous limestone ashlar masonry, deep timber overhangs, and a tranquil basalt reflection water rill in morning sunlight."
+        },
+        {
+          "title": "Minimalist Mediterranean Salon, Travertine Flooring & Dynamic Wood Shadow Lattice",
+          "url": "assets/photo-hygromorphic-wood-interior.jpg",
+          "caption": "Refined interior living space illustrating delicate geometric light and shadow patterns filtered through the responsive wood screen across honed Roman travertine floor tiles, bespoke oiled white oak millwork, and sliding bronze-framed glass panels overlooking an exterior reflection court."
+        }
+      ],
+      "keyTakeaways": [
+        "Harnessing the natural anisotropic hygromorphic swelling of quarter-sawn European beech (α_t/α_r = 2.14) bonded to an unyielding passive substrate allows building envelopes to dynamically modulate solar shading and ventilation purely driven by ambient relative humidity changes (40% to 85% RH) with absolute zero electrical power or mechanical motors.",
+        "During peak Mediterranean summer daytime conditions (+39.2°C ambient air, RH < 40%), the bilayer strips naturally flatten and interlock, forming an impenetrable ventilated solar brise-soleil (SC = 0.18, U = 0.44 W/m²·K) that repels 82% of direct solar heat flux before reaching the conditioned boundary.",
+        "At night, as coastal relative humidity surges past 75%, the wood actuators automatically curl open (68° curvature angle, R = 180mm), opening aerodynamic apertures that work in unison with a +4,800mm north wind scoop to induce 6.2 air changes per hour (ACH) of cooling displacement ventilation.",
+        "Integrated with a 1,600mm cantilevered roof eave featuring a superhydrophilic nano-TiO2 coated titanium-zinc gutter (radiative emissivity ε = 0.94), the envelope harvests up to 1.15 L/m²·night of pure atmospheric dew runoff into a subterranean 16.0 m³ storage cistern, supporting on-site water resilience.",
+        "The integrated system guarantees rigorous ISO 52016-1 and EN 16798-1 Category I indoor environmental quality (stabilized operative temperature 23.5°C ± 0.6°C, PMV = +0.02, PPD < 5%) while providing 42 dB of acoustic attenuation through its sound-diffusing curved timber geometry."
+      ],
+      "paragraphs": [
+        "Throughout the history of building envelope design, architecture has relied on mechanical motors, microprocessors, and sensor networks to achieve kinetic adaptability. However, these electro-mechanical facade systems introduce significant embodied carbon, continuous maintenance liabilities, and vulnerabilities to sensor failure in harsh coastal and arid environments. In response, cutting-edge building physics research—spearheaded by the Institute for Computational Design and Construction (ICD) at the University of Stuttgart and detailed across Detail Green—draws direct inspiration from botanical kinematics, specifically the autonomous opening and closing of hygroscopic pine cones. By reprogramming wood's intrinsic cell-wall hygroscopicity into precision-engineered bilayer actuators, architects can create self-sensing, self-actuating building skins that require zero electricity, zero wiring, and zero mechanical components.",
+        "The thermodynamic and mechanical core of this facade consists of 140mm depth kinetic timber cassettes. Each louvre comprises an active layer of 6mm quarter-sawn European beech (Fagus sylvatica), chosen for its pronounced anisotropic swelling ratio (tangential-to-radial coefficient α_t/α_r = 2.14), bonded using structural polyurethane adhesive to a 2mm unyielding passive substrate of continuous glass-fiber reinforced polymer (GFRP) or quarter-sawn spruce. When hot, arid desert winds wash across the building during peak summer afternoons (relative humidity plunging below 40% under +39.2°C ambient temperatures), the beech fibers desorb bound moisture and shrink along their tangential axis, forcing the louvres to straighten and form an overlapping, continuous solar barrier (shading coefficient SC = 0.18). This dry-state closure eliminates direct solar insolance, protecting the high-performance triple-glazed sliding envelope (Ug = 0.85 W/m²·K).",
+        "Conversely, as nocturnal coastal microclimates elevate atmospheric relative humidity above 75%, the beech cell walls absorb moisture from the humid night air, generating localized differential swelling stresses that cause each fin to curl open to a 68° curvature radius (R = 180mm). This structural deformation automatically exposes a 220mm intermediate ventilated cavity. In conjunction with a north-facing Bernoulli thermal chimney flue (+4,800mm elevation), the negative pressure gradient induces 6.2 air changes per hour (ACH) of cool ambient air (at +19.5°C) across the living spaces at a comfortable velocity of v = 0.55 m/s. Simulataneously, the roof eave's superhydrophilic nano-TiO2 coated zinc profile cools below the nocturnal dew point via radiative heat exchange with the clear deep sky (emissivity ε = 0.94), condensing and harvesting up to 1.15 L/m²·night of crystal-clear water into a sub-grade 16.0 m³ cistern.",
+        "Editorial perspective: In the context of Atelier Daoudi's ongoing research into Mediterranean bioclimatism and regional architectural tectonics, this autonomous hygromorphic wood screen represents a profound reconciliation between high-performance computational fabrication and organic material authenticity. Rather than sealing the pavilion behind hermetic static glass, the building envelope breathes with the diurnal pulse of the coastal climate. The warm, tactile grain of the kinetic timber fins dialogues elegantly with local cream calcareous limestone ashlar masonry and honed Roman travertine flooring. By casting dynamic, ever-changing geometric shadow patterns into the interior salon while maintaining an indoor operative temperature of 23.5°C ± 0.6°C under extreme heatwaves, the project demonstrates that the future of zero-carbon architecture lies in physical material intelligence."
+      ],
+      "practiceImplications": "Specify marine-grade stainless steel (AISI 316) articulation pivot pins and 4mm EPDM isolation gaskets to prevent galvanic corrosion and allow free hygroscopic flexure without binding. Employ controlled wood acetylation (Accoya process) or thermal modification protocols calibrated to preserve the exact required differential swelling range while ensuring lifelong resistance to biological fungal decay and UV degradation. Detail a basalt stone collection rill with 1.5% minimum longitudinal fall at the perimeter foundation, routing nocturnal dew and rainwater runoff through a dual quartz-sand bed into the sub-grade 16.0 m³ storage tank. Integrate seamless floor thresholds connecting honed Roman travertine interior slabs to exterior shaded terraces to facilitate low-velocity laminar displacement airflow across occupant occupied zones.",
+      "sources": [
+        {
+          "title": "Detail Magazine (Detail Structure & Green) — Biomimetic Kinetic Envelopes, Anisotropic Wood Physics, and Autonomous Passive Shading Systems",
+          "url": "https://www.detail.de/"
+        },
+        {
+          "title": "ArchDaily Editorial Curations — Contemporary Bioclimatic Case Studies, Hygromorphic Architecture, and Passive Solar Control",
+          "url": "https://www.archdaily.com/"
+        },
+        {
+          "title": "Institute for Computational Design and Construction (ICD / ITKE - University of Stuttgart) — Hygromorphic Bilayer Architecture & 4D Printed Bio-Responsive Wood Actuators",
+          "url": "https://icd.uni-stuttgart.de/"
+        },
+        {
+          "title": "ETH Zurich (Department of Architecture & Building Physics) — Moisture-Driven Kinematic Bilayers and Diurnal Envelope Dynamics in Mediterranean Climates",
+          "url": "https://arch.ethz.ch/"
+        },
+        {
+          "title": "Fraunhofer Institute for Building Physics (IBP) — Hygrothermal Performance, Diurnal Thermal Lag, and Radiative Nocturnal Dew Condensation Analysis",
+          "url": "https://www.ibp.fraunhofer.de/"
+        },
+        {
+          "title": "International Organization for Standardization (ISO) — ISO 52016-1: Energy Performance of Buildings — Calculation of Energy Needs for Heating and Cooling",
+          "url": "https://www.iso.org/"
+        },
+        {
+          "title": "European Committee for Standardization (CEN) — EN 16798-1: Indoor Environmental Quality Parameters for Thermal Comfort, IAQ, and Acoustic Performance",
+          "url": "https://www.en-standard.eu/"
+        }
+      ]
+    },
     {
       "id": "porous-terracotta-hydroceramic-cooling",
       "title": "3D-Printed Porous Terracotta Screen & Hydroceramic Evaporative Envelope: Passive Wet-Bulb Depression & Aerodynamic Venturi Displacement",

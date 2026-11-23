@@ -212,14 +212,27 @@
           </div>
         ` : ''}
 
-        <!-- Primary Featured Figure -->
-        <figure class="article-diagram-figure">
+        <!-- Primary Featured Architectural CAD Blueprint & Vector Section -->
+        ${a.drawings && a.drawings.length ? `
+          <figure class="article-diagram-figure">
+            <div class="diagram-container">
+              <img class="article-diagram-img" id="active-hero-diagram" src="${esc(a.drawings[0].url)}" alt="${esc(a.drawings[0].title)}" loading="eager">
+            </div>
+            <figcaption>
+              <strong>FIGURE 1.0 (TECHNICAL CAD BLUEPRINT):</strong> ${esc(a.drawings[0].title)}${a.drawings[0].type ? ` · <em>${esc(a.drawings[0].type)}</em>` : ''}
+              <br><small>${esc(a.drawings[0].caption || '')}</small>
+            </figcaption>
+          </figure>
+        ` : ''}
+
+        <!-- Primary Featured Project Photography -->
+        <figure class="article-diagram-figure article-photo-figure">
           <div class="diagram-container">
-            <img class="article-diagram-img" id="active-hero-diagram" src="${esc(a.image)}" alt="${esc(a.imageAlt)}">
+            <img class="article-diagram-img" src="${esc(a.image)}" alt="${esc(a.imageAlt || a.title)}" loading="lazy">
           </div>
           <figcaption>
-            <strong>FIGURE 1.0:</strong> ${esc(a.imageCredit)}
-            <br><small>${esc(a.imageAlt)}</small>
+            <strong>${(a.drawings && a.drawings.length) ? 'FIGURE 2.0 (BUILT ARCHITECTURE):' : 'FIGURE 1.0:'}</strong> ${esc(a.imageCredit || a.imageAlt || a.title)}
+            <br><small>${esc(a.imageAlt || '')}</small>
           </figcaption>
         </figure>
 

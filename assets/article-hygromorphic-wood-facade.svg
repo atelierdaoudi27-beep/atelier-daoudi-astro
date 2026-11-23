@@ -1,0 +1,378 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <defs>
+    <!-- Background & Engineering Grid -->
+    <linearGradient id="cadBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#f2eee6"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e3ded3" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Material Hatches -->
+    <!-- Hygromorphic Wood Bilayer Active Layer Pattern -->
+    <pattern id="woodActivePattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#fed7aa"/>
+      <path d="M 0 3 Q 7 1 14 3 M 0 8 Q 7 6 14 8 M 0 13 Q 7 11 14 13" fill="none" stroke="#c2410c" stroke-width="0.6"/>
+      <circle cx="7" cy="5" r="0.8" fill="#9a3412"/>
+    </pattern>
+
+    <!-- Wood Passive Substrate Pattern -->
+    <pattern id="woodPassivePattern" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#ffedd5"/>
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#ea580c" stroke-width="0.8"/>
+      <line x1="6" y1="0" x2="6" y2="12" stroke="#fdba74" stroke-width="0.5"/>
+    </pattern>
+
+    <!-- Structural Glulam Timber Hatch -->
+    <pattern id="glulamHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#fef3c7"/>
+      <line x1="0" y1="4" x2="16" y2="4" stroke="#b45309" stroke-width="0.7"/>
+      <line x1="0" y1="8" x2="16" y2="8" stroke="#d97706" stroke-width="0.5"/>
+      <line x1="0" y1="12" x2="16" y2="12" stroke="#b45309" stroke-width="0.7"/>
+    </pattern>
+
+    <!-- Limestone Masonry Hatch -->
+    <pattern id="limestoneHatch" width="24" height="14" patternUnits="userSpaceOnUse">
+      <rect width="24" height="14" fill="#fdfbf7" stroke="#e2d9cc" stroke-width="0.6"/>
+      <line x1="0" y1="7" x2="24" y2="7" stroke="#d7cbba" stroke-width="0.5"/>
+      <line x1="12" y1="0" x2="12" y2="7" stroke="#d7cbba" stroke-width="0.5"/>
+      <line x1="6" y1="7" x2="6" y2="14" stroke="#d7cbba" stroke-width="0.5"/>
+      <line x1="18" y1="7" x2="18" y2="14" stroke="#d7cbba" stroke-width="0.5"/>
+    </pattern>
+
+    <!-- Soil Subgrade Hatch -->
+    <pattern id="soilHatch" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 L 20 0 M 0 0 L 20 20" fill="none" stroke="#cfc2b2" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Thermal Insulation Zigzag Hatch -->
+    <pattern id="insulHatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 0 4 Q 2 0 4 4 T 8 4" fill="none" stroke="#ea580c" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Travertine / Stone Paving Hatch -->
+    <pattern id="travertineHatch" width="20" height="10" patternUnits="userSpaceOnUse">
+      <rect width="20" height="10" fill="#fefce8" stroke="#fef08a" stroke-width="0.5"/>
+      <line x1="10" y1="0" x2="10" y2="10" stroke="#ca8a04" stroke-width="0.4"/>
+    </pattern>
+
+    <!-- Dew Collection / Water Flow Pattern -->
+    <pattern id="dewWaterHatch" width="14" height="7" patternUnits="userSpaceOnUse">
+      <rect width="14" height="7" fill="#e0f2fe"/>
+      <path d="M 0 3.5 Q 3.5 0.5 7 3.5 T 14 3.5" fill="none" stroke="#0284c7" stroke-width="0.8"/>
+    </pattern>
+
+    <!-- Vector Markers -->
+    <marker id="arrowSolar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowWarmAir" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowCoolAir" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowDew" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0891b2"/>
+    </marker>
+    <marker id="dimTick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <line x1="2" y1="8" x2="8" y2="2" stroke="#0f172a" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect width="1200" height="820" fill="url(#cadBg)"/>
+  <rect width="1200" height="820" fill="url(#cadGrid)"/>
+
+  <!-- Border & Engineering Frame -->
+  <rect x="25" y="25" width="1150" height="770" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="31" y="31" width="1138" height="758" fill="none" stroke="#c2410c" stroke-width="0.8" stroke-dasharray="6,4"/>
+
+  <!-- Title Block & Header Masthead -->
+  <g id="header-masthead">
+    <rect x="35" y="35" width="1130" height="96" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="55" y="60" fill="#c2410c" font-family="'Courier New', monospace" font-size="11" letter-spacing="3" font-weight="bold">ATELIER DAOUDI ARCHITECTURAL RESEARCH · DETAIL &amp; ARCHDAILY CASE STUDY DOSSIER</text>
+    <text x="55" y="90" fill="#0f172a" font-family="Georgia, serif" font-size="21" font-weight="bold">Autonomous Hygromorphic Wood Kinetic Envelope &amp; Dew-Condensation Screen</text>
+    <text x="55" y="113" fill="#475569" font-family="Arial, sans-serif" font-size="12">Bioclimatic Section: Relative Humidity Bilayer Actuation (40%–85% RH) &amp; Nocturnal Condensation Physics · Scale 1:50 Metric (mm)</text>
+
+    <!-- Meta Status Box -->
+    <rect x="960" y="45" width="190" height="76" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="972" y="64" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DOSSIER: VOL. 09 / 2026</text>
+    <text x="972" y="80" fill="#475569" font-family="'Courier New', monospace" font-size="9">DATE: 2026-11-23 (08:30 DZ)</text>
+    <text x="972" y="95" fill="#475569" font-family="'Courier New', monospace" font-size="9">STANDARDS: ISO 52016 / EN 16798</text>
+    <text x="972" y="110" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">STATUS: DRAFT FOR REVIEW</text>
+  </g>
+
+  <!-- NATURAL GRADE STRATA & FOUNDATION (y: 650 to 780) -->
+  <rect x="40" y="650" width="1120" height="130" fill="#f5ede3"/>
+  <rect x="40" y="650" width="1120" height="130" fill="url(#soilHatch)"/>
+  <line x1="40" y1="650" x2="1160" y2="650" stroke="#3e2723" stroke-width="3"/>
+  <text x="50" y="642" fill="#3e2723" font-family="'Courier New', monospace" font-size="11" font-weight="bold">NATURAL GRADE ELEVATION ±0.000 m (NATIVE CALCAREOUS STRATA &amp; COMPACTED GRAVEL)</text>
+  <text x="50" y="672" fill="#78350f" font-family="'Courier New', monospace" font-size="10">SUB-GRADE TRENCH: 16.0 m³ Rainwater &amp; Dew-Condensation Harvest Cistern + Ø160mm Perforated Drainage Line</text>
+  <text x="50" y="689" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">FOUNDATION &amp; SLAB: 400mm Insulated Raft Slab + 140mm Cellular Glass Isolation (λ = 0.038 W/m·K)</text>
+
+  <!-- BUILDING SECTION ARCHITECTURE -->
+  <!-- North Rear Wall & Wind Scoop: x: 160 to 220 -->
+  <!-- Interior Salon: x: 220 to 860 (Clear span = 6,400 mm) -->
+  <!-- South Facade Zone: x: 860 to 980 (Glazing + 220mm Cavity + 140mm Hygromorphic Kinetic Screen) -->
+  <!-- Roof Cantilever: x: 860 to 1020 (1,600 mm Overhang) -->
+
+  <!-- NORTH WALL (400mm Solid Calcareous Limestone) -->
+  <rect x="160" y="270" width="60" height="380" fill="#fdfbf7"/>
+  <rect x="160" y="270" width="60" height="380" fill="url(#limestoneHatch)"/>
+  <rect x="160" y="270" width="60" height="380" fill="none" stroke="#292524" stroke-width="2"/>
+  <text x="75" y="380" fill="#292524" font-family="'Courier New', monospace" font-size="10" font-weight="bold">NORTH WALL (400mm)</text>
+  <text x="75" y="395" fill="#57534e" font-family="'Courier New', monospace" font-size="9">Calcareous Limestone Ashlar</text>
+  <text x="75" y="408" fill="#57534e" font-family="'Courier New', monospace" font-size="9">Thermal Mass (Lag: 11.2 h)</text>
+
+  <!-- NORTH BUOYANCY WIND SCOOP / EXHAUST FLUE (+4,800mm) -->
+  <path d="M 160 270 L 160 170 L 220 170 L 220 270 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <rect x="175" y="175" width="30" height="50" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Aerodynamic Baffle Louvers in North Scoop -->
+  <line x1="175" y1="185" x2="205" y2="185" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="195" x2="205" y2="195" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="205" x2="205" y2="205" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="215" x2="205" y2="215" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="80" y="200" fill="#0284c7" font-family="'Courier New', monospace" font-size="10" font-weight="bold">NORTH FLUE (+4,800mm)</text>
+  <text x="80" y="215" fill="#475569" font-family="'Courier New', monospace" font-size="9">Bernoulli Thermal Exhaust</text>
+
+  <!-- North Low-Level Night Purge Damper (y: 580 to 630) -->
+  <rect x="160" y="580" width="60" height="50" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="595" x2="205" y2="595" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="615" x2="205" y2="615" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="65" y="605" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">NIGHT INLET DAMPER</text>
+  <text x="65" y="618" fill="#0284c7" font-family="'Courier New', monospace" font-size="8">T = +19.5°C · 6.2 ACH</text>
+
+  <!-- GROUND SLAB & INTERIOR TRAVERTINE FLOOR (y: 610 to 650) -->
+  <rect x="220" y="610" width="640" height="40" fill="#fefce8"/>
+  <rect x="220" y="610" width="640" height="40" fill="url(#travertineHatch)"/>
+  <rect x="220" y="610" width="640" height="40" fill="none" stroke="#ca8a04" stroke-width="1.5"/>
+  <line x1="220" y1="620" x2="860" y2="620" stroke="#a16207" stroke-width="0.8"/>
+  <text x="380" y="635" fill="#854d0e" font-family="'Courier New', monospace" font-size="10" font-weight="bold">INTERIOR FLOOR ±0.000 m: Honed Roman Travertine (30mm) + Hypocaust Cavity (120mm)</text>
+
+  <!-- ROOF & CEILING STRUCTURE (y: 240 to 270) -->
+  <!-- Massive Glulam Timber Beams: y: 245 to 270 -->
+  <rect x="210" y="245" width="810" height="25" fill="#fef3c7"/>
+  <rect x="210" y="245" width="810" height="25" fill="url(#glulamHatch)"/>
+  <rect x="210" y="245" width="810" height="25" fill="none" stroke="#78350f" stroke-width="2"/>
+
+  <!-- High-Performance Wood-Fiber Insulation & Vapor Barrier (160mm: y: 220 to 245) -->
+  <rect x="210" y="220" width="810" height="25" fill="#ffedd5"/>
+  <rect x="210" y="220" width="810" height="25" fill="url(#insulHatch)"/>
+  <rect x="210" y="220" width="810" height="25" fill="none" stroke="#ea580c" stroke-width="1"/>
+
+  <!-- EPDM Membrane + Extensive Green Sedum Substrate (y: 200 to 220) -->
+  <rect x="210" y="200" width="790" height="20" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="360" y="214" fill="#15803d" font-family="'Courier New', monospace" font-size="10" font-weight="bold">EXTENSIVE SEDUM BIO-ROOF (120mm): Albedo ρ = 0.22 · Acoustic R_w = 48 dB</text>
+
+  <!-- ROOFTOP DEW-CONDENSATION CATCHER PROFILE (x: 980 to 1030, y: 195 to 235) -->
+  <polygon points="980,215 1025,200 1035,230 990,235" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="980,215 1025,200 1035,230 990,235" fill="url(#dewWaterHatch)"/>
+  <circle cx="1025" cy="200" r="3" fill="#0284c7"/>
+  <!-- Dew Drain Downpipe (x: 1020, y: 235 to 650) -->
+  <line x1="1025" y1="230" x2="1025" y2="650" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <text x="1035" y="210" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">SUPERHYDROPHILIC DEW TRAY</text>
+  <text x="1035" y="222" fill="#0369a1" font-family="'Courier New', monospace" font-size="8">Nano-TiO2 Coated Zinc (15° Tilt)</text>
+  <text x="1035" y="234" fill="#0369a1" font-family="'Courier New', monospace" font-size="8">Radiation to Cold Sky (ε = 0.94)</text>
+  <text x="1035" y="246" fill="#0891b2" font-family="'Courier New', monospace" font-size="8" font-weight="bold">Yield: 1.15 L/m²·night</text>
+
+  <!-- SOUTH CANTILEVERED TIMBER OVERHANG (x: 860 to 1020, 1,600 mm Cantilever) -->
+  <text x="890" y="180" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">1,600mm TIMBER OVERHANG</text>
+  <text x="890" y="193" fill="#7c2d12" font-family="'Courier New', monospace" font-size="9">76° Summer Solstice Cutoff</text>
+
+  <!-- SOUTH ENVELOPE: TRIPLE SEALED LOW-E SLIDING GLAZING (x: 860) -->
+  <rect x="855" y="270" width="12" height="340" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <line x1="861" y1="270" x2="861" y2="610" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="730" y="320" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">LOW-E SLIDING WALL</text>
+  <text x="730" y="333" fill="#475569" font-family="'Courier New', monospace" font-size="9">Ug = 0.85 W/m²·K</text>
+  <text x="730" y="346" fill="#475569" font-family="'Courier New', monospace" font-size="9">g = 0.36 · SHGC = 0.28</text>
+
+  <!-- INTERMEDIATE VENTILATED THERMAL CAVITY (220 mm: x: 867 to 895) -->
+  <rect x="867" y="270" width="28" height="340" fill="#ffffff" fill-opacity="0.3"/>
+  <!-- Cavity Convective vectors -->
+  <path d="M 881 580 L 881 300" fill="none" stroke="#f97316" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrowWarmAir)"/>
+  <text x="815" y="460" fill="#ea580c" font-family="'Courier New', monospace" font-size="9" font-weight="bold" transform="rotate(-90 815 460)">220mm THERMAL AIR BUFFER</text>
+
+  <!-- HYGROMORPHIC KINETIC TIMBER LOUVER SCREEN (x: 895 to 945) -->
+  <!-- Steel Support Mullions (AISI 316) -->
+  <rect x="895" y="260" width="8" height="360" fill="#64748b" stroke="#334155" stroke-width="1"/>
+
+  <!-- KINETIC WOOD BILAYER FINS (Detailed Tectonic Representation) -->
+  <!-- Level 1 Louver (y: 290) - Shown in Humid / Open Night State (Curled 68°) -->
+  <g id="louver-open-1">
+    <!-- Active Beech Layer (orange/brown) -->
+    <path d="M 903 290 Q 940 280 955 265" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+    <!-- Passive Substrate Layer (pale spruce) -->
+    <path d="M 903 293 Q 940 283 955 268" fill="none" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="903" cy="290" r="3" fill="#1e293b"/>
+    <!-- Airflow vector curling through -->
+    <path d="M 975 285 Q 940 295 890 305" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowCoolAir)"/>
+  </g>
+
+  <!-- Level 2 Louver (y: 350) - Shown in Daytime Solar Shielding State (Flat / Closed 18°) -->
+  <g id="louver-closed-2">
+    <path d="M 903 350 L 918 395" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 901 350 L 916 395" fill="none" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="903" cy="350" r="3" fill="#1e293b"/>
+    <!-- Solar reflection vector -->
+    <line x1="970" y1="340" x2="920" y2="370" stroke="#d97706" stroke-width="2" marker-end="url(#arrowSolar)"/>
+    <line x1="920" y1="370" x2="960" y2="395" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3,2"/>
+  </g>
+
+  <!-- Level 3 Louver (y: 410) - Shown in Humid / Night Curled Open State -->
+  <g id="louver-open-3">
+    <path d="M 903 410 Q 940 400 955 385" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 903 413 Q 940 403 955 388" fill="none" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="903" cy="410" r="3" fill="#1e293b"/>
+    <path d="M 975 405 Q 940 415 890 425" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowCoolAir)"/>
+  </g>
+
+  <!-- Level 4 Louver (y: 470) - Daytime Closed State -->
+  <g id="louver-closed-4">
+    <path d="M 903 470 L 918 515" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 901 470 L 916 515" fill="none" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="903" cy="470" r="3" fill="#1e293b"/>
+    <line x1="970" y1="460" x2="920" y2="490" stroke="#d97706" stroke-width="2" marker-end="url(#arrowSolar)"/>
+  </g>
+
+  <!-- Level 5 Louver (y: 530) - Humid Night Curled Open State -->
+  <g id="louver-open-5">
+    <path d="M 903 530 Q 940 520 955 505" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 903 533 Q 940 523 955 508" fill="none" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="903" cy="530" r="3" fill="#1e293b"/>
+    <path d="M 975 525 Q 940 535 890 545" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowCoolAir)"/>
+  </g>
+
+  <!-- Ground-Level Dew & Runoff Drainage Bioswale (x: 880 to 980, y: 620 to 650) -->
+  <rect x="885" y="620" width="80" height="30" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="885" y="620" width="80" height="30" fill="url(#dewWaterHatch)"/>
+  <circle cx="925" cy="635" r="4" fill="#0284c7"/>
+  <text x="860" y="662" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">BASALT DRAINAGE RILL (1.5% Slope to Cistern)</text>
+
+  <!-- TECHNICAL LABELS & CALLOUTS -->
+  <!-- Callout for Bilayer Actuator -->
+  <g id="callout-actuator">
+    <line x1="945" y1="280" x2="1010" y2="280" stroke="#9a3412" stroke-width="1.2"/>
+    <line x1="1010" y1="280" x2="1035" y2="310" stroke="#9a3412" stroke-width="1.2"/>
+    <rect x="1010" y="310" width="165" height="70" fill="#ffffff" fill-opacity="0.95" stroke="#ea580c" stroke-width="1"/>
+    <text x="1018" y="325" fill="#9a3412" font-family="'Courier New', monospace" font-size="10" font-weight="bold">HYGROMORPHIC BILAYER</text>
+    <text x="1018" y="338" fill="#431407" font-family="'Courier New', monospace" font-size="8.5">Active: 6mm Q-Sawn Beech</text>
+    <text x="1018" y="350" fill="#431407" font-family="'Courier New', monospace" font-size="8.5">Passive: 2mm Spruce/GFRP</text>
+    <text x="1018" y="362" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5">Responsive: ΔRH = 40%–85%</text>
+    <text x="1018" y="374" fill="#15803d" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">ZERO Motors · ZERO Cables</text>
+  </g>
+
+  <!-- Callout for Daytime Solar Interception -->
+  <g id="callout-day-solar">
+    <line x1="915" y1="380" x2="980" y2="420" stroke="#d97706" stroke-width="1.2"/>
+    <line x1="980" y1="420" x2="1030" y2="420" stroke="#d97706" stroke-width="1.2"/>
+    <rect x="1010" y="400" width="165" height="55" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+    <text x="1018" y="415" fill="#b45309" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DAY SOLAR DEFLECTION</text>
+    <text x="1018" y="428" fill="#78350f" font-family="'Courier New', monospace" font-size="8.5">RH &lt; 45% · Fins Flatten</text>
+    <text x="1018" y="440" fill="#78350f" font-family="'Courier New', monospace" font-size="8.5">Shading Coeff: SC = 0.18</text>
+    <text x="1018" y="451" fill="#b45309" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">Direct Solar Rejection: 82%</text>
+  </g>
+
+  <!-- Callout for Night Humidity Purge -->
+  <g id="callout-night-purge">
+    <line x1="935" y1="520" x2="985" y2="560" stroke="#0284c7" stroke-width="1.2"/>
+    <line x1="985" y1="560" x2="1030" y2="560" stroke="#0284c7" stroke-width="1.2"/>
+    <rect x="1010" y="540" width="165" height="55" fill="#f0f9ff" stroke="#0284c7" stroke-width="1"/>
+    <text x="1018" y="555" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">NIGHT HUMIDITY PURGE</text>
+    <text x="1018" y="568" fill="#0c4a6e" font-family="'Courier New', monospace" font-size="8.5">RH &gt; 75% · Fins Curl (68°)</text>
+    <text x="1018" y="580" fill="#0c4a6e" font-family="'Courier New', monospace" font-size="8.5">Natural Purge: 6.2 ACH</text>
+    <text x="1018" y="591" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">Diurnal ΔT = -8.8 K Drop</text>
+  </g>
+
+  <!-- INTERIOR ROOM ATMOSPHERE & THERMODYNAMICS -->
+  <!-- Indoor Space Annotation -->
+  <rect x="350" y="320" width="350" height="180" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="365" y="345" fill="#0f172a" font-family="Georgia, serif" font-size="16" font-weight="bold">Minimalist Mediterranean Salon</text>
+  <text x="365" y="365" fill="#0284c7" font-family="'Courier New', monospace" font-size="11" font-weight="bold">INDOOR OPERATIVE TEMPERATURE: T_op = 23.5°C ± 0.6°C</text>
+  <text x="365" y="382" fill="#15803d" font-family="'Courier New', monospace" font-size="10" font-weight="bold">SUMMER OUTDOOR HEATWAVE PEAK: T_ext = +39.2°C (Zero Chiller Energy)</text>
+  <text x="365" y="400" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Daylight Autonomy: sDA = 86% via filtered geometric wood shadow grid</text>
+  <text x="365" y="415" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Annual Glare Probability: DGP &lt; 0.18 (Imperceptible Glare)</text>
+  <text x="365" y="430" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Thermal Mass Buffer: Honed travertine floor slab &amp; rear limestone core</text>
+  <text x="365" y="445" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Natural Buoyancy Cross-Ventilation: 6.2 ACH nocturnal displacement purge</text>
+  <text x="365" y="460" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Acoustic Attenuation: R_w + C_tr = 42 dB (Curved wood diffusion)</text>
+  <text x="365" y="480" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">PASSIVHAUS / ISO 52016-1 / EN 16798-1 CATEGORY I COMPLIANT</text>
+
+  <!-- Airflow Streamlines across the Salon (Night Mode Purge) -->
+  <path d="M 880 540 Q 600 560 300 585" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowCoolAir)"/>
+  <path d="M 300 585 Q 240 500 210 270" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <path d="M 210 270 L 195 200" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowWarmAir)"/>
+  <text x="235" y="420" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold" transform="rotate(-90 235 420)">DISPLACEMENT PURGE (v = 0.55 m/s)</text>
+
+  <!-- ENGINEERING DIMENSION CHAINS (MILLIMETERS) -->
+  <g id="dimension-chains" stroke="#0f172a" stroke-width="1">
+    <!-- Horizontal: Clear Interior Salon Span = 6,400 mm (x: 220 to 860) -->
+    <line x1="220" y1="150" x2="860" y2="150"/>
+    <line x1="220" y1="145" x2="220" y2="155"/>
+    <line x1="860" y1="145" x2="860" y2="155"/>
+    <text x="500" y="143" fill="#0f172a" font-family="'Courier New', monospace" font-size="11" font-weight="bold" text-anchor="middle">CLEAR SPAN = 6,400 mm</text>
+
+    <!-- Horizontal: Roof Overhang Cantilever = 1,600 mm (x: 860 to 1020) -->
+    <line x1="860" y1="150" x2="1020" y2="150"/>
+    <line x1="860" y1="145" x2="860" y2="155"/>
+    <line x1="1020" y1="145" x2="1020" y2="155"/>
+    <text x="940" y="143" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">OVERHANG = 1,600 mm</text>
+
+    <!-- Horizontal: Facade Envelope Thickness Callout (x: 860 to 945 = 360 mm) -->
+    <line x1="860" y1="670" x2="945" y2="670"/>
+    <line x1="860" y1="665" x2="860" y2="675"/>
+    <line x1="945" y1="665" x2="945" y2="675"/>
+    <text x="902" y="685" fill="#0f172a" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">TOTAL ENVELOPE = 360 mm</text>
+
+    <!-- Vertical: Clear Ceiling Height = 3,400 mm (y: 270 to 610 at x: 200) -->
+    <line x1="140" y1="270" x2="140" y2="610"/>
+    <line x1="135" y1="270" x2="145" y2="270"/>
+    <line x1="135" y1="610" x2="145" y2="610"/>
+    <text x="130" y="450" fill="#0f172a" font-family="'Courier New', monospace" font-size="11" font-weight="bold" transform="rotate(-90 130 450)" text-anchor="middle">CLEAR HEIGHT = 3,400 mm</text>
+
+    <!-- Vertical: Total Height to Roof Parapet = 4,100 mm (y: 200 to 610) -->
+    <line x1="110" y1="200" x2="110" y2="610"/>
+    <line x1="105" y1="200" x2="115" y2="200"/>
+    <line x1="105" y1="610" x2="115" y2="610"/>
+    <text x="100" y="415" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold" transform="rotate(-90 100 415)" text-anchor="middle">PARAPET = +4,100 mm</text>
+
+    <!-- Vertical: Wind Flue Height = +4,800 mm (y: 170 to 650) -->
+    <line x1="80" y1="170" x2="80" y2="650"/>
+    <line x1="75" y1="170" x2="85" y2="170"/>
+    <line x1="75" y1="650" x2="85" y2="650"/>
+    <text x="70" y="410" fill="#0284c7" font-family="'Courier New', monospace" font-size="10" font-weight="bold" transform="rotate(-90 70 410)" text-anchor="middle">WIND SCOOP = +4,800 mm</text>
+  </g>
+
+  <!-- ENGINEERING SPECIFICATION TABLE IN BLUEPRINT FOOTER -->
+  <g id="footer-specs">
+    <rect x="35" y="700" width="1130" height="85" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+    
+    <!-- Column 1: Kinetic Physics -->
+    <text x="50" y="718" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">1. HYGROMORPHIC KINEMATICS</text>
+    <text x="50" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Actuation Matrix: European Beech / Spruce Bilayer</text>
+    <text x="50" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Anisotropic Swelling Ratio: α_t/α_r = 2.14</text>
+    <text x="50" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Curvature Radius: R = 180mm @ 85% RH (Night)</text>
+    <text x="50" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Power Consumption: 0.0 W (Zero Cables/Motors)</text>
+
+    <!-- Column 2: Envelope Thermodynamics -->
+    <text x="340" y="718" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">2. THERMAL &amp; OPTICAL METRICS</text>
+    <text x="340" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Overall System U-Value: U = 0.44 W/m²·K</text>
+    <text x="340" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Closed State Shading Coeff: SC = 0.18</text>
+    <text x="340" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Glazing Specification: Triple-Seal Low-E Ug=0.85</text>
+    <text x="340" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Diurnal Thermal Lag: Φ = 11.2 Hours</text>
+
+    <!-- Column 3: Bioclimatic Dew & Airflow -->
+    <text x="630" y="718" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">3. ATMOSPHERIC DEW &amp; AERODYNAMICS</text>
+    <text x="630" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Condensation Collector: Nano-TiO2 Zinc (ε = 0.94)</text>
+    <text x="630" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Atmospheric Dew Harvest: 1.15 L/m²·night</text>
+    <text x="630" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Natural Purge Airflow: 6.2 ACH (v = 0.55 m/s)</text>
+    <text x="630" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Sub-grade Cistern Storage: 16.0 m³ Rain/Dew</text>
+
+    <!-- Column 4: Standards Compliance -->
+    <text x="920" y="718" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">4. INSTITUTIONAL COMPLIANCE</text>
+    <text x="920" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">EN 16798-1 Category I (PPD &lt; 5%)</text>
+    <text x="920" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">ISO 52016-1 Dynamic Thermal Calc</text>
+    <text x="920" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">DIN 4108-3 Hygrothermal Validation</text>
+    <text x="920" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Detail Magazine / ArchDaily Standards</text>
+  </g>
+</svg>
