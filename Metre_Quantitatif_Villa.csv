@@ -1,0 +1,40 @@
+﻿Categorie;Element;Niveau;Unite;Quantite;Observations
+Surfaces Pièces;Séjour RDC;RDC;m2;26.40;Zone Habitable
+Surfaces Pièces;Garage 01;RDC;m2;29.40;Zone Service
+Surfaces Pièces;Garage 02;RDC;m2;27.30;Zone Service
+Surfaces Pièces;S.D.B + WC;RDC;m2;5.60;Zone Humide
+Surfaces Pièces;W.C RDC;RDC;m2;1.80;Zone Humide
+Surfaces Pièces;Cour Intérieure;RDC;m2;14.70;Zone Extérieur
+Surfaces Pièces;Escalier RDC;RDC;m2;7.68;Zone Circulation
+Surfaces Pièces;Séjour Étage;1er Étage;m2;26.40;Zone Habitable
+Surfaces Pièces;Chambre 01 (Parentale);1er Étage;m2;15.20;Zone Habitable
+Surfaces Pièces;Chambre 02;1er Étage;m2;13.30;Zone Habitable
+Surfaces Pièces;Chambre 03;1er Étage;m2;12.60;Zone Habitable
+Surfaces Pièces;Cuisine;1er Étage;m2;13.68;Zone Service
+Surfaces Pièces;Hall / Dégagement;1er Étage;m2;14.30;Zone Circulation
+Surfaces Pièces;S.D.B Étage;1er Étage;m2;5.00;Zone Humide
+Surfaces Pièces;W.C Étage;1er Étage;m2;1.80;Zone Humide
+Surfaces Pièces;Balcon Façade;1er Étage;m2;12.61;Zone Extérieur
+Surfaces Pièces;Terrasse Arrière;1er Étage;m2;14.70;Zone Extérieur
+Surfaces Plancher;Emprise au sol (RDC);RDC;m2;141.50;Surface brute d'emprise
+Surfaces Plancher;Plancher 1er Étage;1er Étage;m2;154.50;Avec porte-à-faux balcon
+Surfaces Plancher;SHOB Totale;Ensemble;m2;296.00;Surface Hors Oeuvre Brute
+Surfaces Plancher;SHON Totale;Ensemble;m2;239.30;Hors garages
+Gros-Oeuvre;Murs Extérieurs (ép. 30cm);RDC;m2;109.84;Longueur: 35.9m
+Gros-Oeuvre;Cloisons Intérieures (ép. 10/15cm);RDC;m2;89.12;Longueur: 29.1m
+Gros-Oeuvre;Murs Extérieurs (ép. 30cm);1er Étage;m2;119.56;Longueur: 39.9m
+Gros-Oeuvre;Cloisons Intérieures (ép. 10/15cm);1er Étage;m2;107.10;Longueur: 35.7m
+Beton Arme;Dallage Sol RDC (ép. 15cm);RDC;m3;21.22;Béton dosé 350 kg/m3
+Beton Arme;Dalle Plancher Étage (ép. 20cm);1er Étage;m3;30.90;Dalle pleine BA
+Beton Arme;Dalle Toiture-Terrasse (ép. 20cm);Toiture;m3;30.90;Avec forme de pente
+Beton Arme;Poteaux Béton Armé (30x30cm);Ensemble;m3;10.91;20 poteaux par niveau
+Beton Arme;Volume Total Béton Armé;Ensemble;m3;93.93;Structure porteuse
+Finitions;Enduit & Peinture Extérieure;Façades;m2;229.40;Enduit hydrofuge teinté
+Finitions;Enduit & Peinture Intérieure;Intérieur;m2;621.85;2 couches peinture vinylique
+Finitions;Revêtement Sol Carrelage / Granito;Ensemble;m2;281.30;Hors cour
+Menuiserie;Rideaux Métalliques Garages;RDC;U;2;Portes garages motorisées
+Menuiserie;Porte Entrée Principale;RDC;U;1;Porte blindée / bois massif
+Menuiserie;Portes Intérieures (Isoplanes);RDC;U;4;SDB, WC, accès
+Menuiserie;Portes Intérieures (Isoplanes);1er Étage;U;7;Chambres, cuisine, SDB, WC
+Menuiserie;Portes-Fenêtres Balcon;1er Étage;U;2;Double vitrage aluminium
+Menuiserie;Fenêtres Aluminium;Ensemble;U;8;Double vitrage isolant
