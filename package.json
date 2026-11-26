@@ -4,7 +4,9 @@
   "description": "Atelier Daoudi — Architecture with Purpose & Architectural Research Review",
   "type": "module",
   "scripts": {
-    "build": "node build.js"
+    "build": "node build.js",
+    "kdp:interior": "node generate-kdp-book.js",
+    "kdp:cover": "node generate-kdp-cover.js"
   },
   "keywords": [
     "architecture",
