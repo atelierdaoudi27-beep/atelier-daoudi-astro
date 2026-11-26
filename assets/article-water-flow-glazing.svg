@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <defs>
+    <!-- Background & Engineering Grid -->
+    <linearGradient id="cadBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#f2eee6"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e3ded3" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Water Flow Glazing Fluid Gradient (Thermal Rise Bottom -> Top) -->
+    <linearGradient id="wfgFluidGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- Material Hatches -->
+    <pattern id="limestoneHatch" width="24" height="14" patternUnits="userSpaceOnUse">
+      <rect width="24" height="14" fill="#fdfbf7" stroke="#e2d9cc" stroke-width="0.6"/>
+      <line x1="0" y1="7" x2="24" y2="7" stroke="#d7cbba" stroke-width="0.5"/>
+      <line x1="12" y1="0" x2="12" y2="7" stroke="#d7cbba" stroke-width="0.5"/>
+      <line x1="6" y1="7" x2="6" y2="14" stroke="#d7cbba" stroke-width="0.5"/>
+      <line x1="18" y1="7" x2="18" y2="14" stroke="#d7cbba" stroke-width="0.5"/>
+    </pattern>
+
+    <pattern id="concreteTabsHatch" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#e2e8f0"/>
+      <path d="M 2 4 L 5 2 L 6 5 Z M 11 12 L 15 10 L 14 15 Z" fill="#94a3b8"/>
+      <circle cx="13" cy="5" r="1" fill="#64748b"/>
+      <circle cx="5" cy="13" r="0.9" fill="#64748b"/>
+    </pattern>
+
+    <pattern id="glulamHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#fef3c7"/>
+      <line x1="0" y1="4" x2="16" y2="4" stroke="#b45309" stroke-width="0.7"/>
+      <line x1="0" y1="8" x2="16" y2="8" stroke="#d97706" stroke-width="0.5"/>
+      <line x1="0" y1="12" x2="16" y2="12" stroke="#b45309" stroke-width="0.7"/>
+    </pattern>
+
+    <pattern id="insulHatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 0 4 Q 2 0 4 4 T 8 4" fill="none" stroke="#ea580c" stroke-width="0.75"/>
+    </pattern>
+
+    <pattern id="travertineHatch" width="20" height="10" patternUnits="userSpaceOnUse">
+      <rect width="20" height="10" fill="#fefce8" stroke="#fef08a" stroke-width="0.5"/>
+      <line x1="10" y1="0" x2="10" y2="10" stroke="#ca8a04" stroke-width="0.4"/>
+    </pattern>
+
+    <pattern id="soilHatch" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 L 20 0 M 0 0 L 20 20" fill="none" stroke="#cfc2b2" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Vector Markers -->
+    <marker id="arrowSolar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowWarmWater" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowCoolWater" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowLight" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect width="1200" height="820" fill="url(#cadBg)"/>
+  <rect width="1200" height="820" fill="url(#cadGrid)"/>
+
+  <!-- Border & Engineering Frame -->
+  <rect x="25" y="25" width="1150" height="770" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="31" y="31" width="1138" height="758" fill="none" stroke="#0284c7" stroke-width="0.8" stroke-dasharray="6,4"/>
+
+  <!-- Title Block & Header Masthead -->
+  <g id="header-masthead">
+    <rect x="35" y="35" width="1130" height="96" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="55" y="60" fill="#0284c7" font-family="'Courier New', monospace" font-size="11" letter-spacing="3" font-weight="bold">ATELIER DAOUDI ARCHITECTURAL RESEARCH · DETAIL &amp; ARCHDAILY CASE STUDY DOSSIER</text>
+    <text x="55" y="90" fill="#0f172a" font-family="Georgia, serif" font-size="21" font-weight="bold">Active Water-Flow Glazing (WFG) Curtain Wall &amp; Hydronic TABS Slab</text>
+    <text x="55" y="113" fill="#475569" font-family="Arial, sans-serif" font-size="12">Bioclimatic Section: 24mm Laminar Fluid NIR Interception (g_on = 0.21) &amp; Closed-Loop Thermal Storage · Scale 1:50 Metric (mm)</text>
+
+    <!-- Meta Status Box -->
+    <rect x="955" y="45" width="195" height="76" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="967" y="64" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DOSSIER: VOL. 10 / 2026</text>
+    <text x="967" y="80" fill="#475569" font-family="'Courier New', monospace" font-size="9">DATE: 2026-11-26 (08:30 DZ)</text>
+    <text x="967" y="95" fill="#475569" font-family="'Courier New', monospace" font-size="9">REF: H2020 InDeWaG / ISO 52016</text>
+    <text x="967" y="110" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">STATUS: DRAFT FOR REVIEW</text>
+  </g>
+
+  <!-- NATURAL GRADE STRATA & SUB-GRADE TECHNICAL TRENCH (y: 650 to 700) -->
+  <rect x="40" y="650" width="1120" height="48" fill="#f5ede3"/>
+  <rect x="40" y="650" width="1120" height="48" fill="url(#soilHatch)"/>
+  <line x1="40" y1="650" x2="1160" y2="650" stroke="#3e2723" stroke-width="3"/>
+  <text x="50" y="642" fill="#3e2723" font-family="'Courier New', monospace" font-size="10" font-weight="bold">NATURAL GRADE ±0.000 m · SUB-GRADE HYDRONIC TRENCH (-1,400 mm)</text>
+
+  <!-- Sub-grade Stratified Buffer Tank + Plate Heat Exchanger (x: 420 to 620, y: 652 to 695) -->
+  <rect x="420" y="654" width="140" height="38" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="490" y="670" fill="#0c4a6e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">2.5 m³ BUFFER TANK</text>
+  <text x="490" y="683" fill="#0284c7" font-family="'Courier New', monospace" font-size="8" text-anchor="middle">HX + DHW Pre-Heat (+52°C)</text>
+
+  <!-- Sub-grade Circulation Micro-Pump & Ground Sink Loop (x: 580 to 720) -->
+  <rect x="575" y="656" width="135" height="34" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="642" y="671" fill="#166534" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">18 W DC MICRO-PUMP</text>
+  <text x="642" y="683" fill="#15803d" font-family="'Courier New', monospace" font-size="8" text-anchor="middle">1.8 L/min·m² Laminar</text>
+
+  <!-- NORTH WALL (400mm Calcareous Limestone: x: 160 to 220, y: 270 to 650) -->
+  <rect x="160" y="270" width="60" height="380" fill="#fdfbf7"/>
+  <rect x="160" y="270" width="60" height="380" fill="url(#limestoneHatch)"/>
+  <rect x="160" y="270" width="60" height="380" fill="none" stroke="#292524" stroke-width="2"/>
+  <line x1="220" y1="515" x2="245" y2="515" stroke="#292524" stroke-width="1"/>
+  <text x="250" y="512" fill="#292524" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">NORTH WALL (400mm)</text>
+  <text x="250" y="525" fill="#57534e" font-family="'Courier New', monospace" font-size="8.5">Calcareous Limestone · Lag: 11.8 h</text>
+
+  <!-- NORTH BUOYANCY EXHAUST STACK (+4,600 mm: x: 160 to 220, y: 175 to 270) -->
+  <path d="M 160 270 L 160 175 L 220 175 L 220 270 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <rect x="175" y="182" width="30" height="45" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="192" x2="205" y2="192" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="202" x2="205" y2="202" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="175" y1="212" x2="205" y2="212" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="220" y1="190" x2="245" y2="190" stroke="#0284c7" stroke-width="1"/>
+  <text x="250" y="188" fill="#0284c7" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">NORTH FLUE (+4,600mm)</text>
+  <text x="250" y="200" fill="#475569" font-family="'Courier New', monospace" font-size="8.5">Night Purge Stack (4.8 ACH)</text>
+
+  <!-- INTERIOR FLOOR: TABS HYDRONIC SLAB (300mm) + TRAVERTINE (30mm) (x: 220 to 840, y: 605 to 650) -->
+  <rect x="220" y="615" width="620" height="35" fill="url(#concreteTabsHatch)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="220" y="605" width="620" height="10" fill="url(#travertineHatch)" stroke="#ca8a04" stroke-width="1"/>
+  <!-- PEX-a Hydronic Loops inside TABS Slab -->
+  <circle cx="260" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="310" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="360" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="410" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="460" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="510" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="560" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="610" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="660" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="710" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="760" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="810" cy="632" r="4" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="530" y="598" fill="#854d0e" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" text-anchor="middle">TABS RADIANT SLAB (300mm) + TRAVERTINE (30mm) · PEX-a Ø20mm @ 150mm c/c · T_surf = 21.5°C</text>
+
+  <!-- ROOF & OVERHANG CANTILEVER (x: 210 to 1000, y: 205 to 270) -->
+  <rect x="210" y="245" width="790" height="25" fill="url(#glulamHatch)" stroke="#78350f" stroke-width="2"/>
+  <rect x="210" y="220" width="790" height="25" fill="url(#insulHatch)" stroke="#ea580c" stroke-width="1"/>
+  <rect x="210" y="205" width="790" height="15" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="480" y="216" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" text-anchor="middle">HIGH-ALBEDO COOL ROOF (ρ = 0.82) + 160mm WOOD-FIBER INSULATION (U_roof = 0.16 W/m²·K)</text>
+  <text x="920" y="190" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">1,600mm OVERHANG</text>
+  <text x="920" y="202" fill="#7c2d12" font-family="'Courier New', monospace" font-size="8.5" text-anchor="middle">74° Summer Cutoff</text>
+
+  <!-- SOUTH WATER-FLOW GLAZING (WFG) CURTAIN WALL ASSEMBLY (x: 840 to 898, y: 270 to 605) -->
+  <!-- Inner 6+6mm Laminated Safety Pane (x: 840 to 848) -->
+  <rect x="840" y="270" width="8" height="335" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+  <!-- 16mm Argon Cavity (x: 848 to 862) -->
+  <rect x="848" y="270" width="14" height="335" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <!-- Middle 6mm Low-E Toughened Pane (x: 862 to 867) -->
+  <rect x="862" y="270" width="5" height="335" fill="#94a3b8" stroke="#1e293b" stroke-width="1"/>
+  <!-- 24mm ACTIVE WATER-GLYCOL LAMINAR FLOW CAVITY (x: 867 to 888) -->
+  <rect x="867" y="270" width="21" height="335" fill="url(#wfgFluidGrad)" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Outer 8+8mm Laminated Solar Pane (x: 888 to 898) -->
+  <rect x="888" y="270" width="10" height="335" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+
+  <!-- Top & Bottom Aluminum-Bronze Hydraulic Manifolds (x: 836 to 902) -->
+  <rect x="836" y="264" width="66" height="14" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="836" y="597" width="66" height="14" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+
+  <!-- Laminar Upward Flow Vectors Inside 24mm Cavity -->
+  <path d="M 877 585 L 877 450" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#arrowCoolWater)"/>
+  <path d="M 877 440 L 877 290" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowWarmWater)"/>
+
+  <!-- Closed-Loop Hydraulic Return (Top Manifold -> Sub-grade Buffer Tank) -->
+  <path d="M 836 271 L 780 271 L 780 673 L 710 673" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowWarmWater)"/>
+  <text x="772" y="450" fill="#dc2626" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" transform="rotate(-90 772 450)">HEATED RETURN (+32.5°C) TO HX</text>
+
+  <!-- Cooled Supply Pipe (Pump -> Bottom Manifold) -->
+  <path d="M 710 665 L 868 665 L 868 611" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowCoolWater)"/>
+  <text x="790" y="683" fill="#0284c7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">COOLED SUPPLY (+18.5°C)</text>
+
+  <!-- SOLAR SPECTRUM SEPARATION VECTORS (Exterior -> WFG) -->
+  <!-- Incoming Full Solar Radiation -->
+  <line x1="990" y1="330" x2="900" y2="375" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrowSolar)"/>
+  <text x="995" y="328" fill="#b45309" font-family="'Courier New', monospace" font-size="9" font-weight="bold">SOLAR FLUX (850 W/m²)</text>
+  <!-- NIR Absorbed into Fluid Cavity -->
+  <line x1="900" y1="375" x2="878" y2="386" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="920" y="395" fill="#dc2626" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">NIR ABSORBED (480 W/m²)</text>
+  <!-- Pure Visible Daylight Passing Through -->
+  <line x1="840" y1="395" x2="720" y2="455" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrowLight)"/>
+  <rect x="640" y="490" width="165" height="20" fill="#ffffff" fill-opacity="0.9" stroke="#16a34a" stroke-width="0.8"/>
+  <text x="722" y="504" fill="#15803d" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">DAYLIGHT (T_vis = 0.56)</text>
+
+  <!-- CALLOUT: WFG 5-LAYER GLAZING BUILD-UP (Right Side) -->
+  <g id="callout-wfg-stack">
+    <line x1="898" y1="450" x2="950" y2="450" stroke="#0369a1" stroke-width="1.2"/>
+    <rect x="950" y="410" width="215" height="128" fill="#ffffff" fill-opacity="0.96" stroke="#0284c7" stroke-width="1.2"/>
+    <text x="960" y="428" fill="#0369a1" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">WFG GLAZING STACK (74 mm)</text>
+    <text x="960" y="444" fill="#334155" font-family="'Courier New', monospace" font-size="8.5">1. Outer: 8+8mm Laminated Clear</text>
+    <text x="960" y="458" fill="#0284c7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">2. Fluid: 24mm Water-Glycol</text>
+    <text x="960" y="472" fill="#334155" font-family="'Courier New', monospace" font-size="8.5">3. Mid: 6mm Low-E Tempered</text>
+    <text x="960" y="486" fill="#334155" font-family="'Courier New', monospace" font-size="8.5">4. Gas: 16mm Argon (90% Ar)</text>
+    <text x="960" y="500" fill="#334155" font-family="'Courier New', monospace" font-size="8.5">5. Inner: 6+6mm Acoustic Glass</text>
+    <text x="960" y="518" fill="#c2410c" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">g_on = 0.21 · g_off = 0.68</text>
+    <text x="960" y="531" fill="#15803d" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">U_eff = 0.14 W/m²·K (Flow ON)</text>
+  </g>
+
+  <!-- CALLOUT: BASALT EXTERIOR REFLECTION POOL (x: 910 to 1040, y: 625 to 650) -->
+  <rect x="910" y="628" width="135" height="22" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="977" y="663" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">BASALT REFLECTION POOL</text>
+
+  <!-- INTERIOR ROOM ATMOSPHERE & THERMODYNAMICS -->
+  <rect x="275" y="305" width="420" height="175" fill="#ffffff" fill-opacity="0.9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="290" y="330" fill="#0f172a" font-family="Georgia, serif" font-size="16" font-weight="bold">Mediterranean Glass Pavilion Salon</text>
+  <text x="290" y="350" fill="#0284c7" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold">INDOOR OPERATIVE TEMP: T_op = 23.6°C ± 0.4°C</text>
+  <text x="290" y="367" fill="#15803d" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">PEAK SUMMER EXTERIOR: +40.0°C (Zero Mechanical Chiller)</text>
+  <text x="290" y="386" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Dynamic Solar Rejection: 79% solar heat intercepted in fluid layer</text>
+  <text x="290" y="401" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Crystal Daylight Autonomy: sDA = 91% (T_vis = 0.56, zero tint distortion)</text>
+  <text x="290" y="416" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Radiant TABS Slab Cooling: 42 W/m² continuous surface absorption</text>
+  <text x="290" y="431" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Solar Thermal Recovery: +380 W/m² harvested to DHW &amp; buffer tank</text>
+  <text x="290" y="446" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Acoustic Attenuation: R_w + C_tr = 45 dB (Water-damped triple glazing)</text>
+  <text x="290" y="466" fill="#0369a1" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">EU H2020 InDeWaG / ISO 52016-1 / EN 16798-1 CATEGORY I</text>
+
+  <!-- ENGINEERING DIMENSION CHAINS (MILLIMETERS) -->
+  <g id="dimension-chains" stroke="#0f172a" stroke-width="1">
+    <!-- Horizontal: Clear Interior Span = 6,800 mm (x: 220 to 840) -->
+    <line x1="220" y1="152" x2="840" y2="152"/>
+    <line x1="220" y1="147" x2="220" y2="157"/>
+    <line x1="840" y1="147" x2="840" y2="157"/>
+    <text x="530" y="145" fill="#0f172a" font-family="'Courier New', monospace" font-size="11" font-weight="bold" text-anchor="middle">CLEAR INTERIOR SPAN = 6,800 mm</text>
+
+    <!-- Horizontal: Overhang = 1,600 mm (x: 840 to 1000) -->
+    <line x1="840" y1="152" x2="1000" y2="152"/>
+    <line x1="1000" y1="147" x2="1000" y2="157"/>
+    <text x="920" y="145" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">1,600 mm</text>
+
+    <!-- Vertical: Clear Ceiling Height = 3,350 mm (y: 270 to 605) -->
+    <line x1="138" y1="270" x2="138" y2="605"/>
+    <line x1="133" y1="270" x2="143" y2="270"/>
+    <line x1="133" y1="605" x2="143" y2="605"/>
+    <text x="128" y="438" fill="#0f172a" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" transform="rotate(-90 128 438)" text-anchor="middle">CLEAR HEIGHT = 3,350 mm</text>
+
+    <!-- Vertical: Parapet Height = +4,050 mm (y: 205 to 605) -->
+    <line x1="108" y1="205" x2="108" y2="605"/>
+    <line x1="103" y1="205" x2="113" y2="205"/>
+    <line x1="103" y1="605" x2="113" y2="605"/>
+    <text x="98" y="405" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold" transform="rotate(-90 98 405)" text-anchor="middle">PARAPET = +4,050 mm</text>
+
+    <!-- Vertical: North Stack = +4,600 mm (y: 175 to 650) -->
+    <line x1="78" y1="175" x2="78" y2="650"/>
+    <line x1="73" y1="175" x2="83" y2="175"/>
+    <line x1="73" y1="650" x2="83" y2="650"/>
+    <text x="68" y="412" fill="#0284c7" font-family="'Courier New', monospace" font-size="10" font-weight="bold" transform="rotate(-90 68 412)" text-anchor="middle">EXHAUST FLUE = +4,600 mm</text>
+  </g>
+
+  <!-- ENGINEERING SPECIFICATION TABLE IN BLUEPRINT FOOTER -->
+  <g id="footer-specs">
+    <rect x="35" y="700" width="1130" height="85" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Column 1: Fluid Glazing -->
+    <text x="50" y="718" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">1. WFG HYDRAULIC ENVELOPE</text>
+    <text x="50" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Active Chamber: 24mm Water-Glycol (Laminar)</text>
+    <text x="50" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Insulating Cavity: 16mm Argon (90% Fill)</text>
+    <text x="50" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Design Flow Rate: 1.8 L/min·m² (18 W Pump)</text>
+    <text x="50" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Total Glazing Unit Depth: 74 mm</text>
+
+    <!-- Column 2: Dynamic Optics -->
+    <text x="340" y="718" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">2. DYNAMIC OPTICAL &amp; THERMAL</text>
+    <text x="340" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Solar Heat Gain (Pump ON): g_on = 0.21</text>
+    <text x="340" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Solar Heat Gain (Pump OFF): g_off = 0.68</text>
+    <text x="340" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Effective U-Value (Flow ON): 0.14 W/m²·K</text>
+    <text x="340" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Visible Light Transmittance: T_vis = 0.56</text>
+
+    <!-- Column 3: Energy & TABS -->
+    <text x="630" y="718" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">3. TABS &amp; SOLAR HEAT RECOVERY</text>
+    <text x="630" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">NIR Thermal Harvest: Up to 380 W/m² Peak</text>
+    <text x="630" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Buffer Storage: 2.5 m³ Stratified Tank</text>
+    <text x="630" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Radiant Slab: 300mm TABS (PEX-a Ø20mm)</text>
+    <text x="630" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Indoor Stability: T_op = 23.6°C ± 0.4°C</text>
+
+    <!-- Column 4: Standards Compliance -->
+    <text x="920" y="718" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">4. INSTITUTIONAL VALIDATION</text>
+    <text x="920" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">EU H2020 InDeWaG / Fraunhofer ISE</text>
+    <text x="920" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">UPM Madrid IDA-ICE Dynamic Model</text>
+    <text x="920" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">EN 16798-1 Cat. I / ISO 52016-1</text>
+    <text x="920" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Acoustic Attenuation: R_w + C_tr = 45 dB</text>
+  </g>
+</svg>
