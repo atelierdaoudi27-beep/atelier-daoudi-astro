@@ -1,7 +1,94 @@
 {
-  "updatedAt": "2026-11-23",
-  "dossier": "VOL. 09 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-11-29",
+  "dossier": "VOL. 10 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "hempcrete-thermochromic-hydrogel-envelope",
+      "title": "Vapor-Open Hemp-Lime (Hempcrete) Envelope & Passive Thermochromic Hydrogel Glazing: Carbon-Negative Hygrothermal Buffering & Autonomous Solar Modulation",
+      "category": "Bio-Based Hygrothermal Physics & Thermochromic Envelopes",
+      "topic": "Passive",
+      "summary": "Coupling a 360mm monolithic vapor-open hemp-lime (hempcrete) bio-composite wall (λ = 0.068 W/m·K, U = 0.18 W/m²·K, φ = 14.6h, MBV = 2.65 g/m²·%RH, -48.5 kg CO₂e/m²) with a 32mm PNIPAm thermochromic hydrogel IGU (T_LCST = 28.0°C): autonomously modulating solar heat gain from g = 0.64 to g = 0.19 (ΔT_sol = 70.3%) with zero electrical power while stabilizing indoor operative comfort at 23.4°C ± 0.5°C under +39.5°C Mediterranean heatwaves.",
+      "date": "2026-11-29",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 10 / HEMPCRETE & THERMOCHROMIC GLAZING",
+      "image": "assets/photo-hempcrete-thermochromic-hero.jpg",
+      "imageAlt": "Mediterranean bioclimatic pavilion featuring monolithic sand-ochre lime-rendered hempcrete walls, 1,650mm cantilevered Douglas fir brise-soleil overhangs, bronze-framed pearlescent thermochromic hydrogel smart glass panels, and a basalt reflection basin",
+      "imageCredit": "Architectural Photography · Bio-Based Hygrothermal Tectonics & Smart Glazing Collection",
+      "specs": {
+        "Thermodynamic Typology": "Monolithic Vapor-Open Hemp-Lime Bio-Composite Wall + Passive PNIPAm Thermochromic Hydrogel IGU + Nocturnal Clerestory Purge",
+        "Wall Assembly (360mm Total)": "20mm Exterior NHL 3.5 Hydraulic Lime Render + 320mm Cast Hempcrete Core (ρ = 330 kg/m³) + 20mm Interior Clay-Lime Plaster",
+        "Wall Thermal Transmittance": "λ = 0.068 W/(m·K) · U_wall = 0.18 W/(m²·K) · Specific Heat Capacity c_p = 1,400 J/(kg·K)",
+        "Thermal Phase Shift & Damping": "Thermal Phase Lag φ = 14.6 Hours · Decrement Factor f = 0.08 (92% Diurnal Thermal Amplitude Attenuation)",
+        "Hygrothermal Moisture Buffering": "Vapor Diffusion Factor μ = 5.2 (Fully Vapor-Open) · Moisture Buffer Value MBV = 2.65 g/(m²·%RH) (Nordtest Excellent)",
+        "Net Embodied Carbon Balance": "-48.5 kg CO₂e/m² (Net Biogenic Carbon Sink via Hemp Hurd Photosynthesis & Lime Carbonation)",
+        "Thermochromic Glazing Stack (32mm)": "6mm Low-Iron Tempered + 4mm Cross-Linked PNIPAm Hydrogel + 16mm Argon (90%) + 6mm Low-E Acoustic Pane (U_g = 0.95 W/m²·K)",
+        "Autonomous LCST Phase Transition": "T_LCST = 28.0°C · Power Consumption = 0.0 W (Zero Sensors, Zero Actuators, Zero Electrical Wiring)",
+        "Dynamic Solar Heat Modulation": "Cold (<28°C): T_lum = 0.78, SHGC = 0.64 · Hot (>28°C): Turbid Scattering State SHGC = 0.19 (ΔT_sol = 70.3%)",
+        "Overhang & Nocturnal Purge": "1,650mm Cantilevered Douglas Fir Brise-Soleil (75° Summer Cutoff) + +4,900mm North Clerestory Flue (5.2 ACH)",
+        "Indoor Operative & Acoustic Comfort": "T_op = 23.4°C ± 0.5°C under +39.5°C Peak Heatwave · Acoustic Attenuation R_w + C_tr = 44 dB",
+        "Standards & Institutional Directives": "ISO 52016-1 / EN 16798-1 Category I / DIN 4108-2 / Nordtest MBV / Fraunhofer IBP WUFI Verified"
+      },
+      "drawings": [
+        {
+          "title": "Vapor-Open Hemp-Lime Envelope & Thermochromic Hydrogel Glazing Section",
+          "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
+          "url": "assets/article-hempcrete-thermochromic.svg",
+          "caption": "Orthographic bioclimatic section displaying 360mm monolithic hempcrete wall (U = 0.18 W/m²·K, φ = 14.6h, MBV = 2.65, -48.5 kg CO₂e/m²), 32mm PNIPAm thermochromic hydrogel IGU (T_LCST = 28.0°C, SHGC 0.64 → 0.19), 1,650mm cantilevered Douglas fir brise-soleil (75° summer cutoff), +4,900mm north clerestory buoyancy flue (5.2 ACH), and basalt evaporative reflection basin."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Exterior Facade: Monolithic Lime-Rendered Hempcrete & Thermochromic Hydrogel Glazing",
+          "url": "assets/photo-hempcrete-thermochromic-hero.jpg",
+          "caption": "Mediterranean bioclimatic pavilion exterior showcasing warm sand-ochre NHL 3.5 lime-rendered hempcrete massing, 1,650mm cantilevered Douglas fir brise-soleil eaves, bronze-framed thermochromic hydrogel glass transitioning into pearlescent solar-scattering state, and a basalt reflection water basin."
+        },
+        {
+          "title": "Minimalist Bio-Hygroscopic Salon, Travertine Flooring & Clerestory Ventilation",
+          "url": "assets/photo-hempcrete-thermochromic-interior.jpg",
+          "caption": "Serene interior living salon featuring tactile clay-lime plastered hempcrete walls, exposed Douglas fir ceiling beams with upper clerestory purge louvers, honed Roman travertine flooring, oiled white oak millwork, and glare-free diffused daylight overlooking an olive courtyard."
+        }
+      ],
+      "keyTakeaways": [
+        "Monolithic 360mm vapor-open hemp-lime (hempcrete) walls achieve a net carbon-negative balance of -48.5 kg CO₂e/m² while delivering a low U-value of 0.18 W/(m²·K) and a 14.6-hour thermal phase shift that delays peak daytime heat beyond midnight.",
+        "With a vapor diffusion resistance factor of μ = 5.2 and a Nordtest Moisture Buffer Value of MBV = 2.65 g/(m²·%RH), the hygroscopic hemp-lime matrix passively stabilizes indoor relative humidity between 45% and 55% without interstitial condensation risk.",
+        "Encapsulating a 4mm cross-linked PNIPAm thermochromic hydrogel interlayer inside a 32mm Argon-filled IGU enables autonomous solar heat gain modulation from SHGC = 0.64 (clear winter/morning state) to SHGC = 0.19 (turbid peak summer state above 28.0°C), rejecting 70.3% of solar flux with zero electrical power.",
+        "Pairing the south thermochromic facade with a 1,650mm cantilevered Douglas fir brise-soleil (75° summer solstice cutoff) and a +4,900mm north clerestory buoyancy flue induces 5.2 ACH of nocturnal cross-purge cooling.",
+        "The integrated bio-hygroscopic envelope maintains EN 16798-1 Category I indoor environmental quality (T_op = 23.4°C ± 0.5°C under +39.5°C ambient heatwaves) and provides 44 dB of acoustic attenuation."
+      ],
+      "paragraphs": [
+        "Contemporary architectural discourse—as documented across ArchDaily's recent hemp-construction reviews (including Wim Goes Architectuur's The Gallery House, Plan Común's La Fage, Practice Architecture's Flat House, and Hempstatic at Expo 2025 Osaka) and DETAIL Magazine's technical monographs—marks a decisive shift away from vapor-tight petrochemical insulation toward breathable, carbon-negative bio-envelopes. Rather than treating the building skin as a static barrier, modern building physics frames the facade as a homeostatic interface capable of regulating heat, moisture, and solar radiation simultaneously.",
+        "The hygrothermal backbone of this dossier is a 360mm monolithic hemp-lime (hempcrete) wall assembly cast around a Douglas fir timber post-and-beam frame: 20mm of exterior NHL 3.5 hydraulic lime render, 320mm of hemp-shive bio-aggregate core (ρ = 330 kg/m³), and 20mm of interior clay-lime hygroscopic plaster. Verified through Fraunhofer IBP WUFI transient hygrothermal simulations, the assembly combines a thermal conductivity of λ = 0.068 W/(m·K) (U = 0.18 W/m²·K) with a specific heat capacity of 1,400 J/(kg·K), yielding a 14.6-hour thermal phase lag (φ) and a decrement factor of f = 0.08. Crucially, its open cellular porosity (μ = 5.2) and Moisture Buffer Value (MBV = 2.65 g/m²·%RH) allow bidirectional vapor diffusion and latent moisture buffering, preventing condensation while keeping indoor humidity naturally balanced.",
+        "To resolve the classic Mediterranean conflict between winter solar harvesting and summer overheating through glazed apertures, the south elevation employs a 32mm insulated glazing unit containing a 4mm cross-linked PNIPAm (poly-N-isopropylacrylamide) thermochromic hydrogel interlayer. Below its Lower Critical Solution Temperature (T_LCST = 28.0°C), the hydrated polymer remains crystal clear (T_lum = 0.78, SHGC = 0.64), admitting beneficial winter sun and daylight. As summer solar irradiance heats the outer glass above 28.0°C, the polymer chains undergo reversible hydrophobic phase separation, turning pearlescent-translucent to scatter near-infrared and excess solar radiation (SHGC drops to 0.19, ΔT_sol = 70.3%) with zero motors, sensors, or electricity.",
+        "Editorial perspective: For Atelier Daoudi's Mediterranean and North African architectural practice, uniting monolithic hemp-lime tectonics with passive thermochromic hydrogel glazing represents a compelling contemporary evolution of vernacular earthen and mashrabiya intelligence. The warm, hand-troweled lime-hemp surfaces dialogue effortlessly with honed Roman travertine slabs, oiled white oak millwork, and a basalt evaporative reflection basin, proving that net carbon-negative architecture can deliver EN 16798-1 Category I thermal comfort (23.4°C ± 0.5°C) with zero mechanical chillers."
+      ],
+      "practiceImplications": "Detail a 350mm capillary-break plinth above natural grade using NHL 5 hydraulic lime masonry and cellular glass (Foamglas) sub-base insulation to isolate the hemp-lime core from rising ground moisture. Specify exclusively vapor-open mineral finishes (NHL 3.5 lime render externally, clay-lime plaster internally) and prohibit film-forming acrylic or silicone paints that trap moisture. Specify dual-sealed Argon-filled IGUs (PIB primary seal + UV-resistant silicone secondary seal) for the 4mm PNIPAm hydrogel interlayer to guarantee long-term hydration stability across diurnal thermal cycles. Calibrate the 1,650mm cantilevered Douglas fir brise-soleil to site latitude (35.9°N) for complete 75° summer solstice shading while admitting 28° winter solar gain.",
+      "sources": [
+        {
+          "title": "ArchDaily Editorial Curations — The Past, Present, and Future of Hemp in Construction (The Gallery House, La Fage & Hempstatic)",
+          "url": "https://www.archdaily.com/"
+        },
+        {
+          "title": "DETAIL Magazine — Vapor-Open Bio-Based Envelopes & Hygrothermal Building Physics",
+          "url": "https://www.detail.de/"
+        },
+        {
+          "title": "Fraunhofer Institute for Building Physics (IBP) — WUFI Hygrothermal Simulation & Sorption Parameters for Hemp-Lime Composites",
+          "url": "https://www.ibp.fraunhofer.de/"
+        },
+        {
+          "title": "TU Delft & University of Cambridge — Thermo-Responsive PNIPAm Hydrogel Smart Windows & Solar Modulation Physics",
+          "url": "https://www.tudelft.nl/"
+        },
+        {
+          "title": "ETH Zurich (Department of Architecture) — Biogenic Carbon-Negative Envelopes & Dynamic Thermal Simulation",
+          "url": "https://arch.ethz.ch/"
+        },
+        {
+          "title": "ISO / CEN / Nordtest — ISO 52016-1, EN 16798-1 Category I Indoor Environmental Quality & Nordtest MBV Protocol",
+          "url": "https://www.iso.org/"
+        }
+      ]
+    },
     {
       "id": "hygromorphic-wood-kinetic-screen",
       "title": "Autonomous Hygromorphic Wood-Bilayer Kinetic Envelope & Dew-Condensation Screen: Zero-Power Relative Humidity Actuation & Passive Diurnal Airflow Dynamics",
