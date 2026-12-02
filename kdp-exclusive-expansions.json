@@ -1,0 +1,1250 @@
+{
+  "hygromorphic-wood-kinetic-screen": {
+    "equations": [
+      {
+        "name": "Bimetallic / Hygromorphic Curvature (Timoshenko Adaptation)",
+        "formula": "κ = (6 · Δα<sub>h</sub> · ΔRH · (1 + m)<sup>2</sup>) / [h · (3(1 + m)<sup>2</sup> + (1 + m·n)(m<sup>2</sup> + 1/(m·n)))]",
+        "variables": "κ: curvature (1/R), Δα<sub>h</sub>: differential hygroscopic expansion, ΔRH: relative humidity swing (40%–85%), h: total bilayer thickness (8 mm), m = t<sub>p</sub>/t<sub>a</sub>, n = E<sub>p</sub>/E<sub>a</sub>."
+      },
+      {
+        "name": "Nocturnal Radiative Dew Condensation Flux",
+        "formula": "q<sub>dew</sub> = ε<sub>sky</sub> · σ · (T<sub>surf</sub><sup>4</sup> − T<sub>sky</sub><sup>4</sup>) − h<sub>c</sub> · (T<sub>air</sub> − T<sub>surf</sub>)",
+        "variables": "ε<sub>sky</sub> = 0.94 (Nano-TiO<sub>2</sub> zinc tray), σ = 5.67×10<sup>−8</sup> W/m<sup>2</sup>·K<sup>4</sup>, yielding 1.15 L/m<sup>2</sup>·night when T<sub>surf</sub> &lt; T<sub>dew</sub>."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Kinetic Skin",
+        "material": "Quarter-Sawn European Beech / Spruce Bilayer",
+        "thicknessMm": "140 (8mm fin)",
+        "lambda": "0.130",
+        "rValue": "0.06 (dynamic)"
+      },
+      {
+        "layer": "02 Ventilated Buffer",
+        "material": "Naturally Convective Air Cavity",
+        "thicknessMm": "220",
+        "lambda": "Air gap",
+        "rValue": "0.18"
+      },
+      {
+        "layer": "03 Thermal Glazing",
+        "material": "Triple-Sealed Low-E Argon Glazing",
+        "thicknessMm": "44 (6-16-4-14-4)",
+        "lambda": "Ug = 0.85",
+        "rValue": "1.18"
+      },
+      {
+        "layer": "04 Interior Thermal Mass",
+        "material": "Honed Roman Travertine over Hypocaust Slab",
+        "thicknessMm": "150",
+        "lambda": "1.650",
+        "rValue": "0.09"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Mostaganem / Algiers (36°N)",
+        "recommendation": "Calibrate beech acetylation to trigger opening at 72% RH nocturnal sea breeze; 1,600 mm south eave.",
+        "targetMetric": "6.2 ACH · 1.15 L/m² dew"
+      },
+      {
+        "zone": "Zone B — Semi-Arid Plateau",
+        "location": "Sétif / Constantine (800–1,100 m)",
+        "recommendation": "Pair closed daytime timber screen with 140 mm cellular glass perimeter edge insulation for winter retention.",
+        "targetMetric": "U<sub>sys</sub> = 0.44 W/m²·K"
+      },
+      {
+        "zone": "Zone C — Pre-Saharan Arid",
+        "location": "Biskra / Ghardaïa",
+        "recommendation": "Limit aperture width to 35% WWR; route cistern dew/rainwater directly to sub-screen evaporative misting.",
+        "targetMetric": "SC = 0.18 · ΔT = −8.8 K"
+      }
+    ],
+    "designChecklist": [
+      "Verify grain orientation of quarter-sawn beech active layer is strictly perpendicular to desired curl axis.",
+      "Specify AISI 316 stainless steel pivot pins with 4 mm EPDM sleeves to prevent binding under moisture cycling.",
+      "Maintain minimum 1.5% longitudinal slope in perimeter basalt drainage rill toward quartz-sand pre-filter.",
+      "Ensure north Bernoulli exhaust flue terminates at least 1,000 mm above main parapet (+4,800 mm).",
+      "Confirm triple-seal sliding frame air tightness meets EN 12207 Class 4 under coastal wind loads."
+    ],
+    "precedent": {
+      "project": "HygroSkin: Meteorosensitive Pavilion & Urbach Tower",
+      "architect": "ICD / ITKE University of Stuttgart (Achim Menges)",
+      "location": "Orléans, France / Remstal, Germany",
+      "comparison": "Validates zero-electricity anisotropic wood-bilayer actuation across 40%–85% RH cycles; Atelier Daoudi adapts the geometry for 36°N coastal Mediterranean solar exclusion and dew harvesting.",
+      "photo": "assets/photo-timber-detail.jpg"
+    }
+  },
+  "porous-terracotta-hydroceramic-cooling": {
+    "equations": [
+      {
+        "name": "Adiabatic Wet-Bulb Evaporative Enthalpy Balance",
+        "formula": "q<sub>evap</sub> = ṁ<sub>w</sub> · L<sub>v</sub> = ρ<sub>a</sub> · V̇<sub>a</sub> · c<sub>p,a</sub> · (T<sub>db,in</sub> − T<sub>db,out</sub>)",
+        "variables": "L<sub>v</sub> = 2,450 kJ/kg (latent heat of water), ṁ<sub>w</sub> = 0.42 L/m<sup>2</sup>·h, extracting up to 320 W/m<sup>2</sup> sensible heat flux."
+      },
+      {
+        "name": "Venturi Windcatcher Throat Pressure Drop",
+        "formula": "ΔP<sub>venturi</sub> = ½ · ρ<sub>a</sub> · v<sub>in</sub><sup>2</sup> · [(A<sub>in</sub> / A<sub>throat</sub>)<sup>2</sup> − 1] + ρ<sub>a</sub> · g · ΔH · (ΔT / T<sub>avg</sub>)",
+        "variables": "ΔH = 5.2 m stack height, yielding continuous 5.8 ACH displacement inflow at v = 0.65 m/s."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Ceramic Matrix",
+        "material": "3D-Printed Porous Terracotta (ε = 28.5%)",
+        "thicknessMm": "280",
+        "lambda": "0.420",
+        "rValue": "0.67"
+      },
+      {
+        "layer": "02 Interstitial Core",
+        "material": "Polyacrylamide-Alginate Bio-Hydrogel",
+        "thicknessMm": "Infiltrated",
+        "lambda": "0.580 (wet)",
+        "rValue": "Evaporative Sink"
+      },
+      {
+        "layer": "03 Air Intake Plenum",
+        "material": "Shaded Cool-Air Displacement Cavity",
+        "thicknessMm": "180",
+        "lambda": "Ventilated",
+        "rValue": "0.17"
+      },
+      {
+        "layer": "04 Structural Backing",
+        "material": "Calcareous Sandstone & Lime Render",
+        "thicknessMm": "300",
+        "lambda": "1.150",
+        "rValue": "0.26"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Mostaganem / Oran",
+        "recommendation": "Throttle pulse drip to 0.30 L/m²·h when ambient RH &gt; 65% to avoid indoor latent humidity buildup.",
+        "targetMetric": "ΔT = −6.5 to −9.2 K"
+      },
+      {
+        "zone": "Zone B — Interior Plains",
+        "location": "Tlemcen / Mascara",
+        "recommendation": "Full 0.42 L/m²·h solar-synchronized dosing during 12:00–17:00 peak dry heat.",
+        "targetMetric": "T<sub>op</sub> = 23.8°C ± 0.5°C"
+      },
+      {
+        "zone": "Zone C — Arid Oasis",
+        "location": "Laghouat / Biskra",
+        "recommendation": "Increase cistern reserve to 25 m³ and add secondary mesh dust filter at windward intake.",
+        "targetMetric": "ACH = 5.8 h⁻¹"
+      }
+    ],
+    "designChecklist": [
+      "Fire terracotta modules at controlled 1,050°C to guarantee open capillary porosity ε = 28.5% without spalling.",
+      "Install pressure-compensating Ø16 mm UV-resistant drip emitters at top cassette manifold.",
+      "Include solenoid irradiance sensor to halt water dosing automatically after sunset.",
+      "Line ground-level basalt runoff rill with EPDM membrane before routing to 18.5 m³ cistern.",
+      "Verify Douglas fir overhang geometry enforces 74° summer solstice zenith shading."
+    ],
+    "precedent": {
+      "project": "IAAC Hydroceramic Prototype & Casa La Salle Evaporative Screen",
+      "architect": "IAAC Barcelona / Emerging Objects",
+      "location": "Barcelona, Spain",
+      "comparison": "Proves capillary ceramic-hydrogel ΔT = −6°C to −9°C wet-bulb depression; integrated here with a +5,200 mm Bernoulli Venturi windcatcher for 5.8 ACH passive airflow.",
+      "photo": "assets/facade-study.jpg"
+    }
+  },
+  "aerogel-pcm-trombe-wall": {
+    "equations": [
+      {
+        "name": "Composite Aerogel-PCM Thermal Transmittance",
+        "formula": "U<sub>wall</sub> = [R<sub>si</sub> + d<sub>aero</sub>/λ<sub>aero</sub> + d<sub>cav</sub>/R<sub>cav</sub> + d<sub>pcm</sub>/λ<sub>pcm</sub> + R<sub>se</sub>]<sup>−1</sup>",
+        "variables": "d<sub>aero</sub> = 40 mm (λ = 0.015 W/m·K), U<sub>glazing</sub> = 0.38 W/m<sup>2</sup>·K, reducing nocturnal reverse loss by 88%."
+      },
+      {
+        "name": "Latent Heat Storage Capacity (Bio-PCM)",
+        "formula": "Q<sub>latent</sub> = m<sub>pcm</sub> · ΔH<sub>f</sub> + m<sub>pcm</sub> · c<sub>p</sub> · (T<sub>max</sub> − T<sub>min</sub>)",
+        "variables": "ΔH<sub>f</sub> = 220 kJ/kg at melting point T<sub>m</sub> = 22.5°C, structural dead load only 145 kg/m<sup>2</sup>."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Translucent Skin",
+        "material": "Monolithic Silica Aerogel Double Glazing",
+        "thicknessMm": "40",
+        "lambda": "0.015",
+        "rValue": "2.63"
+      },
+      {
+        "layer": "02 Solar Air Channel",
+        "material": "Dual-Mode Thermosiphon / Chimney Cavity",
+        "thicknessMm": "100",
+        "lambda": "Dynamic",
+        "rValue": "0.18"
+      },
+      {
+        "layer": "03 Latent Storage Core",
+        "material": "Encapsulated Fatty-Acid Bio-PCM Panels",
+        "thicknessMm": "80",
+        "lambda": "0.210",
+        "rValue": "0.38"
+      },
+      {
+        "layer": "04 Interior Finish",
+        "material": "High-Conductivity Clay Lime Plaster",
+        "thicknessMm": "15",
+        "lambda": "0.800",
+        "rValue": "0.02"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Algiers / Tipaza",
+        "recommendation": "Set summer solar chimney purge damper to open at T<sub>cavity</sub> &gt; 26°C for 5.4 ACH extraction.",
+        "targetMetric": "88% less night loss"
+      },
+      {
+        "zone": "Zone B — High Altitude Cold Winter",
+        "location": "Batna / Tiaret",
+        "recommendation": "Select Bio-PCM T<sub>m</sub> = 21.5°C to maximize winter solar charging and night-long radiant release.",
+        "targetMetric": "g = 0.58 · U = 0.38"
+      },
+      {
+        "zone": "Zone C — Desert Diurnal Swing",
+        "location": "Béchar / Tamanrasset",
+        "recommendation": "Pair with exterior motorized roller blind for July–August solar exclusion.",
+        "targetMetric": "145 kg/m² dead load"
+      }
+    ],
+    "designChecklist": [
+      "Specify hermetically sealed edge spacers on silica aerogel units to prevent moisture ingress.",
+      "Select fire-retarded bio-based fatty acid PCM (Class B-s1,d0) encapsulated in aluminum pouches.",
+      "Detail upper and lower thermally broken motorized dampers with backdraft silicone flaps.",
+      "Provide removable interior access strip for damper actuator servicing.",
+      "Check structural mullion deflection limit L/300 under south wind pressure."
+    ],
+    "precedent": {
+      "project": "EMPA / ETH Nest HiLo & Fraunhofer Aerogel Translucent Facade",
+      "architect": "ETH Zurich Block Research Group / Fraunhofer IBP",
+      "location": "Dübendorf, Switzerland",
+      "comparison": "Replaces heavy 400 mm concrete Trombe mass (920 kg/m²) with 40 mm silica aerogel (U = 0.38) + 80 mm Bio-PCM (145 kg/m²), cutting nocturnal reverse losses by 88%.",
+      "photo": "kdp-export/precedents/prec_nest_hilo.jpg"
+    }
+  },
+  "rammed-earth-bio-pcm-thermodynamics": {
+    "equations": [
+      {
+        "name": "Thermal Diffusivity & Phase Shift (Decrement Factor)",
+        "formula": "Φ = (d / 2) · √(T<sub>period</sub> / (π · α<sub>eff</sub>)) ,   α<sub>eff</sub> = λ / (ρ · c<sub>p,eff</sub>)",
+        "variables": "d = 450 mm wall, ρ = 2,100 kg/m<sup>3</sup>, Bio-PCM boosts c<sub>p,eff</sub> to achieve 14.5-hour thermal lag."
+      },
+      {
+        "name": "Hygroscopic Moisture Buffering Value (MBV)",
+        "formula": "MBV = Δm / (A · ΔRH)",
+        "variables": "Raw stabilized earth exhibits MBV = 2.1 g/(m<sup>2</sup>·%RH), passively stabilizing indoor RH between 45% and 55%."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Weather Coat",
+        "material": "Breathable Silicate Mineral Wash",
+        "thicknessMm": "5",
+        "lambda": "0.850",
+        "rValue": "0.01"
+      },
+      {
+        "layer": "02 Outer Earth Leaf",
+        "material": "Compacted Calcareous Rammed Earth (8% Lime)",
+        "thicknessMm": "200",
+        "lambda": "0.950",
+        "rValue": "0.21"
+      },
+      {
+        "layer": "03 Thermal & Latent Core",
+        "material": "Expanded Cork + Micro-Encapsulated Bio-PCM",
+        "thicknessMm": "100",
+        "lambda": "0.040",
+        "rValue": "2.50"
+      },
+      {
+        "layer": "04 Inner Thermal Mass",
+        "material": "Unstabilized Hygroscopic Rammed Earth",
+        "thicknessMm": "150",
+        "lambda": "0.850",
+        "rValue": "0.18"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Mostaganem / Ténès",
+        "recommendation": "Ensure 500 mm cyclopean stone plinth above grade to prevent capillary salt rising damp.",
+        "targetMetric": "Lag = 14.5 hours"
+      },
+      {
+        "zone": "Zone B — Semi-Arid Interior",
+        "location": "Médéa / Mascara",
+        "recommendation": "Incorporate 100 mm cork thermal break core to meet winter heating balance.",
+        "targetMetric": "U = 0.34 W/m²·K"
+      },
+      {
+        "zone": "Zone C — Saharan Vernacular",
+        "location": "Ghardaïa / Timimoun",
+        "recommendation": "Increase monolithic earth thickness to 600 mm with minimal north-only fenestration.",
+        "targetMetric": "Decrement f = 0.04"
+      }
+    ],
+    "designChecklist": [
+      "Test local excavated soil granulometry (clay 15–20%, silt 20%, sand/gravel 60–65%) prior to formwork.",
+      "Compact lifts in 120 mm layers to achieve dry density ≥ 2,050 kg/m³.",
+      "Never apply vapor-impermeable acrylic paint over rammed earth; use breathable mineral silicate only.",
+      "Protect wall tops with cantilevered terracotta or zinc copings with 40 mm drip edges.",
+      "Integrate horizontal lime-stabilized erosion check courses every 900 mm vertically."
+    ],
+    "precedent": {
+      "project": "Haus Rauch (Schlins) & Nk’Mip Desert Cultural Centre",
+      "architect": "Martin Rauch / Boltshauser Architekten",
+      "location": "Vorarlberg, Austria / BC, Canada",
+      "comparison": "Benchmark for load-bearing rammed earth thermal lag (14h) and erosion check courses; enhanced for Algeria with a 100 mm cork-PCM thermal break core.",
+      "photo": "kdp-export/precedents/prec_haus_rauch.jpg"
+    }
+  },
+  "passive-radiative-cooling-vault": {
+    "equations": [
+      {
+        "name": "Net Sub-Ambient Radiative Cooling Power",
+        "formula": "P<sub>net</sub>(T<sub>s</sub>) = P<sub>rad</sub>(T<sub>s</sub>) − P<sub>atm</sub>(T<sub>amb</sub>) − P<sub>sun</sub> − P<sub>cond+conv</sub>",
+        "variables": "BaSO<sub>4</sub> / PTFE photonic coating: solar reflectance ρ<sub>sol</sub> = 0.96, atmospheric window (8–13 μm) emissivity ε<sub>LW</sub> = 0.95."
+      },
+      {
+        "name": "Capillary Vault Radiant Heat Absorption",
+        "formula": "q<sub>vault</sub> = h<sub>r+c</sub> · (T<sub>room</sub> − T<sub>vault</sub>)",
+        "variables": "h<sub>r+c</sub> ≈ 10.5 W/m<sup>2</sup>·K for cooled vaulted ceiling, delivering 65–85 W/m<sup>2</sup> silent cooling."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Radiative Sky Emitter",
+        "material": "BaSO<sub>4</sub> Photonic Cooling Membrane",
+        "thicknessMm": "2",
+        "lambda": "Coat",
+        "rValue": "ε = 0.95 / ρ = 0.96"
+      },
+      {
+        "layer": "02 Heat Transfer Deck",
+        "material": "High-Conductivity Aluminum-Hydronic Fin",
+        "thicknessMm": "4",
+        "lambda": "205.0",
+        "rValue": "0.00"
+      },
+      {
+        "layer": "03 Structural Vault",
+        "material": "Compressed Earth-Lime Catalan Vault",
+        "thicknessMm": "120",
+        "lambda": "0.850",
+        "rValue": "0.14"
+      },
+      {
+        "layer": "04 Interior Radiant Face",
+        "material": "Capillary Polypropylene Mats in Lime Plaster",
+        "thicknessMm": "25",
+        "lambda": "0.900",
+        "rValue": "0.03"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Algiers / Bejaïa",
+        "recommendation": "Monitor dew-point sensor in capillary vault loop to keep supply water ≥ 1.5°C above indoor T<sub>dew</sub>.",
+        "targetMetric": "Sub-ambient −4.8°C"
+      },
+      {
+        "zone": "Zone B — Clear-Sky Plateaus",
+        "location": "Djelfa / El Bayadh",
+        "recommendation": "Clear low-humidity skies maximize 8–13 μm atmospheric window transmission up to 110 W/m².",
+        "targetMetric": "COP<sub>passive</sub> &gt; 25"
+      },
+      {
+        "zone": "Zone C — Desert Night Sink",
+        "location": "Adrar / Ouargla",
+        "recommendation": "Combine nocturnal radiative water chilling with 5,000 L insulated buffer tank for daytime vault circulation.",
+        "targetMetric": "85 W/m² ceiling sink"
+      }
+    ],
+    "designChecklist": [
+      "Verify sky view factor (SVF ≥ 0.85) of roof emitter unobstructed by parapets or HVAC equipment.",
+      "Install automated 3-way mixing valve linked to indoor dew-point sensor to prevent ceiling condensation.",
+      "Specify self-cleaning hydrophobic topcoat to maintain solar reflectance ρ ≥ 0.94 despite dust.",
+      "Pressure-test capillary polypropylene loops at 6 bar for 24 hours before applying lime plaster.",
+      "Route vault thrust into perimeter reinforced concrete ring beams."
+    ],
+    "precedent": {
+      "project": "Pines Calyx Rammed-Chalk Catalan Vaults & SkyCool Systems",
+      "architect": "Helionix Designs / Stanford Radiative Group",
+      "location": "Dover, UK / California, USA",
+      "comparison": "Combines thin-shell Catalan vault acoustics and thermal mass with photonic BaSO₄ sub-ambient sky radiation (ε = 0.95) for silent capillary ceiling cooling.",
+      "photo": "kdp-export/precedents/prec_pines_calyx.jpg"
+    }
+  },
+  "geothermal-eahe-solar-chimney": {
+    "equations": [
+      {
+        "name": "Earth-to-Air Heat Exchanger (EAHE) Exponential Attenuation",
+        "formula": "T<sub>air</sub>(L) = T<sub>soil</sub> + (T<sub>in</sub> − T<sub>soil</sub>) · exp(−(U<sub>pipe</sub> · π · D · L) / (ṁ<sub>a</sub> · c<sub>p,a</sub>))",
+        "variables": "D = 250 mm antimicrobial HDPE, L = 35 m buried at 3.2 m depth (T<sub>soil</sub> = 18.5°C), attenuating +38°C intake to +21.4°C."
+      },
+      {
+        "name": "Solar Chimney Buoyancy Mass Flow Rate",
+        "formula": "ṁ<sub>a</sub> = C<sub>d</sub> · A<sub>out</sub> · ρ<sub>a</sub> · √(2 · g · H<sub>chimney</sub> · (T<sub>chim</sub> − T<sub>amb</sub>) / T<sub>amb</sub>)",
+        "variables": "H<sub>chimney</sub> = 6.2 m black-anodized absorber shaft, generating ΔP = 18 Pa suction and 4.8 ACH."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Subterranean Matrix",
+        "material": "Undisturbed Calcareous Clay at −3,200 mm",
+        "thicknessMm": "Infinite",
+        "lambda": "1.600",
+        "rValue": "Thermal Sink"
+      },
+      {
+        "layer": "02 EAHE Conduit",
+        "material": "Silver-Ion Antimicrobial Corrugated HDPE",
+        "thicknessMm": "Ø250",
+        "lambda": "0.450",
+        "rValue": "0.02"
+      },
+      {
+        "layer": "03 Solar Chimney Glazing",
+        "material": "Low-Iron Tempered Solar Glass",
+        "thicknessMm": "10",
+        "lambda": "1.000",
+        "rValue": "0.18"
+      },
+      {
+        "layer": "04 Chimney Absorber",
+        "material": "Selective Black-Anodized Aluminum Plate",
+        "thicknessMm": "3",
+        "lambda": "205.0",
+        "rValue": "α = 0.94"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Mostaganem / Skikda",
+        "recommendation": "Maintain 2% pipe slope to condensate sump pit because humid sea air condenses inside −3.2 m tubes.",
+        "targetMetric": "ΔT = −16.6 K intake"
+      },
+      {
+        "zone": "Zone B — High Plateau",
+        "location": "Sétif / Bordj Bou Arréridj",
+        "recommendation": "In winter, EAHE pre-warms +2°C outdoor air to +16°C before entering heat recovery ventilator.",
+        "targetMetric": "T<sub>soil</sub> = 17.5°C"
+      },
+      {
+        "zone": "Zone C — Arid Southern Belt",
+        "location": "Biskra / El Oued",
+        "recommendation": "Bury pipes at −4.0 m depth and extend length to 45 m to counter +46°C peak intake.",
+        "targetMetric": "4.8 ACH zero-fan"
+      }
+    ],
+    "designChecklist": [
+      "Place windward intake tower in shaded vegetated zone at least 2,000 mm above dusty ground level.",
+      "Install MERV-13 / F7 pleated intake filter box with tool-free inspection hatch.",
+      "Guarantee continuous 2% downward grade along entire 35 m pipe run to sealed condensate siphon.",
+      "Maintain minimum 1,200 mm center-to-center spacing between parallel EAHE trenches to prevent thermal saturation.",
+      "Insulate solar chimney rear wall with 100 mm rockwool to avoid heat transfer back into occupied rooms."
+    ],
+    "precedent": {
+      "project": "Torrent Research Centre & ZCB Zero Carbon Building",
+      "architect": "Abhikram / Ronald Lu & Partners",
+      "location": "Ahmedabad, India / Hong Kong",
+      "comparison": "Classic passive downdraught & earth-air labyrinth benchmarks; calibrated here at −3.2 m calcareous soil depth with antimicrobial HDPE conduits and solar chimney extraction.",
+      "photo": "kdp-export/precedents/prec_torrent_centre.jpg"
+    }
+  },
+  "mass-timber-clt-thermodynamics": {
+    "equations": [
+      {
+        "name": "Greenhouse Buffer Solar Gain & Night Purge",
+        "formula": "Q<sub>buffer</sub> = I<sub>sol</sub> · A<sub>glass</sub> · g<sub>eff</sub> − U<sub>ext</sub> · A<sub>glass</sub> · (T<sub>buf</sub> − T<sub>ext</sub>) − Q<sub>vent</sub>",
+        "variables": "1,400 mm glazed buffer acts as winter solar pre-heater (+8°C above ambient) and summer vented shade."
+      },
+      {
+        "name": "Biogenic Carbon Sequestration Balance",
+        "formula": "C<sub>net</sub> = C<sub>embodied,A1-A3</sub> − C<sub>biogenic,CLT</sub>",
+        "variables": "5-ply CLT (180 mm) sequesters approx. −720 kgCO<sub>2</sub>e/m<sup>3</sup>, achieving net carbon-negative structure."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Structural Core",
+        "material": "5-Ply Cross-Laminated Timber (CLT C24)",
+        "thicknessMm": "180",
+        "lambda": "0.120",
+        "rValue": "1.50"
+      },
+      {
+        "layer": "02 Exterior Insulation",
+        "material": "High-Density Wood-Fiber Board",
+        "thicknessMm": "140",
+        "lambda": "0.038",
+        "rValue": "3.68"
+      },
+      {
+        "layer": "03 Weather Membrane",
+        "material": "Vapor-Open Wind-Tight Membrane (sd = 0.03m)",
+        "thicknessMm": "1",
+        "lambda": "Membrane",
+        "rValue": "0.00"
+      },
+      {
+        "layer": "04 Cladding",
+        "material": "Charred Larch / Cedar Ventilated Rainscreen",
+        "thicknessMm": "22 (+30 air)",
+        "lambda": "0.130",
+        "rValue": "0.17"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Algiers / Jijel",
+        "recommendation": "Open 100% of buffer roof louvers May–October to prevent greenhouse overheating.",
+        "targetMetric": "U = 0.19 W/m²·K"
+      },
+      {
+        "zone": "Zone B — Mountainous Atlas",
+        "location": "Tizi Ouzou / Kabylie",
+        "recommendation": "Ideal winter passive solar buffer; pair exposed interior CLT with 50 mm screed for thermal mass.",
+        "targetMetric": "−68% embodied CO₂"
+      },
+      {
+        "zone": "Zone C — Dry Continental",
+        "location": "Batna / Khenchela",
+        "recommendation": "Specify UV-stable exterior mineral wood-fiber render for wildfire & dry sun durability.",
+        "targetMetric": "REI 60 fire rating"
+      }
+    ],
+    "designChecklist": [
+      "Verify PEFC/FSC certification and moisture content (12% ± 2%) of CLT panels upon site delivery.",
+      "Isolate CLT base walls on 300 mm concrete/stone plinth with EPDM capillary break.",
+      "Detail charred/ventilated cladding with insect mesh at bottom and top 30 mm air gaps.",
+      "Seal all CLT panel joints with airtight vapor-variable tapes to meet ≤ 0.6 ACH @ 50 Pa.",
+      "Protect exposed interior CLT against UV yellowing with water-based silicate oil."
+    ],
+    "precedent": {
+      "project": "Tamedia Office Building & Dalston Works CLT Housing",
+      "architect": "Shigeru Ban / Waugh Thistleton Architects",
+      "location": "Zurich, Switzerland / London, UK",
+      "comparison": "Illustrates precision CNC mass-timber joinery and −720 kgCO₂e/m³ biogenic carbon storage, paired with a Mediterranean ventilated greenhouse buffer.",
+      "photo": "kdp-export/precedents/prec_tamedia_zurich.jpg"
+    }
+  },
+  "kinetic-parametric-shading-physics": {
+    "equations": [
+      {
+        "name": "Solar Profile Angle & Louver Tilt Optimization",
+        "formula": "tan(Ω) = tan(α<sub>s</sub>) / cos(γ<sub>s</sub> − γ<sub>f</sub>)",
+        "variables": "Ω: vertical solar profile angle on facade, α<sub>s</sub>: solar altitude, γ<sub>s</sub> − γ<sub>f</sub>: solar-wall azimuth difference."
+      },
+      {
+        "name": "Useful Daylight Illuminance (UDI 300–3,000 lux)",
+        "formula": "SHGC<sub>dynamic</sub> ∈ [0.11 (closed), 0.58 (open)]",
+        "variables": "Algorithmic origami fins maintain DGP &lt; 0.20 (imperceptible glare) while achieving sDA = 82%."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Kinetic Screen",
+        "material": "Perforated Anodized Aluminum / GFRP Fins",
+        "thicknessMm": "4 (320mm deep)",
+        "lambda": "Dynamic",
+        "rValue": "Shading Screen"
+      },
+      {
+        "layer": "02 Sub-Frame",
+        "material": "Thermally Broken Stainless Steel Outriggers",
+        "thicknessMm": "400",
+        "lambda": "Thermal Break",
+        "rValue": "0.18"
+      },
+      {
+        "layer": "03 Curtain Wall",
+        "material": "Double Solar-Control Low-E Glazing",
+        "thicknessMm": "32",
+        "lambda": "Ug = 1.10",
+        "rValue": "0.91"
+      },
+      {
+        "layer": "04 Interior Blind",
+        "material": "Acoustic Micro-Perforated Roller Shade",
+        "thicknessMm": "2",
+        "lambda": "0.150",
+        "rValue": "0.05"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Algiers Business District",
+        "recommendation": "Use marine-grade 25-micron anodized aluminum (EN 12373) against salt mist corrosion.",
+        "targetMetric": "SHGC = 0.11 min"
+      },
+      {
+        "zone": "Zone B — East/West Facades",
+        "location": "Oran / Constantine",
+        "recommendation": "Deploy vertical kinetic twisting louvers on West facades to block low afternoon sun.",
+        "targetMetric": "−64% cooling load"
+      },
+      {
+        "zone": "Zone C — High Irradiance South",
+        "location": "Ouargla / Hassi Messaoud",
+        "recommendation": "Limit perforation ratio to 18% and integrate fail-safe storm-stow wind anemometer.",
+        "targetMetric": "DGP &lt; 0.20"
+      }
+    ],
+    "designChecklist": [
+      "Program fail-safe wind sensor to lock all kinetic louvers flat against facade if gusts &gt; 75 km/h.",
+      "Use brushless DC actuators with local rooftop PV battery backup for off-grid resilience.",
+      "Provide catwalk or maintenance rail in 400 mm outrigger zone for actuator inspection.",
+      "Run annual Grasshopper/Ladybug radiance simulation to validate sDA ≥ 80% before fabrication.",
+      "Include manual override switches per office bay for occupant agency."
+    ],
+    "precedent": {
+      "project": "Al Bahar Towers Dynamic Origami Mashrabiya",
+      "architect": "Aedas Architects",
+      "location": "Abu Dhabi, UAE",
+      "comparison": "Iconic precedent for solar-tracking dynamic facade shading cutting solar gain by &gt; 50%; scaled down here to low-maintenance modular architectural louvers.",
+      "photo": "kdp-export/precedents/prec_al_bahar.jpg"
+    }
+  },
+  "modern-courtyard-bioclimatic-physics": {
+    "equations": [
+      {
+        "name": "Courtyard Aspect Ratio & Night Radiative Trap",
+        "formula": "H / W ∈ [1.2, 2.0]   ⇒   SVF ≈ 0.32 − 0.45",
+        "variables": "Balances winter midday solar access against summer mutual wall self-shading and cold-air pooling."
+      },
+      {
+        "name": "Evaporative Fountain Cooling Rate",
+        "formula": "Q<sub>fountain</sub> = h<sub>m</sub> · A<sub>water</sub> · (w<sub>sat</sub> − w<sub>air</sub>) · L<sub>v</sub>",
+        "variables": "Shallow 12 m<sup>2</sup> limestone basin depresses courtyard microclimate temperature by ΔT = −4.5°C to −6.0°C."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Courtyard Facade",
+        "material": "Lime-Washed Brick & Calcareous Stone",
+        "thicknessMm": "350",
+        "lambda": "0.780",
+        "rValue": "0.45"
+      },
+      {
+        "layer": "02 Shading Arcade",
+        "material": "Timber & Terracotta Mashrabiya Screen",
+        "thicknessMm": "120",
+        "lambda": "0.140",
+        "rValue": "Shading"
+      },
+      {
+        "layer": "03 Basin Paving",
+        "material": "Honed Limestone over Waterproofed Slab",
+        "thicknessMm": "180",
+        "lambda": "1.500",
+        "rValue": "0.12"
+      },
+      {
+        "layer": "04 Windcatcher Tower",
+        "material": "Insulated Masonry Malqaf Shaft",
+        "thicknessMm": "250",
+        "lambda": "0.600",
+        "rValue": "0.42"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Urban",
+        "location": "Algiers Casbah / Mostaganem",
+        "recommendation": "Aspect ratio H/W = 1.4 with upper operable skylight louvres for continuous sea-breeze siphon.",
+        "targetMetric": "ΔT = −4.8°C court"
+      },
+      {
+        "zone": "Zone B — Continental Plateau",
+        "location": "Tlemcen / Constantine",
+        "recommendation": "Add retractable polycarbonate winter canopy over courtyard to retain daytime solar heat.",
+        "targetMetric": "−52% winter load"
+      },
+      {
+        "zone": "Zone C — Saharan Medina",
+        "location": "Ghardaïa / El Oued",
+        "recommendation": "Increase H/W to 2.0–2.4 for deep canyon shading all day and nocturnal cool pool.",
+        "targetMetric": "RH +12% buffer"
+      }
+    ],
+    "designChecklist": [
+      "Orient windcatcher (Malqaf) scoop toward prevailing summer NW/NE cooling breeze.",
+      "Position operable low courtyard doors opposite high leeward clerestory vents for cross-purge.",
+      "Specify high-albedo (ρ ≥ 0.72) lime wash on upper courtyard walls to bounce diffuse daylight downward.",
+      "Recirculate basin water via 15 W solar DC pump to prevent stagnation and boost evaporation.",
+      "Plant deciduous climbing vines or bitter-orange trees for summer shade and winter sun."
+    ],
+    "precedent": {
+      "project": "Ghardaïa M’zab Vernacular & House in Serra d’Almos",
+      "architect": "Studio Anne Holtrop / Ravetllat-Ribas / North African Vernacular",
+      "location": "M’zab Valley, Algeria / Catalonia, Spain",
+      "comparison": "Synthesizes Algerian courtyard aspect ratios (H/W = 1.4) and evaporative water basins with contemporary minimalist glazing and Malqaf windcatchers.",
+      "photo": "assets/photo-courtyard-pool.jpg"
+    }
+  },
+  "solar-envelope-bipv-international": {
+    "equations": [
+      {
+        "name": "BIPV Temperature-Derated Power Output",
+        "formula": "P<sub>pv</sub> = G<sub>inc</sub> · A<sub>pv</sub> · η<sub>stc</sub> · [1 − β<sub>T</sub> · (T<sub>cell</sub> − 25°C)]",
+        "variables": "β<sub>T</sub> = −0.34%/°C (N-type TOPCon/HJT); rear-ventilated 80 mm air gap lowers T<sub>cell</sub> by 14°C."
+      },
+      {
+        "name": "Self-Consumption & Net-Zero Balance",
+        "formula": "EUI<sub>net</sub> = E<sub>demand</sub> − E<sub>BIPV</sub> ≤ 15 kWh/m<sup>2</sup>·yr",
+        "variables": "Bifacial terracotta-tinted BIPV tiles achieve η = 19.5% while preserving historic/aesthetic harmony."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Active Solar Skin",
+        "material": "Satin-Textured Bifacial BIPV Glass-Glass",
+        "thicknessMm": "12",
+        "lambda": "1.000",
+        "rValue": "0.01"
+      },
+      {
+        "layer": "02 Rear Cooling Gap",
+        "material": "Open Chimney Ventilation Cavity",
+        "thicknessMm": "80",
+        "lambda": "Convective",
+        "rValue": "0.18"
+      },
+      {
+        "layer": "03 Thermal Insulation",
+        "material": "Mineral Rockwool Slab (Class A1)",
+        "thicknessMm": "160",
+        "lambda": "0.035",
+        "rValue": "4.57"
+      },
+      {
+        "layer": "04 Structural Backing",
+        "material": "Reinforced Concrete / Masonry Core",
+        "thicknessMm": "200",
+        "lambda": "1.750",
+        "rValue": "0.11"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Mostaganem / Algiers",
+        "recommendation": "Tilt rooftop BIPV at 30°–32° south for optimal annual yield (1,680 kWh/kWp·yr).",
+        "targetMetric": "1,680 kWh/kWp"
+      },
+      {
+        "zone": "Zone B — High Irradiance",
+        "location": "Djelfa / Laghouat",
+        "recommendation": "Use micro-inverters or string optimizers to eliminate partial shading losses across facade.",
+        "targetMetric": "1,920 kWh/kWp"
+      },
+      {
+        "zone": "Zone C — Saharan Extreme",
+        "location": "Tamanrasset / Adrar",
+        "recommendation": "Enlarge rear ventilation cavity to 120 mm and select low-β N-type cells for +48°C ambient.",
+        "targetMetric": "β = −0.29%/°C"
+      }
+    ],
+    "designChecklist": [
+      "Ensure 80–120 mm continuous open air path behind facade BIPV panels to prevent thermal derating.",
+      "Specify anti-reflective satin glass finish to eliminate neighborhood glare complaints.",
+      "Run DC cabling in fire-rated metallic conduits with rapid-shutdown isolators per IEC 62548.",
+      "Design safe rooftop anchor points or facade access for periodic dust washing.",
+      "Pair generation profile with daytime heat-pump/DHW thermal storage for &gt; 65% self-consumption."
+    ],
+    "precedent": {
+      "project": "Copenhagen International School & SwissTech Convention Center",
+      "architect": "C.F. Møller / Richter Dahl Rocha",
+      "location": "Copenhagen, Denmark / Lausanne, Switzerland",
+      "comparison": "Demonstrates colored/satin-textured BIPV facade integration without visual glare, achieving high architectural craft alongside 1,680+ kWh/kWp·yr generation.",
+      "photo": "kdp-export/precedents/prec_copenhagen_bipv.jpg"
+    }
+  },
+  "passive-envelope-thermodynamics": {
+    "equations": [
+      {
+        "name": "Optimal Fixed Overhang Projection",
+        "formula": "L<sub>overhang</sub> = H<sub>window</sub> / tan(α<sub>summer</sub>)",
+        "variables": "At latitude 36°N (α<sub>summer</sub> = 77.5°), a 700–1,200 mm projection blocks 100% of June noon sun while admitting 30.5° winter sun."
+      },
+      {
+        "name": "Linear Thermal Bridge Loss (Ψ-Value)",
+        "formula": "H<sub>T</sub> = Σ(U<sub>i</sub> · A<sub>i</sub>) + Σ(Ψ<sub>k</sub> · l<sub>k</sub>) + Σχ<sub>j</sub>",
+        "variables": "Continuous exterior insulation (ITE) reduces Ψ<sub>slab-edge</sub> from 0.65 to &lt; 0.04 W/m·K."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Finish",
+        "material": "Mineral Lime-Silicate Render (ρ = 0.75)",
+        "thicknessMm": "15",
+        "lambda": "0.800",
+        "rValue": "0.02"
+      },
+      {
+        "layer": "02 Continuous ITE",
+        "material": "Expanded Cork / Wood-Fiber Board",
+        "thicknessMm": "140",
+        "lambda": "0.039",
+        "rValue": "3.59"
+      },
+      {
+        "layer": "03 Thermal Mass Core",
+        "material": "Solid Hollow Clay Brick / Concrete",
+        "thicknessMm": "200",
+        "lambda": "0.650",
+        "rValue": "0.31"
+      },
+      {
+        "layer": "04 Interior Plaster",
+        "material": "Gypsum-Lime Hygroscopic Plaster",
+        "thicknessMm": "15",
+        "lambda": "0.570",
+        "rValue": "0.03"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Algiers / Annaba",
+        "recommendation": "Set WWR to 35% South, 15% North, and ≤ 10% West with external shutters.",
+        "targetMetric": "U = 0.24 W/m²·K"
+      },
+      {
+        "zone": "Zone B — Cold Winter Highlands",
+        "location": "Sétif / Tiaret",
+        "recommendation": "Increase ITE insulation to 160 mm and specify triple glazing (Uw ≤ 0.90 W/m²·K).",
+        "targetMetric": "Heating &lt; 15 kWh/m²"
+      },
+      {
+        "zone": "Zone C — Hot Arid South",
+        "location": "Biskra / Touggourt",
+        "recommendation": "High-albedo roof (ρ ≥ 0.80) + continuous exterior insulation prevents radiant ceiling heating.",
+        "targetMetric": "Ψ &lt; 0.04 W/m·K"
+      }
+    ],
+    "designChecklist": [
+      "Verify zero uninsulated concrete slab-edge protrusions (balconies must use thermal breaks).",
+      "Install windows flush with the exterior insulation plane to eliminate reveal thermal bridges.",
+      "Perform blower-door test target n<sub>50</sub> ≤ 1.0 h⁻¹ during commissioning.",
+      "Check condensation risk via Glaser / WUFI hygrothermal simulation per DIN 4108-3.",
+      "Calibrate south overhang depth for exact project latitude using solar path diagram."
+    ],
+    "precedent": {
+      "project": "2226 Lustenau (Zero-HVAC Building)",
+      "architect": "Baumschlager Eberle Architekten",
+      "location": "Lustenau, Austria",
+      "comparison": "Proves that high thermal inertia masonry + continuous exterior insulation + automated vent geometry maintains 22°C–26°C year-round without mechanical heating or chillers.",
+      "photo": "kdp-export/precedents/prec_2226_lustenau.jpg"
+    }
+  },
+  "whole-life-carbon-circularity": {
+    "equations": [
+      {
+        "name": "Whole-Life Carbon Assessment (EN 15978)",
+        "formula": "WLC = C<sub>A1-A3</sub> + C<sub>A4-A5</sub> + C<sub>B1-B7</sub> + C<sub>C1-C4</sub> − D<sub>reuse</sub>",
+        "variables": "Upfront embodied carbon (A1–A5) targets ≤ 350 kgCO<sub>2</sub>e/m<sup>2</sup> GIA via CEM III/B slag concrete and timber."
+      },
+      {
+        "name": "Design for Disassembly (DfD) Circularity Index",
+        "formula": "MCI = 1 − (0.9 / LFI)",
+        "variables": "Reversible dry bolted steel-timber connectors raise Material Circularity Indicator above 0.78."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Demountable Facade",
+        "material": "Dry-Bolted Recycled Aluminum / Timber Cassette",
+        "thicknessMm": "120",
+        "lambda": "0.038",
+        "rValue": "3.15"
+      },
+      {
+        "layer": "02 Primary Frame",
+        "material": "Reversible Bolted Glulam + Low-Clinker Piers",
+        "thicknessMm": "300",
+        "lambda": "Structural",
+        "rValue": "N/A"
+      },
+      {
+        "layer": "03 Floor Deck",
+        "material": "Dry-Screwed CLT-Lime Composite Slab",
+        "thicknessMm": "200",
+        "lambda": "0.130",
+        "rValue": "1.54"
+      },
+      {
+        "layer": "04 Interior Partitions",
+        "material": "Reconfigurable Dry-Joint Compressed Earth Blocks",
+        "thicknessMm": "100",
+        "lambda": "0.750",
+        "rValue": "0.13"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Urban Renovation",
+        "location": "Algiers / Oran",
+        "recommendation": "Prioritize adaptive reuse of existing RC frames before any demolition; saves 60% A1–A3 carbon.",
+        "targetMetric": "≤ 320 kgCO₂e/m²"
+      },
+      {
+        "zone": "Zone B — Regional Quarries",
+        "location": "Tlemcen / Guelma",
+        "recommendation": "Replace Portland CEM I with local pozzolanic / limestone-calcined clay cement (LC3).",
+        "targetMetric": "−40% cement CO₂"
+      },
+      {
+        "zone": "Zone C — Desert Modular",
+        "location": "Hassi Messaoud / Tindouf",
+        "recommendation": "Use dry-bolted modular structural grids enabling full relocation at end of lease.",
+        "targetMetric": "85% reusable mass"
+      }
+    ],
+    "designChecklist": [
+      "Require Environmental Product Declarations (EPDs) for concrete, steel, and insulation.",
+      "Replace chemical adhesives and polyurethane foams with dry mechanical bolts and sheep/wood wool.",
+      "Tag every primary structural element in BIM with Material Passport ID and alloy/grade.",
+      "Specify minimum 60% recycled steel reinforcement (EAF route) in structural notes.",
+      "Design adaptable 6.0 m × 6.0 m structural grid to support future programmatic conversion."
+    ],
+    "precedent": {
+      "project": "Circular Building Pavilion & Madaster Material Passport",
+      "architect": "Arup / 3XN GXN",
+      "location": "London, UK / Amsterdam, Netherlands",
+      "comparison": "Sets the benchmark for reversible bolted connections (Design for Disassembly) and Material Circularity Index (MCI &gt; 0.78).",
+      "photo": "kdp-export/precedents/prec_circular_building.jpg"
+    }
+  },
+  "educational-morphology-acoustics": {
+    "equations": [
+      {
+        "name": "Sabine Classroom Reverberation Time",
+        "formula": "RT<sub>60</sub> = (0.161 · V) / Σ(S<sub>i</sub> · α<sub>i</sub>)",
+        "variables": "Target RT<sub>60</sub> ≤ 0.45 s for primary classrooms (V = 180 m<sup>3</sup>) ensuring Speech Transmission Index STI ≥ 0.70."
+      },
+      {
+        "name": "Bilateral Daylight Factor (DF) Uniformity",
+        "formula": "DF = (E<sub>in</sub> / E<sub>ext</sub>) × 100% ∈ [2.5%, 5.0%]",
+        "variables": "Sawtooth north clerestories prevent direct glare while delivering uniform 350–500 lux across all desks."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Roof Clerestory",
+        "material": "North-Facing Sawtooth Glulam + Acoustic Deck",
+        "thicknessMm": "240",
+        "lambda": "0.038",
+        "rValue": "4.20"
+      },
+      {
+        "layer": "02 Ceiling Absorption",
+        "material": "Slotted Wood-Wool Acoustic Baffles (αw = 0.85)",
+        "thicknessMm": "35",
+        "lambda": "0.090",
+        "rValue": "0.39"
+      },
+      {
+        "layer": "03 Classroom Envelope",
+        "material": "Insulated Cavity Brick + Acoustic Wall Panels",
+        "thicknessMm": "320",
+        "lambda": "0.040",
+        "rValue": "2.80"
+      },
+      {
+        "layer": "04 Floor Finish",
+        "material": "Natural Linoleum over Acoustic Cork Underlay",
+        "thicknessMm": "10",
+        "lambda": "0.170",
+        "rValue": "0.06"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Algiers / Tipaza",
+        "recommendation": "Orient sawtooth clerestories strictly North (0° ± 15°) for glare-free diffuse daylight.",
+        "targetMetric": "RT₆₀ ≤ 0.45 s"
+      },
+      {
+        "zone": "Zone B — High Plateau",
+        "location": "Sétif / Batna",
+        "recommendation": "Include acoustic-lined heat-recovery trickle vents to keep CO₂ &lt; 800 ppm in winter.",
+        "targetMetric": "STI ≥ 0.72"
+      },
+      {
+        "zone": "Zone C — Arid Regions",
+        "location": "Biskra / Béchar",
+        "recommendation": "Use deep shaded exterior learning verandas that double as acoustic buffer zones.",
+        "targetMetric": "DF = 3.5% uniform"
+      }
+    ],
+    "designChecklist": [
+      "Target background mechanical/HVAC noise ≤ 30 dBA (NC 25) in every classroom.",
+      "Specify solid-core acoustic doors (R<sub>w</sub> ≥ 38 dB) with drop-down perimeter seals.",
+      "Cover at least 60% of classroom ceiling area with Class A sound-absorbing wood-wool baffles.",
+      "Eliminate parallel smooth hard walls where flutter echo occurs; use angled timber bookshelves.",
+      "Provide automated CO₂-triggered high-level night-purge clerestory actuators."
+    ],
+    "precedent": {
+      "project": "Gando Primary School & Lycée Schorge",
+      "architect": "Diébédo Francis Kéré (Pritzker Laureate)",
+      "location": "Gando & Koudougou, Burkina Faso",
+      "comparison": "Masterclass in passive school cross-ventilation, overhanging double-roof thermal buffers, and diffuse glare-free classroom daylighting.",
+      "photo": "kdp-export/precedents/prec_gando_school.jpg"
+    }
+  },
+  "ventilated-facade-skins": {
+    "equations": [
+      {
+        "name": "Ventilated Cavity Chimney Velocity",
+        "formula": "v<sub>cav</sub> = √[(2 · g · H<sub>cav</sub> · ΔT / T<sub>avg</sub>) / (ξ<sub>in</sub> + ξ<sub>out</sub> + f · H<sub>cav</sub> / D<sub>h</sub>)]",
+        "variables": "50 mm open air gap reduces solar heat gain transmitted to interior backing wall by up to 48%."
+      },
+      {
+        "name": "Solar Radiation Attenuation Factor",
+        "formula": "q<sub>net,wall</sub> = q<sub>direct</sub> · (1 − α<sub>shade</sub>) · (1 − η<sub>vent</sub>)",
+        "variables": "Terracotta/ceramic louver rainscreen intercepts 78% of direct irradiance prior to insulation face."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Rainscreen",
+        "material": "Extruded Terracotta Baguette / Ceramic Tile",
+        "thicknessMm": "30",
+        "lambda": "0.950",
+        "rValue": "0.03"
+      },
+      {
+        "layer": "02 Chimney Air Gap",
+        "material": "Continuous Ventilated Cavity",
+        "thicknessMm": "50",
+        "lambda": "Convective",
+        "rValue": "0.18"
+      },
+      {
+        "layer": "03 Continuous Insulation",
+        "material": "Black-Faced Hydrophobic Rockwool",
+        "thicknessMm": "120",
+        "lambda": "0.035",
+        "rValue": "3.43"
+      },
+      {
+        "layer": "04 Structural Backing",
+        "material": "Reinforced Concrete / Hollow Block",
+        "thicknessMm": "200",
+        "lambda": "1.100",
+        "rValue": "0.18"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Oran / Mostaganem",
+        "recommendation": "Specify anodized 6063-T6 aluminum rails and AISI 316 anchors to resist marine chlorides.",
+        "targetMetric": "−48% solar gain"
+      },
+      {
+        "zone": "Zone B — High Winds / Highlands",
+        "location": "Constantine / Tiaret",
+        "recommendation": "Keep open joint widths ≤ 8 mm and verify wind-uplift bracket spacing per Eurocode 1.",
+        "targetMetric": "U = 0.25 W/m²·K"
+      },
+      {
+        "zone": "Zone C — Arid Sandstorm Zones",
+        "location": "Ouargla / Adrar",
+        "recommendation": "Add angled self-cleaning drip profiles at base joints to shed fine dust accumulation.",
+        "targetMetric": "Class A1 fire-safe"
+      }
+    ],
+    "designChecklist": [
+      "Include thermal break polyamide pads behind every aluminum wall bracket to cut point bridges (χ).",
+      "Provide unobstructed 50 mm intake vent at ground soffit and exhaust vent under roof coping.",
+      "Specify perforated stainless steel rodent/insect mesh at both cavity bottom and top.",
+      "Use black UV-resistant breather fleece over rockwool so open joints appear cleanly shadowed.",
+      "Verify horizontal fire cavity barriers at every floor slab line per local fire codes."
+    ],
+    "precedent": {
+      "project": "Fondation Jérôme Seydoux-Pathé & Ceramic Rainscreen Studies",
+      "architect": "Renzo Piano Building Workshop",
+      "location": "Paris, France / Mediterranean Basin",
+      "comparison": "Demonstrates ventilated double-skin ceramic louver rainscreens that cut direct facade solar transmission by 48% via open-joint chimney convection.",
+      "photo": "kdp-export/precedents/prec_piano_terracotta.jpg"
+    }
+  },
+  "urban-microclimate-albedo": {
+    "equations": [
+      {
+        "name": "Surface Urban Heat Island (SUHI) Radiative Balance",
+        "formula": "T<sub>surf</sub> ∝ (1 − ρ<sub>albedo</sub>) · I<sub>sol</sub> − ε · σ · T<sub>surf</sub><sup>4</sup> − LE<sub>evap</sub>",
+        "variables": "Increasing urban paving albedo from ρ = 0.15 (asphalt) to ρ = 0.65 (limestone) drops surface T by 12°C–16°C."
+      },
+      {
+        "name": "Physiological Equivalent Temperature (PET) Reduction",
+        "formula": "ΔPET = f(ΔT<sub>mrt</sub>, Δv<sub>wind</sub>, ΔRH)",
+        "variables": "Combining permeable paving, tree canopy (LAI = 3.5), and street canyons cuts outdoor PET by 7.5°C."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Surface Wearing Course",
+        "material": "Light Calcareous Permeable Paver (ρ = 0.62)",
+        "thicknessMm": "80",
+        "lambda": "1.450",
+        "rValue": "0.06"
+      },
+      {
+        "layer": "02 Bedding Layer",
+        "material": "Washed Crushed Basalt Aggregate (2–5 mm)",
+        "thicknessMm": "40",
+        "lambda": "1.200",
+        "rValue": "0.03"
+      },
+      {
+        "layer": "03 Stormwater Reservoir",
+        "material": "Open-Graded Porous Crushed Stone",
+        "thicknessMm": "250",
+        "lambda": "Porous",
+        "rValue": "35% void"
+      },
+      {
+        "layer": "04 Subgrade Interface",
+        "material": "Non-Woven Geotextile + Native Soil",
+        "thicknessMm": "2",
+        "lambda": "Filter",
+        "rValue": "Infiltration"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Cities",
+        "location": "Algiers / Oran Boulevards",
+        "recommendation": "Orient primary urban avenues parallel to summer sea breeze (NE–SW) to flush street heat.",
+        "targetMetric": "−14°C surface T"
+      },
+      {
+        "zone": "Zone B — Dense Inland Towns",
+        "location": "Blida / Constantine",
+        "recommendation": "Replace dark roofs with cool high-albedo coatings (SRI ≥ 85) and shade 40% of sidewalks.",
+        "targetMetric": "−7.5°C outdoor PET"
+      },
+      {
+        "zone": "Zone C — Desert Urbanism",
+        "location": "Ghardaïa / El Oued",
+        "recommendation": "Avoid glaring pure-white vertical facades at eye level; use matte ochre/limestone (ρ = 0.55) + arcades.",
+        "targetMetric": "100% runoff capture"
+      }
+    ],
+    "designChecklist": [
+      "Target Solar Reflectance Index SRI ≥ 78 for horizontal roofs and SRI ≥ 50 for pedestrian plazas.",
+      "Design permeable tree pits connected to bioswales to irrigate shade trees passively via storm runoff.",
+      "Limit impervious asphalt street width to minimum vehicular necessity; prioritize shaded pedestrian arcades.",
+      "Model pedestrian-level wind comfort and T<sub>mrt</sub> via ENVI-met microclimate simulation.",
+      "Specify native drought-tolerant flora (Olea europaea, Ceratonia siliqua, Lavandula) with zero turfgrass."
+    ],
+    "precedent": {
+      "project": "Barcelona Superilles (Superblocks) & Athens Cool Paving Initiative",
+      "architect": "BCN Ecologia / University of Athens",
+      "location": "Barcelona, Spain / Athens, Greece",
+      "comparison": "Empirical proof that high-albedo permeable limestone paving (ρ = 0.62) + tree canopy cuts outdoor Physiological Equivalent Temperature (PET) by 7.5°C.",
+      "photo": "kdp-export/precedents/prec_barcelona_superilles.jpg"
+    }
+  },
+  "hempcrete-thermochromic-hydrogel-envelope": {
+    "equations": [
+      {
+        "name": "Hemp-Lime Moisture Buffering & Carbon Sequestration",
+        "formula": "MBV<sub>hemp</sub> = 2.45 g/(m<sup>2</sup>·%RH) ,   C<sub>net</sub> = −108 kgCO<sub>2</sub>e/m<sup>3</sup>",
+        "variables": "300 mm monolithic hempcrete (ρ = 330 kg/m³) acts as vapor-open hygroscopic buffer and carbon-negative wall core."
+      },
+      {
+        "name": "Thermochromic Hydrogel Lower Critical Solution Temp (LCST)",
+        "formula": "τ<sub>sol</sub>(T &lt; 28°C) = 0.72  →  τ<sub>sol</sub>(T &gt; 32°C) = 0.19",
+        "variables": "PNIPAM-hydrogel interlayer autonomously transitions from transparent to light-scattering milky state above LCST = 30.5°C."
+      }
+    ],
+    "assembly": [
+      {
+        "layer": "01 Exterior Mineral Coat",
+        "material": "Hydraulic Lime-Hemp Breathable Render",
+        "thicknessMm": "20",
+        "lambda": "0.700",
+        "rValue": "0.03"
+      },
+      {
+        "layer": "02 Carbon-Negative Core",
+        "material": "Cast-in-Situ Monolithic Hempcrete (330 kg/m³)",
+        "thicknessMm": "300",
+        "lambda": "0.068",
+        "rValue": "4.41"
+      },
+      {
+        "layer": "03 Timber Stud Frame",
+        "material": "Kiln-Dried Douglas Fir Structural Grid",
+        "thicknessMm": "140×60",
+        "lambda": "0.130",
+        "rValue": "Thermal Bridge Free"
+      },
+      {
+        "layer": "04 Interior Finish",
+        "material": "Vapor-Open Clay-Lime Skim Plaster",
+        "thicknessMm": "15",
+        "lambda": "0.650",
+        "rValue": "0.02"
+      }
+    ],
+    "climateCalibration": [
+      {
+        "zone": "Zone A — Coastal Mediterranean",
+        "location": "Mostaganem / Algiers",
+        "recommendation": "Pair vapor-open hempcrete with 32°C LCST thermochromic glazing on West/South apertures.",
+        "targetMetric": "U = 0.21 W/m²·K"
+      },
+      {
+        "zone": "Zone B — Semi-Arid Highlands",
+        "location": "Sétif / Tlemcen",
+        "recommendation": "Increase hempcrete wall to 350 mm for winter thermal retention without synthetic foam.",
+        "targetMetric": "−108 kgCO₂e/m³"
+      },
+      {
+        "zone": "Zone C — Arid Pre-Saharan",
+        "location": "Biskra / Laghouat",
+        "recommendation": "Protect lime render with 1,200 mm eaves and use high-albedo whitewash (ρ = 0.78).",
+        "targetMetric": "SHGC = 0.19 hot"
+      }
+    ],
+    "designChecklist": [
+      "Elevate timber sole plate and hempcrete base on 400 mm cellular-glass or stone plinth above splash zone.",
+      "Never seal hempcrete with acrylic or elastomeric paint; specify pure NHL 3.5 hydraulic lime render only.",
+      "Confirm thermochromic hydrogel glazing unit edge seals are UV-stabilized per EN 1279.",
+      "Allow 4–6 weeks drying time for cast-in-situ hempcrete before applying final interior clay-lime skim.",
+      "Provide 20 mm breathable shadow-gap reveals around timber window bucks."
+    ],
+    "precedent": {
+      "project": "Marks & Spencer Cheshire Oaks + Adnams Distribution Bio-Envelope",
+      "architect": "Mole Architects / Architype",
+      "location": "United Kingdom (2012–2024 Benchmarks)",
+      "comparison": "Demonstrates full-scale monolithic hemp-lime moisture buffering (MBV &gt; 2.2) and net-negative wall carbon, upgraded here with autonomous thermochromic hydrogel glazing for Mediterranean solar peaks.",
+      "photo": "assets/sustainable-residence.jpg"
+    }
+  }
+}

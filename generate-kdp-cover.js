@@ -11,14 +11,14 @@ if (!fs.existsSync(exportDir)) {
   fs.mkdirSync(exportDir, { recursive: true });
 }
 
-// KDP Paperback Cover Exact Math for 8.5" x 11", 48 pages, Premium Color (White Paper)
-const PAGE_COUNT = 48;
+// KDP Paperback Cover Exact Math for 8.5" x 11", 81 pages, Premium Color (White Paper)
+const PAGE_COUNT = 81;
 const PAPER_CALIPER_IN = 0.002347; // KDP Premium Color paper thickness per page
 const TRIM_W = 8.5;
 const TRIM_H = 11.0;
 const BLEED = 0.125;
-const SPINE_W = Number((PAGE_COUNT * PAPER_CALIPER_IN).toFixed(4)); // 0.1127 in
-const TOTAL_W = Number((BLEED + TRIM_W + SPINE_W + TRIM_W + BLEED).toFixed(4)); // 17.3627 in
+const SPINE_W = Number((PAGE_COUNT * PAPER_CALIPER_IN).toFixed(4)); // 0.1901 in
+const TOTAL_W = Number((BLEED + TRIM_W + SPINE_W + TRIM_W + BLEED).toFixed(4)); // 17.4401 in
 const TOTAL_H = Number((BLEED + TRIM_H + BLEED).toFixed(4)); // 11.25 in
 
 const toFileUri = (relPath) => {
@@ -399,17 +399,17 @@ const htmlContent = `<!DOCTYPE html>
           <div class="back-kicker">ABOUT THIS VOLUME · EDITION 2026</div>
           <h2>Reclaiming Thermodynamic Intelligence in Contemporary Architecture</h2>
           <p>
-            Compiled from the peer-indexed research archive of Atelier Daoudi, this inaugural compendium unites fifteen rigorous architectural dossiers spanning passive Mediterranean bioclimatism, hygromorphic kinetic wood envelopes, 3D-printed hydroceramic evaporative facades, silica aerogel Trombe matrices, and monolithic earth construction.
+            Compiled from the peer-indexed research archive of Atelier Daoudi, this inaugural compendium unites sixteen rigorous architectural dossiers spanning passive Mediterranean bioclimatism, hemp-lime thermochromic envelopes, hygromorphic wood facades, 3D-printed hydroceramic cooling, and silica aerogel Trombe matrices.
           </p>
           <p>
-            Structured to bridge the technical precision of <em>Detail Magazine</em> with the spatial clarity of <em>ArchDaily</em>, each dossier pairs empirical building physics and millimeter-dimensioned CAD vector sections with architectural photography and actionable execution details.
+            Structured to bridge the technical precision of <em>Detail Magazine</em> with the spatial clarity of <em>ArchDaily</em>, each dossier pairs empirical building physics and 1:50 &amp; 1:10 CAD vector sections with international precedent studies and architectural photography.
           </p>
 
           <div class="back-pillars">
-            <div><strong>01.</strong> 15 Peer-Indexed Bioclimatic Research Dossiers</div>
-            <div><strong>02.</strong> 1:50 Scale CAD Vector Sections &amp; Physics Vectors</div>
-            <div><strong>03.</strong> Empirical U-Values, Phase-Shift &amp; Airflow Specs</div>
-            <div><strong>04.</strong> ISO 52016-1 &amp; EN 16798-1 Comfort Compliance</div>
+            <div><strong>01.</strong> 16 Peer-Indexed Bioclimatic Research Dossiers</div>
+            <div><strong>02.</strong> 1:50 Sections &amp; Exclusive 1:10 Construction Details</div>
+            <div><strong>03.</strong> Exclusive: Equations, Millimeter Assemblies &amp; Precedents</div>
+            <div><strong>04.</strong> Exclusive: Mediterranean Climate Calibration &amp; Appendix</div>
           </div>
         </div>
       </div>
@@ -483,7 +483,7 @@ const htmlContent = `<!DOCTYPE html>
 </html>`;
 
 const htmlOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Cover.html');
-const pdfOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Cover.pdf');
+const pdfOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Cover-Expanded.pdf');
 
 fs.writeFileSync(htmlOutputPath, htmlContent, 'utf8');
 console.log(`✓ Generated Cover HTML: ${htmlOutputPath}`);

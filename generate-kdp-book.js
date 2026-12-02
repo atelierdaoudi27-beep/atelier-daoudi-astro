@@ -7,6 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const journalPath = path.join(__dirname, 'journal.json');
+const expansionsPath = path.join(__dirname, 'kdp-exclusive-expansions.json');
 const exportDir = path.join(__dirname, 'kdp-export');
 
 if (!fs.existsSync(exportDir)) {
@@ -14,6 +15,9 @@ if (!fs.existsSync(exportDir)) {
 }
 
 const journal = JSON.parse(fs.readFileSync(journalPath, 'utf8'));
+const expansions = fs.existsSync(expansionsPath)
+  ? JSON.parse(fs.readFileSync(expansionsPath, 'utf8'))
+  : {};
 const articles = journal.articles || [];
 
 const esc = (s) =>
@@ -28,6 +32,194 @@ const esc = (s) =>
 const toFileUri = (relPath) => {
   const abs = path.resolve(__dirname, relPath).replace(/\\/g, '/');
   return `file:///${encodeURI(abs).replace(/#/g, '%23')}`;
+};
+
+const renderDetail1to10Svg = (exp, num) => {
+  const layers = exp.assembly || [];
+  if (!layers.length) return '';
+  const colors = ['#f5ebe0', '#e0f2fe', '#fef3c7', '#f1f5f9'];
+  const strokes = ['#9a3412', '#0284c7', '#b45309', '#475569'];
+  const xStart = 110;
+  const layerW = 120;
+
+  return `
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 285" width="100%" style="display:block;background:#faf9f6;border:1px solid #cccec3;">
+    <defs>
+      <pattern id="grid10_${num}" width="20" height="20" patternUnits="userSpaceOnUse">
+        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e5e2d9" stroke-width="0.6"/>
+      </pattern>
+      <pattern id="hatchDiag_${num}" width="10" height="10" patternUnits="userSpaceOnUse">
+        <path d="M 0 10 L 10 0" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.5"/>
+      </pattern>
+    </defs>
+    <rect width="760" height="285" fill="url(#grid10_${num})"/>
+    <rect x="8" y="8" width="744" height="269" fill="none" stroke="#292d27" stroke-width="1.2"/>
+
+    <!-- Header -->
+    <rect x="12" y="12" width="736" height="32" fill="#232721"/>
+    <text x="22" y="32" fill="#eeece5" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DETAIL 1:10 — CONSTRUCTION JUNCTION &amp; HYGROTHERMAL ASSEMBLY (DOSSIER ${num})</text>
+    <text x="738" y="32" fill="#c49b4f" font-family="'Courier New', monospace" font-size="9" text-anchor="end">METRIC (mm) · ISO 6946</text>
+
+    <!-- Exterior Zone -->
+    <text x="58" y="85" fill="#9a3412" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">EXTERIOR</text>
+    <text x="58" y="98" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">Solar &amp; Wind</text>
+    <line x1="25" y1="125" x2="95" y2="145" stroke="#d97706" stroke-width="2"/>
+    <polygon points="95,145 87,140 89,147" fill="#d97706"/>
+    <line x1="25" y1="165" x2="95" y2="165" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <polygon points="95,165 88,162 88,168" fill="#0284c7"/>
+
+    <!-- 4 Assembly Layers -->
+    ${layers.slice(0, 4).map((row, idx) => {
+      const x = xStart + idx * layerW;
+      const fillCol = colors[idx % colors.length];
+      const strkCol = strokes[idx % strokes.length];
+      const shortMat = String(row.material || '').slice(0, 22);
+      const shortLayer = String(row.layer || '').slice(0, 20);
+      return `
+        <rect x="${x}" y="62" width="${layerW - 6}" height="145" fill="${fillCol}" stroke="${strkCol}" stroke-width="1.5"/>
+        <rect x="${x}" y="62" width="${layerW - 6}" height="145" fill="url(#hatchDiag_${num})"/>
+        <text x="${x + (layerW - 6) / 2}" y="78" fill="#292d27" font-family="'Courier New', monospace" font-size="7.5" font-weight="bold" text-anchor="middle">${esc(shortLayer)}</text>
+        <text x="${x + (layerW - 6) / 2}" y="128" fill="#0f172a" font-family="Arial, sans-serif" font-size="7.2" text-anchor="middle">${esc(shortMat)}</text>
+        <text x="${x + (layerW - 6) / 2}" y="144" fill="${strkCol}" font-family="'Courier New', monospace" font-size="7.5" font-weight="bold" text-anchor="middle">λ = ${esc(row.lambda)}</text>
+        <text x="${x + (layerW - 6) / 2}" y="158" fill="#3b5249" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">R = ${esc(row.rValue)}</text>
+        <!-- Millimeter Dimension Chain -->
+        <line x1="${x}" y1="224" x2="${x + layerW - 6}" y2="224" stroke="#292d27" stroke-width="1"/>
+        <line x1="${x}" y1="219" x2="${x}" y2="229" stroke="#292d27" stroke-width="1"/>
+        <line x1="${x + layerW - 6}" y1="219" x2="${x + layerW - 6}" y2="229" stroke="#292d27" stroke-width="1"/>
+        <text x="${x + (layerW - 6) / 2}" y="238" fill="#292d27" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">${esc(row.thicknessMm)} mm</text>
+      `;
+    }).join('')}
+
+    <!-- Thermal Break Fastener Callout -->
+    <line x1="${xStart + 20}" y1="185" x2="${xStart + 360}" y2="185" stroke="#334155" stroke-width="2.5" stroke-dasharray="6,2"/>
+    <rect x="${xStart + 112}" y="180" width="12" height="10" fill="#1e293b"/>
+    <text x="${xStart + 185}" y="198" fill="#1e293b" font-family="'Courier New', monospace" font-size="7" font-weight="bold">AISI 316 ANCHOR + 4mm EPDM THERMAL BREAK</text>
+
+    <!-- Interior Zone -->
+    <text x="668" y="85" fill="#3b5249" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">INTERIOR</text>
+    <text x="668" y="98" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">EN 16798 Cat. I</text>
+    <rect x="612" y="115" width="112" height="55" fill="#f5f4ee" stroke="#3b5249" stroke-width="1"/>
+    <text x="668" y="136" fill="#3b5249" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">T_op = 23.5–24.5°C</text>
+    <text x="668" y="150" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.2" text-anchor="middle">RH 45–55% · PPD &lt; 5%</text>
+
+    <!-- Footer Note -->
+    <text x="20" y="264" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5">DRAWING SCALE 1:10 · PRINT EDITION EXCLUSIVE CONSTRUCTION DETAIL · ATELIER DAOUDI ARCHITECTURAL REVIEW</text>
+  </svg>
+  `;
+};
+
+const renderExclusiveEngineering = (id, num) => {
+  const exp = expansions[id];
+  if (!exp) return '';
+  return `
+  <div class="exclusive-manual-block">
+    <div class="exclusive-banner">
+      <span>PRINT EDITION EXCLUSIVE · ENGINEERING &amp; EXECUTION MANUAL (DOSSIER ${num})</span>
+      <span class="exclusive-pill">NOT PUBLISHED ONLINE</span>
+    </div>
+
+    ${exp.equations && exp.equations.length ? `
+    <div class="eq-section">
+      <div class="sub-block-title">A. GOVERNING THERMODYNAMIC &amp; BUILDING PHYSICS EQUATIONS</div>
+      <div class="eq-grid">
+        ${exp.equations.map((eq) => `
+          <div class="eq-card">
+            <div class="eq-name">${esc(eq.name)}</div>
+            <div class="eq-formula">${eq.formula}</div>
+            <div class="eq-vars">${eq.variables}</div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+    ` : ''}
+
+    ${exp.assembly && exp.assembly.length ? `
+    <div class="table-section">
+      <div class="sub-block-title">B. LAYER-BY-LAYER MILLIMETER ENVELOPE ASSEMBLY SCHEDULE</div>
+      <table class="eng-table">
+        <thead>
+          <tr>
+            <th>Layer Sequence</th>
+            <th>Material Specification</th>
+            <th>Thickness (mm)</th>
+            <th>λ (W/m·K)</th>
+            <th>R-Value (m²·K/W)</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${exp.assembly.map((row) => `
+            <tr>
+              <td><strong>${esc(row.layer)}</strong></td>
+              <td>${esc(row.material)}</td>
+              <td><code>${esc(row.thicknessMm)}</code></td>
+              <td><code>${esc(row.lambda)}</code></td>
+              <td><code>${esc(row.rValue)}</code></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+    ` : ''}
+
+    ${exp.climateCalibration && exp.climateCalibration.length ? `
+    <div class="table-section">
+      <div class="sub-block-title">C. MEDITERRANEAN &amp; ALGERIAN CLIMATE ZONE CALIBRATION MATRIX</div>
+      <table class="eng-table">
+        <thead>
+          <tr>
+            <th>Climate Zone</th>
+            <th>Reference Territory</th>
+            <th>Calibrated Architectural Adaptation</th>
+            <th>Target Metric</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${exp.climateCalibration.map((c) => `
+            <tr>
+              <td><strong>${esc(c.zone)}</strong></td>
+              <td>${esc(c.location)}</td>
+              <td>${c.recommendation}</td>
+              <td><code>${c.targetMetric}</code></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+    ` : ''}
+
+    ${exp.designChecklist && exp.designChecklist.length ? `
+    <div class="checklist-section">
+      <div class="sub-block-title">D. STUDIO &amp; SITE EXECUTION VERIFICATION CHECKLIST</div>
+      <ul class="checklist-ul">
+        ${exp.designChecklist.map((item) => `<li><span class="chk-box">☐</span> ${item}</li>`).join('')}
+      </ul>
+    </div>
+    ` : ''}
+
+    <div class="visual-support-section">
+      <div class="sub-block-title">E. 1:10 SCALE CONSTRUCTION DETAIL &amp; COMPARABLE PRECEDENT CASE STUDY</div>
+      <div class="detail-svg-wrap">
+        ${renderDetail1to10Svg(exp, num)}
+      </div>
+
+      ${exp.precedent ? `
+      <div class="precedent-card ${exp.precedent.photo ? '' : 'precedent-no-photo'}">
+        ${exp.precedent.photo ? `
+        <div class="precedent-photo">
+          <img src="${toFileUri(exp.precedent.photo)}" alt="${esc(exp.precedent.project)}" />
+        </div>
+        ` : ''}
+        <div class="precedent-info">
+          <div class="precedent-badge">COMPARABLE INTERNATIONAL PRECEDENT</div>
+          <h4>${esc(exp.precedent.project)}</h4>
+          <div class="precedent-meta"><strong>Architect / Body:</strong> ${esc(exp.precedent.architect)} · <strong>Location:</strong> ${esc(exp.precedent.location)}</div>
+          <p>${exp.precedent.comparison}</p>
+        </div>
+      </div>
+      ` : ''}
+    </div>
+  </div>
+  `;
 };
 
 const renderArticle = (a, index) => {
@@ -119,6 +311,8 @@ const renderArticle = (a, index) => {
       <p>${esc(a.practiceImplications)}</p>
     </div>
     ` : ''}
+
+    ${renderExclusiveEngineering(a.id, num)}
 
     ${a.sources && a.sources.length ? `
     <div class="sources-box">
@@ -476,11 +670,11 @@ const htmlContent = `<!DOCTYPE html>
 
   /* Page 5: Table of Contents */
   .toc-page h2 {
-    font-size: 20pt;
+    font-size: 18pt;
     font-weight: normal;
     border-bottom: 2px solid var(--ink);
-    padding-bottom: 10px;
-    margin-bottom: 18px;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
     color: var(--ink);
   }
   .toc-item {
@@ -488,38 +682,59 @@ const htmlContent = `<!DOCTYPE html>
     align-items: baseline;
     justify-content: space-between;
     border-bottom: 1px dotted var(--line);
-    padding: 7px 0;
-    gap: 12px;
+    padding: 4.5px 0;
+    gap: 10px;
   }
   .toc-left {
     display: flex;
-    gap: 10px;
+    gap: 8px;
     align-items: baseline;
   }
   .toc-num {
     font-family: 'Courier New', monospace;
     font-weight: bold;
-    font-size: 9pt;
+    font-size: 8.5pt;
     color: var(--dossier-tag);
     min-width: 24px;
   }
   .toc-title {
-    font-size: 9.2pt;
+    font-size: 8.4pt;
     font-weight: bold;
     color: var(--ink);
+    line-height: 1.25;
+    display: block;
   }
   .toc-cat {
     font-family: Arial, sans-serif;
-    font-size: 7.5pt;
+    font-size: 6.9pt;
     color: var(--muted);
     display: block;
-    margin-top: 2px;
+    margin-top: 1px;
   }
   .toc-date {
     font-family: 'Courier New', monospace;
-    font-size: 8pt;
+    font-size: 7.5pt;
     color: var(--muted);
     white-space: nowrap;
+  }
+  .toc-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .toc-right {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+  .toc-page-num {
+    font-family: 'Courier New', monospace;
+    font-size: 8.5pt;
+    font-weight: bold;
+    color: var(--dossier-tag);
+    min-width: 44px;
+    text-align: right;
   }
 
   /* Dossier Article Sections */
@@ -775,6 +990,202 @@ const htmlContent = `<!DOCTYPE html>
     line-height: 1.4;
   }
   .source-url { color: var(--dossier-tag); }
+
+  /* Print-Exclusive Engineering & Execution Manual Block */
+  .exclusive-manual-block {
+    margin: 16px 0 14px;
+    border: 1.5px solid var(--dossier-tag);
+    background: #faf9f5;
+    padding: 12px 14px;
+  }
+  .eq-section, .table-section, .checklist-section {
+    break-inside: avoid;
+  }
+  .exclusive-banner {
+    background: var(--dossier-tag);
+    color: #eeece5;
+    font-family: 'Courier New', monospace;
+    font-size: 7.5pt;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 6px 10px;
+    margin: -12px -14px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .exclusive-pill {
+    background: var(--gold);
+    color: #1a1d19;
+    padding: 2px 6px;
+    font-size: 6.5pt;
+    letter-spacing: 1px;
+  }
+  .sub-block-title {
+    font-family: 'Courier New', monospace;
+    font-size: 7.6pt;
+    font-weight: bold;
+    color: var(--dossier-tag);
+    letter-spacing: 0.8px;
+    margin: 10px 0 6px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 3px;
+  }
+  .eq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .eq-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    padding: 8px 10px;
+  }
+  .eq-name {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7.5pt;
+    font-weight: bold;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  .eq-formula {
+    font-family: Georgia, serif;
+    font-size: 8.8pt;
+    color: var(--dossier-tag);
+    background: #f5f4ee;
+    padding: 5px 7px;
+    margin-bottom: 4px;
+    border: 1px solid #e5e4dc;
+  }
+  .eq-vars {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7pt;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  .eng-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7.3pt;
+  }
+  .eng-table th {
+    background: #eae8e0;
+    color: var(--ink);
+    text-align: left;
+    padding: 5px 7px;
+    border: 1px solid var(--line);
+    font-family: 'Courier New', monospace;
+    font-size: 6.8pt;
+    text-transform: uppercase;
+  }
+  .eng-table td {
+    padding: 4.5px 7px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .eng-table code {
+    font-family: 'Courier New', monospace;
+    font-size: 7.2pt;
+    color: var(--dossier-tag);
+    font-weight: bold;
+  }
+  .checklist-ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7.6pt;
+    line-height: 1.45;
+  }
+  .checklist-ul li {
+    margin-bottom: 3.5px;
+    color: var(--ink);
+  }
+  .chk-box {
+    font-family: 'Courier New', monospace;
+    color: var(--dossier-tag);
+    font-weight: bold;
+    margin-right: 4px;
+  }
+
+  /* Technical Appendix */
+  .appendix-section {
+    break-before: page;
+  }
+  .appendix-header {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+  }
+  .appendix-header h1 {
+    font-size: 18pt;
+    font-weight: normal;
+    margin: 4px 0 6px;
+    color: var(--ink);
+  }
+
+  /* 1:10 Detail & Precedent Visual Support */
+  .visual-support-section {
+    margin-top: 12px;
+    break-inside: avoid;
+  }
+  .detail-svg-wrap {
+    margin-bottom: 10px;
+  }
+  .precedent-card {
+    display: grid;
+    grid-template-columns: 1.1fr 1.4fr;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    padding: 8px;
+    align-items: center;
+  }
+  .precedent-card.precedent-no-photo {
+    grid-template-columns: 1fr;
+    padding: 10px 12px;
+  }
+  .precedent-photo img {
+    width: 100%;
+    height: 1.55in;
+    object-fit: cover;
+    display: block;
+  }
+  .precedent-badge {
+    font-family: 'Courier New', monospace;
+    font-size: 6.8pt;
+    font-weight: bold;
+    color: var(--dossier-tag);
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+  .precedent-info h4 {
+    font-family: Georgia, serif;
+    font-size: 10pt;
+    margin: 0 0 4px;
+    color: var(--ink);
+    font-weight: normal;
+  }
+  .precedent-meta {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7.2pt;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .precedent-info p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7.6pt;
+    line-height: 1.45;
+    color: var(--ink);
+    margin: 0;
+  }
 </style>
 </head>
 <body>
@@ -804,6 +1215,9 @@ const htmlContent = `<!DOCTYPE html>
       </p>
       <p>
         Copyright © 2026 Atelier Daoudi. All rights reserved. No part of this architectural monograph, including technical CAD vector sections, thermodynamic calculations, and editorial photography, may be reproduced without written permission from the publisher.
+      </p>
+      <p>
+        <strong>Visual Documentation Note:</strong> Architectural photographs of comparable international precedents are representative architectural visualizations created for analytical and educational comparison; all technical CAD sections (1:50 &amp; 1:10), thermodynamic formulas, and building physics schedules are original works by Atelier Daoudi.
       </p>
       <p><em>Typeset &amp; compiled dynamically from the Atelier Daoudi Peer-Indexed Research Archive. Printed in 8.5" × 11" Premium Color Archival Format.</em></p>
     </div>
@@ -839,7 +1253,7 @@ const htmlContent = `<!DOCTYPE html>
           <em>Global Case Studies, Plans &amp; Tectonics.</em>
         </h1>
         <p class="cover-masthead-desc">
-          The premier architectural review and research compendium by Atelier Daoudi. Bringing together curated international case studies, real exterior &amp; interior decor photography, peer-reviewed building physics, and millimeter-precision CAD/SVG blueprints.
+          <strong>Expanded Print Engineering Edition:</strong> Curated international case studies, real exterior &amp; interior decor photography, millimeter-precision CAD/SVG blueprints, plus <em>print-exclusive</em> thermodynamic governing equations, layer-by-layer envelope assemblies, and Mediterranean climate calibration matrices.
         </p>
       </div>
     </div>
@@ -875,7 +1289,7 @@ const htmlContent = `<!DOCTYPE html>
           Contemporary architectural practice across the Mediterranean basin and North Africa stands at a decisive crossroads. For decades, modernist building envelopes traded climatic intelligence for sealed glass boxes reliant on energy-intensive mechanical chillers. Yet the vernacular heritage of our region—from thick calcareous stone thermal mass and shaded interior courtyards to evaporative ceramic screens and subterranean windcatchers—demonstrated centuries ago that true architectural elegance is inseparable from environmental physics.
         </p>
         <p>
-          This inaugural print volume of the <strong>Atelier Daoudi Architectural Review</strong> gathers fifteen peer-indexed research dossiers originally published on our digital journal platform. Each dossier bridges the rigorous technical detailing of <em>Detail Magazine</em> with the spatial and material clarity of <em>ArchDaily</em>. Every case study is structured around verifiable building physics: heat transfer coefficients (<em>U</em>-values), phase-change latent enthalpies, hygromorphic actuation ratios, aerodynamic Venturi pressures, and daylight autonomy.
+          This inaugural print volume of the <strong>Atelier Daoudi Architectural Review</strong> gathers sixteen peer-indexed research dossiers originally published on our digital journal platform. Each dossier bridges the rigorous technical detailing of <em>Detail Magazine</em> with the spatial and material clarity of <em>ArchDaily</em>. Every case study is structured around verifiable building physics: heat transfer coefficients (<em>U</em>-values), phase-change latent enthalpies, hygromorphic actuation ratios, aerodynamic Venturi pressures, and daylight autonomy.
         </p>
         <p>
           Rather than treating sustainability as an appended mechanical layer, the research documented in these pages positions the building skin itself as a living, breathing thermodynamic engine. Whether through 3D-printed hydroceramic cooling, autonomous hygromorphic timber bilayers, silica aerogel Trombe matrices, or monolithic rammed earth, these tectonics prove that high-craft contemporary architecture can achieve strict EN 16798-1 Category I thermal comfort with zero mechanical cooling energy.
@@ -899,17 +1313,37 @@ const htmlContent = `<!DOCTYPE html>
       <h2>Table of Contents</h2>
       <div class="toc-list">
         ${articles.map((a, idx) => `
-          <div class="toc-item">
-            <div class="toc-left">
-              <span class="toc-num">${String(idx + 1).padStart(2, '0')}</span>
-              <div>
-                <span class="toc-title">${esc(a.title)}</span>
-                <span class="toc-cat">${esc(a.category)} · ${esc(a.dossierNumber || 'DOSSIER')}</span>
+          <a href="#dossier-${esc(a.id)}" class="toc-link">
+            <div class="toc-item">
+              <div class="toc-left">
+                <span class="toc-num">${String(idx + 1).padStart(2, '0')}</span>
+                <div>
+                  <span class="toc-title">${esc(a.title)}</span>
+                  <span class="toc-cat">${esc(a.category)} · ${esc(a.dossierNumber || 'DOSSIER')}</span>
+                </div>
+              </div>
+              <div class="toc-right">
+                <span class="toc-date">${esc(a.date)}</span>
+                <span class="toc-page-num">[[PAGE:dossier-${esc(a.id)}]]</span>
               </div>
             </div>
-            <span class="toc-date">${esc(a.date)}</span>
-          </div>
+          </a>
         `).join('')}
+        <a href="#appendix-a" class="toc-link">
+          <div class="toc-item">
+            <div class="toc-left">
+              <span class="toc-num">APP</span>
+              <div>
+                <span class="toc-title">Technical Appendix: Mediterranean Solar Geometry &amp; Hygrothermal Constants</span>
+                <span class="toc-cat">Print-Exclusive Engineering Reference Tables · ISO 52016-1 / EN 16798-1</span>
+              </div>
+            </div>
+            <div class="toc-right">
+              <span class="toc-date">REFERENCE</span>
+              <span class="toc-page-num">[[PAGE:appendix-a]]</span>
+            </div>
+          </div>
+        </a>
       </div>
     </div>
   </div>
@@ -917,23 +1351,162 @@ const htmlContent = `<!DOCTYPE html>
   <!-- DOSSIERS BODY -->
   ${articles.map((a, idx) => renderArticle(a, idx)).join('\n')}
 
+  <!-- TECHNICAL APPENDIX A: PRINT EXCLUSIVE -->
+  <section class="appendix-section" id="appendix-a">
+    <div class="appendix-header">
+      <div class="preface-kicker">PRINT EDITION EXCLUSIVE · TECHNICAL REFERENCE MANUAL</div>
+      <h1>Appendix A: Mediterranean Solar Geometry &amp; Hygrothermal Material Constants</h1>
+      <p class="dossier-summary">
+        Consolidated field reference tables calibrated for North African &amp; Mediterranean architectural practice (Latitudes 28°N–37°N), complementing the sixteen research dossiers in this compendium.
+      </p>
+    </div>
+
+    <div class="sub-block-title">TABLE A.1 — SOLAR ALTITUDE &amp; OPTIMAL SOUTH OVERHANG CALIBRATION (LATITUDES 28°N TO 37°N)</div>
+    <table class="eng-table">
+      <thead>
+        <tr>
+          <th>Reference City / Territory</th>
+          <th>Latitude</th>
+          <th>Summer Solstice Noon (α<sub>s</sub>)</th>
+          <th>Winter Solstice Noon (α<sub>w</sub>)</th>
+          <th>Recommended South Overhang Ratio (L/H)</th>
+          <th>Target Wall U-Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Algiers / Tipaza / Béjaïa</strong></td><td>36.7° N</td><td>76.8°</td><td>29.9°</td><td><code>0.24 – 0.32</code></td><td><code>≤ 0.35 W/m²·K</code></td></tr>
+        <tr><td><strong>Mostaganem / Oran / Tlemcen</strong></td><td>35.9° N</td><td>77.6°</td><td>30.7°</td><td><code>0.22 – 0.30</code></td><td><code>≤ 0.35 W/m²·K</code></td></tr>
+        <tr><td><strong>Sétif / Constantine / Batna</strong></td><td>36.2° N</td><td>77.3°</td><td>30.4°</td><td><code>0.23 – 0.30</code></td><td><code>≤ 0.24 W/m²·K</code></td></tr>
+        <tr><td><strong>Biskra / Laghouat / Djelfa</strong></td><td>34.8° N</td><td>78.7°</td><td>31.8°</td><td><code>0.20 – 0.28 + Vertical Fins</code></td><td><code>≤ 0.28 W/m²·K</code></td></tr>
+        <tr><td><strong>Ghardaïa / Béchar / Ouargla</strong></td><td>32.5° N</td><td>81.0°</td><td>34.1°</td><td><code>0.16 – 0.25 + Deep Arcades</code></td><td><code>≤ 0.22 W/m²·K</code></td></tr>
+      </tbody>
+    </table>
+
+    <div class="sub-block-title">TABLE A.2 — HYGROTHERMAL &amp; RADIATIVE MATERIAL CONSTANTS FOR BIOCLIMATIC ENVELOPES</div>
+    <table class="eng-table">
+      <thead>
+        <tr>
+          <th>Material / Tectonic Layer</th>
+          <th>Density ρ (kg/m³)</th>
+          <th>Conductivity λ (W/m·K)</th>
+          <th>Specific Heat c<sub>p</sub> (J/kg·K)</th>
+          <th>Vapor Diffusion μ</th>
+          <th>Primary Bioclimatic Role</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Monolithic Silica Aerogel</strong></td><td>120</td><td><code>0.015</code></td><td>1,000</td><td>5</td><td>Translucent ultra-insulation</td></tr>
+        <tr><td><strong>Cellular Glass Insulation</strong></td><td>115</td><td><code>0.038</code></td><td>1,000</td><td>∞</td><td>Sub-grade thermal break</td></tr>
+        <tr><td><strong>Expanded Cork Board (ICB)</strong></td><td>110</td><td><code>0.039</code></td><td>1,670</td><td>10</td><td>Breathable carbon-negative ITE</td></tr>
+        <tr><td><strong>Wood-Fiber High-Density</strong></td><td>160</td><td><code>0.038</code></td><td>2,100</td><td>5</td><td>Summer decrement &amp; phase lag</td></tr>
+        <tr><td><strong>5-Ply CLT Timber (Spruce)</strong></td><td>470</td><td><code>0.120</code></td><td>1,600</td><td>40</td><td>Carbon-sequestering structure</td></tr>
+        <tr><td><strong>Porous 3D Terracotta (ε=28.5%)</strong></td><td>1,450</td><td><code>0.420</code></td><td>880</td><td>8</td><td>Evaporative capillary matrix</td></tr>
+        <tr><td><strong>Stabilized Rammed Earth</strong></td><td>2,100</td><td><code>0.950</code></td><td>1,000</td><td>10</td><td>14h thermal lag &amp; MBV buffer</td></tr>
+        <tr><td><strong>Honed Roman Travertine</strong></td><td>2,400</td><td><code>1.650</code></td><td>840</td><td>35</td><td>Interior radiant mass slab</td></tr>
+        <tr><td><strong>Calcareous Limestone Ashlar</strong></td><td>2,300</td><td><code>1.450</code></td><td>900</td><td>30</td><td>Exterior thermal mass &amp; albedo</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sub-block-title">TABLE A.3 — INDOOR ENVIRONMENTAL QUALITY THRESHOLDS (EN 16798-1 CATEGORY I)</div>
+    <table class="eng-table">
+      <thead>
+        <tr>
+          <th>Parameter</th>
+          <th>Symbol</th>
+          <th>Category I Target (High Expectation)</th>
+          <th>Verification Standard</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Summer Operative Temperature</strong></td><td><code>T<sub>op</sub></code></td><td>23.5°C – 25.5°C (± 0.6°C stability)</td><td>EN 16798-1 / ISO 7730</td></tr>
+        <tr><td><strong>Predicted Mean Vote / Dissatisfied</strong></td><td><code>PMV / PPD</code></td><td>−0.2 ≤ PMV ≤ +0.2  |  PPD &lt; 6%</td><td>ISO 7730 Thermal Comfort</td></tr>
+        <tr><td><strong>Indoor Relative Humidity</strong></td><td><code>RH</code></td><td>30% – 55% (buffered via hygroscopic mass)</td><td>DIN 4108-3 / EN 16798-1</td></tr>
+        <tr><td><strong>Daylight Glare Probability</strong></td><td><code>DGP</code></td><td>DGP &lt; 0.35 (Imperceptible Glare &lt; 0.20)</td><td>EN 17037 Daylight in Buildings</td></tr>
+        <tr><td><strong>Classroom Reverberation Time</strong></td><td><code>RT<sub>60</sub></code></td><td>≤ 0.45 s (Speech Transmission Index ≥ 0.70)</td><td>ISO 3382-2 / BB93 Acoustics</td></tr>
+      </tbody>
+    </table>
+  </section>
+
 </body>
 </html>`;
 
 const htmlOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Interior.html');
-const pdfOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Interior-v3.pdf');
-
-fs.writeFileSync(htmlOutputPath, htmlContent, 'utf8');
-console.log(`✓ Generated HTML interior layout: ${htmlOutputPath}`);
+const tmpPdfPath = path.join(exportDir, '.tmp-pass1.pdf');
+const pdfOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Interior-Final.pdf');
 
 const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const edgePath = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const browserExe = fs.existsSync(chromePath) ? chromePath : edgePath;
-
 const chromeProfileDir = path.join(exportDir, '.chrome-profile');
-console.log(`Rendering KDP print-ready PDF using ${path.basename(browserExe)}...`);
 const fileUrl = `file:///${encodeURI(htmlOutputPath.replace(/\\/g, '/'))}`;
 
+// Helper: traverse PDF /Pages tree & extract /Dests -> Page Number map
+function extractPageMapFromPdf(pdfFile) {
+  const raw = fs.readFileSync(pdfFile).toString('latin1');
+  const objs = {};
+  const objRegex = /(\d+)\s+0\s+obj\b([\s\S]*?)endobj/g;
+  let m;
+  while ((m = objRegex.exec(raw)) !== null) {
+    objs[m[1]] = m[2];
+  }
+
+  // Find root /Catalog -> /Pages
+  const catalog = Object.values(objs).find((v) => /\/Type\s*\/Catalog\b/.test(v));
+  const pagesRef = catalog && catalog.match(/\/Pages\s+(\d+)\s+0\s+R/);
+  const orderedPageIds = [];
+
+  function collectPages(nodeId) {
+    const body = objs[nodeId] || '';
+    if (/\/Type\s*\/Page\b/.test(body) && !/\/Type\s*\/Pages\b/.test(body)) {
+      orderedPageIds.push(nodeId);
+      return;
+    }
+    const kidsMatch = body.match(/\/Kids\s*\[([\s\S]*?)\]/);
+    if (kidsMatch) {
+      const refs = kidsMatch[1].match(/(\d+)\s+0\s+R/g) || [];
+      for (const r of refs) {
+        collectPages(r.split(/\s+/)[0]);
+      }
+    }
+  }
+  if (pagesRef) collectPages(pagesRef[1]);
+
+  const pageIndexByObjId = {};
+  orderedPageIds.forEach((id, idx) => {
+    pageIndexByObjId[id] = idx + 1;
+  });
+
+  // Extract Chrome PDF Name destinations: /dossier-... [ <pageObjId> 0 R /XYZ ... ]
+  const destMap = {};
+  const nameDestRegex = /\/([a-z0-9-]+)\s*\[\s*(\d+)\s+0\s+R/gi;
+  let nm;
+  while ((nm = nameDestRegex.exec(raw)) !== null) {
+    const name = nm[1];
+    if (pageIndexByObjId[nm[2]]) {
+      destMap[name] = pageIndexByObjId[nm[2]];
+    }
+  }
+  return { totalPages: orderedPageIds.length, destMap };
+}
+
+// Pass 1: Render with placeholder markers to compute exact page numbers
+const pass1Html = htmlContent.replace(/\[\[PAGE:[^\]]+\]\]/g, 'p. --');
+fs.writeFileSync(htmlOutputPath, pass1Html, 'utf8');
+console.log(`Pass 1: Calculating exact pagination using ${path.basename(browserExe)}...`);
+execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir}" --no-pdf-header-footer --print-to-pdf="${tmpPdfPath}" "${fileUrl}"`, {
+  stdio: 'inherit'
+});
+
+const { totalPages, destMap } = extractPageMapFromPdf(tmpPdfPath);
+console.log(`✓ Pass 1 complete: ${totalPages} pages, mapped ${Object.keys(destMap).length} TOC destinations.`);
+if (fs.existsSync(tmpPdfPath)) fs.unlinkSync(tmpPdfPath);
+
+// Pass 2: Inject exact page numbers into TOC and render Final PDF
+const finalHtml = htmlContent.replace(/\[\[PAGE:([^\]]+)\]\]/g, (_, key) => {
+  return destMap[key] ? `p. ${String(destMap[key]).padStart(2, '0')}` : '—';
+});
+fs.writeFileSync(htmlOutputPath, finalHtml, 'utf8');
+console.log(`Pass 2: Rendering final KDP print-ready PDF with live TOC page numbers...`);
 execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir}" --no-pdf-header-footer --print-to-pdf="${pdfOutputPath}" "${fileUrl}"`, {
   stdio: 'inherit'
 });
@@ -944,4 +1517,4 @@ if (fs.existsSync(chromeProfileDir)) {
 
 const stats = fs.statSync(pdfOutputPath);
 const sizeMB = (stats.size / (1024 * 1024)).toFixed(2);
-console.log(`✓ Generated KDP Interior PDF: ${pdfOutputPath} (${sizeMB} MB)`);
+console.log(`✓ Generated KDP Interior PDF: ${pdfOutputPath} (${sizeMB} MB, ${totalPages} pages)`);
