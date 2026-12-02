@@ -74,7 +74,7 @@
       "architect": "ICD / ITKE University of Stuttgart (Achim Menges)",
       "location": "Orléans, France / Remstal, Germany",
       "comparison": "Validates zero-electricity anisotropic wood-bilayer actuation across 40%–85% RH cycles; Atelier Daoudi adapts the geometry for 36°N coastal Mediterranean solar exclusion and dew harvesting.",
-      "photo": "assets/photo-timber-detail.jpg"
+      "photo": "kdp-export/precedents/prec_hygroskin.jpg"
     }
   },
   "porous-terracotta-hydroceramic-cooling": {
@@ -152,7 +152,7 @@
       "architect": "IAAC Barcelona / Emerging Objects",
       "location": "Barcelona, Spain",
       "comparison": "Proves capillary ceramic-hydrogel ΔT = −6°C to −9°C wet-bulb depression; integrated here with a +5,200 mm Bernoulli Venturi windcatcher for 5.8 ACH passive airflow.",
-      "photo": "assets/facade-study.jpg"
+      "photo": "kdp-export/precedents/prec_iaac_hydroceramic.jpg"
     }
   },
   "aerogel-pcm-trombe-wall": {
@@ -698,7 +698,7 @@
       "architect": "Studio Anne Holtrop / Ravetllat-Ribas / North African Vernacular",
       "location": "M’zab Valley, Algeria / Catalonia, Spain",
       "comparison": "Synthesizes Algerian courtyard aspect ratios (H/W = 1.4) and evaporative water basins with contemporary minimalist glazing and Malqaf windcatchers.",
-      "photo": "assets/photo-courtyard-pool.jpg"
+      "photo": "kdp-export/precedents/prec_ghardaia_mzab.jpg"
     }
   },
   "solar-envelope-bipv-international": {
@@ -1244,7 +1244,7 @@
       "architect": "Mole Architects / Architype",
       "location": "United Kingdom (2012–2024 Benchmarks)",
       "comparison": "Demonstrates full-scale monolithic hemp-lime moisture buffering (MBV &gt; 2.2) and net-negative wall carbon, upgraded here with autonomous thermochromic hydrogel glazing for Mediterranean solar peaks.",
-      "photo": "assets/sustainable-residence.jpg"
+      "photo": "kdp-export/precedents/prec_hempcrete_uk.jpg"
     }
   }
 }

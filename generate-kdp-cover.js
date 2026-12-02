@@ -496,12 +496,14 @@ const chromeProfileDir = path.join(exportDir, '.chrome-cover-profile');
 const fileUrl = `file:///${encodeURI(htmlOutputPath.replace(/\\/g, '/'))}`;
 
 execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir}" --no-pdf-header-footer --print-to-pdf="${pdfOutputPath}" "${fileUrl}"`, {
-  stdio: 'inherit'
+  stdio: 'ignore'
 });
 
-if (fs.existsSync(chromeProfileDir)) {
-  fs.rmSync(chromeProfileDir, { recursive: true, force: true });
-}
+try {
+  if (fs.existsSync(chromeProfileDir)) {
+    fs.rmSync(chromeProfileDir, { recursive: true, force: true });
+  }
+} catch (e) {}
 
 const stats = fs.statSync(pdfOutputPath);
 const sizeMB = (stats.size / (1024 * 1024)).toFixed(2);

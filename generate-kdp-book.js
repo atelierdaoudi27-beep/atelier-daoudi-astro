@@ -1437,7 +1437,8 @@ const pdfOutputPath = path.join(exportDir, 'Atelier-Daoudi-Review-Vol-01-Interio
 const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const edgePath = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const browserExe = fs.existsSync(chromePath) ? chromePath : edgePath;
-const chromeProfileDir = path.join(exportDir, '.chrome-profile');
+const chromeProfileDir1 = path.join(exportDir, '.chrome-profile-p1');
+const chromeProfileDir2 = path.join(exportDir, '.chrome-profile-p2');
 const fileUrl = `file:///${encodeURI(htmlOutputPath.replace(/\\/g, '/'))}`;
 
 // Helper: traverse PDF /Pages tree & extract /Dests -> Page Number map
@@ -1493,8 +1494,8 @@ function extractPageMapFromPdf(pdfFile) {
 const pass1Html = htmlContent.replace(/\[\[PAGE:[^\]]+\]\]/g, 'p. --');
 fs.writeFileSync(htmlOutputPath, pass1Html, 'utf8');
 console.log(`Pass 1: Calculating exact pagination using ${path.basename(browserExe)}...`);
-execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir}" --no-pdf-header-footer --print-to-pdf="${tmpPdfPath}" "${fileUrl}"`, {
-  stdio: 'inherit'
+execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir1}" --no-pdf-header-footer --print-to-pdf="${tmpPdfPath}" "${fileUrl}"`, {
+  stdio: 'ignore'
 });
 
 const { totalPages, destMap } = extractPageMapFromPdf(tmpPdfPath);
@@ -1507,12 +1508,16 @@ const finalHtml = htmlContent.replace(/\[\[PAGE:([^\]]+)\]\]/g, (_, key) => {
 });
 fs.writeFileSync(htmlOutputPath, finalHtml, 'utf8');
 console.log(`Pass 2: Rendering final KDP print-ready PDF with live TOC page numbers...`);
-execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir}" --no-pdf-header-footer --print-to-pdf="${pdfOutputPath}" "${fileUrl}"`, {
-  stdio: 'inherit'
+execSync(`"${browserExe}" --headless=new --no-sandbox --disable-gpu --user-data-dir="${chromeProfileDir2}" --no-pdf-header-footer --print-to-pdf="${pdfOutputPath}" "${fileUrl}"`, {
+  stdio: 'ignore'
 });
 
-if (fs.existsSync(chromeProfileDir)) {
-  fs.rmSync(chromeProfileDir, { recursive: true, force: true });
+for (const dir of [chromeProfileDir1, chromeProfileDir2]) {
+  try {
+    if (fs.existsSync(dir)) {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  } catch (e) {}
 }
 
 const stats = fs.statSync(pdfOutputPath);
