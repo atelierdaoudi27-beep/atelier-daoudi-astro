@@ -56,4 +56,13 @@ if (fs.existsSync(portfolioSrc)) {
   console.log('✓ Copied portfolio/ folder');
 }
 
+// Copy book directory recursively (/book/ Print Compendium landing page)
+const bookSrc = path.join(__dirname, 'book');
+const bookDest = path.join(distDir, 'book');
+
+if (fs.existsSync(bookSrc)) {
+  fs.cpSync(bookSrc, bookDest, { recursive: true });
+  console.log('✓ Copied book/ folder');
+}
+
 console.log('Build completed successfully! Output ready in dist/');
