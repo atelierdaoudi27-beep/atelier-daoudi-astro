@@ -595,7 +595,7 @@
         <a href="#exclusive">Print Exclusives</a>
         <a href="#dossiers">16 Dossiers</a>
         <a href="#cad-pack">Free 1:10 Pack</a>
-        <a href="#order" class="nav-cta" id="nav-buy-btn">Order on Amazon ↗</a>
+        <a href="https://www.amazon.com/dp/B0HTQ93R76" class="nav-cta" id="nav-buy-btn" target="_blank" rel="noopener">Order on Amazon ↗</a>
       </nav>
     </div>
   </header>
@@ -620,7 +620,7 @@
           </div>
 
           <div class="cta-row">
-            <a href="#" id="primary-amazon-btn" class="btn-primary" target="_blank" rel="noopener">
+            <a href="https://www.amazon.com/dp/B0HTQ93R76" id="primary-amazon-btn" class="btn-primary" target="_blank" rel="noopener">
               Order Paperback on Amazon (<span id="detected-store-label">Amazon.com</span>) ↗
             </a>
             <a href="#cad-pack" class="btn-secondary">
@@ -825,8 +825,8 @@
     //    SMART_LINK_OVERRIDE and all buy buttons will route through it.
     // =========================================================================
     const BOOK_CONFIG = {
-      SMART_LINK_OVERRIDE: "", // e.g. "https://geni.us/atelierdaoudi-vol1"
-      AMAZON_ASIN: "9798748363521", // Replace with live 10-char ASIN once live on KDP
+      SMART_LINK_OVERRIDE: "https://www.amazon.com/dp/B0HTQ93R76", // Direct Amazon.com DP link
+      AMAZON_ASIN: "B0HTQ93R76", // Live 10-char ASIN
     };
 
     const STORE_NAMES = {
@@ -871,7 +871,7 @@
       const url = buildBuyUrl(tld);
       primaryBtn.href = url;
       navBuyBtn.href = url;
-      storeLabel.textContent = BOOK_CONFIG.SMART_LINK_OVERRIDE ? "Local Amazon Store" : (STORE_NAMES[tld] || "Amazon.com");
+      storeLabel.textContent = BOOK_CONFIG.SMART_LINK_OVERRIDE ? "Amazon.com" : (STORE_NAMES[tld] || "Amazon.com");
       storeSelect.value = tld;
     }
 
