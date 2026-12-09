@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-11-29",
-  "dossier": "VOL. 10 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-12-09",
+  "dossier": "VOL. 11 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "ai-bim-lca-carbon-workflows",
+      "title": "AI-Driven Generative BIM-LCA Workflows & Real-Time Embodied Carbon Optimization (EN 15978 / IFC 4.3)",
+      "category": "AI Workflows, OpenBIM & Whole-Life Carbon",
+      "topic": "Carbon",
+      "summary": "Coupling ML surrogate carbon proxies with OpenBIM (IFC 4.3, LoD 100–200) to automate EN 15978 Life Cycle Assessment in < 1.2 seconds per design iteration: reducing hybrid CLT-concrete pavilion embodied carbon by 38.4% (385 vs 625 kg CO₂e/m²) and integrating seamlessly with AI SaaS Lab27.",
+      "date": "2026-12-09",
+      "readingTime": "11 min read",
+      "dossierNumber": "SPECIAL FEATURE 11 / AI-BIM-LCA & WHOLE-LIFE CARBON",
+      "image": "assets/photo-ai-bim-lca-hero.jpg",
+      "imageAlt": "Contemporary low-carbon architectural innovation studio featuring exposed CLT and glulam diagrid roof overhang, low-carbon board-formed concrete and limestone plinth, triple glazing, and Mediterranean landscaping",
+      "imageCredit": "Architectural Photography · AI-Driven BIM-LCA & Hybrid Timber Architecture Collection",
+      "specs": {
+        "Digital Interoperability": "OpenBIM IFC 4.3 (Early-Stage LoD 100–200 Concept Massing via Revit, Archicad & Speckle)",
+        "AI Surrogate Engine": "Machine Learning Quantity Proxy + Semantic Element Classifier with Probabilistic Uncertainty Bounds",
+        "Inference Latency": "< 1.2 Seconds per Design Iteration (Real-Time Feedback on Structural Grids, Spans & WWR)",
+        "Environmental Databases": "Ökobaudat / Ecoinvent / INIES EPD (Automated Transition from Generic Proxies to Verified EPDs)",
+        "EN 15978 Carbon Breakdown": "A1–A3 Product: 268 kg CO₂e/m² · A4–A5 Site: 42 kg CO₂e/m² · B–C Lifecycle: 75 kg CO₂e/m²",
+        "Total Embodied Carbon": "310 kg CO₂e/m² (Upfront A1–A5) · 385 kg CO₂e/m² Whole-Life (-38.4% vs 625 kg RC Baseline)",
+        "Hybrid Slab Assembly (320mm)": "200mm Cross-Laminated Timber (CLT) + 120mm Low-Clinker CEM III/B Topping (-62% Carbon vs RC)",
+        "Bio-Composite Wall (280mm)": "CLT Core + Bio-Fiber Insulation (U = 0.16 W/m²·K · Biogenic Sequestration -38 kg CO₂e/m²)",
+        "Architectural Section": "7,200mm Clear Structural Span · 3,600mm Clear Height · +4,800mm North Clerestory (sDA = 82%)",
+        "Standards & Institutional Refs": "EN 15978 / ISO 14040 / EU Level(s) / RIBA 2030 Climate Challenge / ETH Zurich / Fraunhofer BIM2LCA"
+      },
+      "drawings": [
+        {
+          "title": "Hybrid CLT-Concrete Section & AI-BIM-LCA EN 15978 Pipeline",
+          "type": "Thermodynamic & Data-Flow CAD Blueprint (Scale 1:50 mm)",
+          "url": "assets/article-ai-bim-lca-workflow.svg",
+          "caption": "Orthographic section (7,200mm clear span, 3,600mm clear height, 320mm CLT-CEM III/B hybrid slab, 1,600mm overhang at 74° cutoff, +4,800mm north clerestory with sDA 82%) paired with the 4-stage OpenBIM IFC 4.3 to EN 15978 AI surrogate carbon optimization loop for AI SaaS Lab27."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Exterior Pavilion: CLT Diagrid Roof Overhang & Low-Carbon Limestone Plinth",
+          "url": "assets/photo-ai-bim-lca-hero.jpg",
+          "caption": "Low-carbon architectural research studio showcasing an exposed CLT/glulam diagrid roof cantilever, board-formed recycled-aggregate concrete and warm limestone plinth, and triple-glazed envelope."
+        },
+        {
+          "title": "Interior BIM & Carbon Lab: OpenBIM Wireframe Modeling & Scale Prototypes",
+          "url": "assets/photo-ai-bim-lca-interior.jpg",
+          "caption": "Architectural studio interior featuring exposed CLT ceiling beams, tactile lime-plaster walls, honed travertine flooring, and a digital BIM workstation displaying 3D structural wireframe optimization."
+        }
+      ],
+      "keyTakeaways": [
+        "Up to 80% of a building's life-cycle carbon reduction potential is determined during RIBA Stages 1–2 (LoD 100–200), making early-stage AI-BIM-LCA feedback vastly more impactful than post-design compliance audits.",
+        "By pairing OpenBIM (IFC 4.3) conceptual geometry with ML surrogate carbon proxies and Ökobaudat/EPD databases, architects receive EN 15978 embodied carbon feedback in under 1.2 seconds per iteration.",
+        "Replacing a conventional reinforced concrete frame (625 kg CO₂e/m²) with an AI-optimized hybrid CLT and low-clinker CEM III/B slab system cuts whole-life embodied carbon by 38.4% to 385 kg CO₂e/m², outperforming RIBA 2030 targets.",
+        "Multi-objective Pareto loops balance structural span (7,200mm), daylight autonomy (sDA 82%), cooling loads (ISO 52016), and reversible Design for Disassembly (Module D) simultaneously.",
+        "Decoupling the IFC parser, ML carbon proxy, and EPD mapper into a modular API architecture allows seamless integration into cloud SaaS platforms such as AI SaaS Lab27."
+      ],
+      "paragraphs": [
+        "Across contemporary architectural practice, Artificial Intelligence and Building Information Modeling (BIM) have moved beyond isolated rendering experiments into core analytical workflows. Research led by ETH Zurich's Chair of Sustainable Construction and Fraunhofer's BIM2LCA initiatives highlights a fundamental bottleneck: up to 80% of a building's embodied carbon reduction potential is locked in during early concept stages (RIBA Stages 1–2), yet traditional Life Cycle Assessment (LCA) under EN 15978 is typically executed too late—after material quantities and specifications are already fixed.",
+        "To resolve this gap, modern AI-BIM-LCA pipelines ingest lightweight OpenBIM geometry (IFC 4.3 at LoD 100–200) from Revit, Archicad, or Speckle streams. A semantic classifier and machine-learning surrogate model infer missing secondary quantities—such as reinforcement ratios, acoustic layers, and steel connectors—and map them automatically to standardized environmental databases (Ökobaudat, Ecoinvent, INIES EPDs). Within 1.2 seconds, the architect observes real-time carbon intensity across EN 15978 Modules A1–A3 (268 kg CO₂e/m²), A4–A5 (42 kg CO₂e/m²), and B–C (75 kg CO₂e/m²).",
+        "In the benchmark hybrid pavilion detailed in this dossier, the Pareto optimization engine evaluates structural grid spans (7,200mm), slab composition (200mm CLT + 120mm CEM III/B low-clinker topping), and window-to-wall ratios against ISO 52016 cooling demand and daylight autonomy (sDA = 82%). The optimized hybrid timber-concrete system lowers total embodied carbon by 38.4%—from a 625 kg CO₂e/m² reinforced concrete baseline down to 385 kg CO₂e/m²—comfortably exceeding RIBA 2030 Climate Challenge thresholds.",
+        "Editorial perspective: For Atelier Daoudi and the AI SaaS Lab27 ecosystem, embedding real-time EN 15978 carbon intelligence directly into early spatial ideation transforms sustainability from a reactive spreadsheet chore into an intuitive tectonic instrument. Architects can immediately see how span geometry, hybrid timber-concrete detailing, and reversible connectors shape both architectural expression and planetary carbon budgets."
+      ],
+      "practiceImplications": "Structure early-stage BIM templates with standardized IFC 4.3 classification tags (IfcSlab, IfcWall, IfcColumn) even at LoD 100–200 so automated AI-LCA parsers can extract clean volumes without manual cleanup. Replace Ordinary Portland Cement (OPC) in composite toppings and foundations with CEM III/B slag-blended mixes (-45% to -62% GWP) and specify reversible mechanical timber-steel connectors to unlock Module D circularity credits. Expose the carbon-calculation pipeline via REST/GraphQL endpoints for direct integration with AI SaaS Lab27.",
+      "sources": [
+        {
+          "title": "ETH Zurich (Chair of Sustainable Construction) — Design-Integrated Early-Stage BIM-LCA Methodologies",
+          "url": "https://ethz.ch/"
+        },
+        {
+          "title": "Fraunhofer Institute for Building Physics (IBP) — BIM2LCA & Automated OpenBIM (IFC) Environmental Mapping",
+          "url": "https://www.fraunhofer.de/"
+        },
+        {
+          "title": "European Committee for Standardization (CEN) — EN 15978: Sustainability of Construction Works & Whole-Life Carbon",
+          "url": "https://www.en-standard.eu/"
+        },
+        {
+          "title": "RIBA & AIA — RIBA 2030 Climate Challenge & AIA 2030 Commitment Embodied Carbon Benchmarks",
+          "url": "https://www.architecture.com/"
+        },
+        {
+          "title": "buildingSMART International — OpenBIM IFC 4.3 Schema & Interoperability Standards",
+          "url": "https://www.buildingsmart.org/"
+        }
+      ]
+    },
     {
       "id": "hempcrete-thermochromic-hydrogel-envelope",
       "title": "Vapor-Open Hemp-Lime (Hempcrete) Envelope & Passive Thermochromic Hydrogel Glazing: Carbon-Negative Hygrothermal Buffering & Autonomous Solar Modulation",

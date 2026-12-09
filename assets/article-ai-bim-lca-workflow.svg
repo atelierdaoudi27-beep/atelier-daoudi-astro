@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <defs>
+    <!-- Background & Engineering Grid -->
+    <linearGradient id="cadBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#f2eee6"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e3ded3" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Material Hatches -->
+    <pattern id="cltHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#fef3c7"/>
+      <line x1="0" y1="4" x2="16" y2="4" stroke="#b45309" stroke-width="0.7"/>
+      <line x1="0" y1="8" x2="16" y2="8" stroke="#d97706" stroke-width="0.5"/>
+      <line x1="0" y1="12" x2="16" y2="12" stroke="#b45309" stroke-width="0.7"/>
+    </pattern>
+
+    <pattern id="lowCarbonConcHatch" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#e2e8f0"/>
+      <path d="M 2 4 L 5 2 L 6 5 Z M 11 12 L 15 10 L 14 15 Z" fill="#94a3b8"/>
+      <circle cx="13" cy="5" r="0.9" fill="#64748b"/>
+    </pattern>
+
+    <pattern id="bioInsulHatch" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#ecfdf5"/>
+      <path d="M 0 5 Q 2.5 1 5 5 T 10 5" fill="none" stroke="#059669" stroke-width="0.75"/>
+    </pattern>
+
+    <pattern id="soilHatch" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 L 20 0 M 0 0 L 20 20" fill="none" stroke="#cfc2b2" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Vector Markers -->
+    <marker id="arrowData" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowCarbon" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowSolar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect width="1200" height="820" fill="url(#cadBg)"/>
+  <rect width="1200" height="820" fill="url(#cadGrid)"/>
+
+  <!-- Border & Engineering Frame -->
+  <rect x="25" y="25" width="1150" height="770" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="31" y="31" width="1138" height="758" fill="none" stroke="#0284c7" stroke-width="0.8" stroke-dasharray="6,4"/>
+
+  <!-- Title Block & Header Masthead -->
+  <g id="header-masthead">
+    <rect x="35" y="35" width="1130" height="96" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="55" y="60" fill="#0284c7" font-family="'Courier New', monospace" font-size="11" letter-spacing="3" font-weight="bold">ATELIER DAOUDI ARCHITECTURAL RESEARCH · AI SAAS LAB27 &amp; DETAIL CASE STUDY DOSSIER</text>
+    <text x="55" y="90" fill="#0f172a" font-family="Georgia, serif" font-size="21" font-weight="bold">AI-Driven Generative BIM-LCA Workflows &amp; Real-Time Embodied Carbon</text>
+    <text x="55" y="113" fill="#475569" font-family="Arial, sans-serif" font-size="12">Section &amp; Data Architecture: Hybrid CLT-Concrete Pavilion (385 kg CO₂e/m²) + IFC 4.3 EN 15978 Surrogate Engine · Scale 1:50 (mm)</text>
+
+    <!-- Meta Status Box -->
+    <rect x="945" y="45" width="205" height="76" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="957" y="64" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DOSSIER: VOL. 11 / 2026</text>
+    <text x="957" y="80" fill="#475569" font-family="'Courier New', monospace" font-size="9">DATE: 2026-12-09 (08:30 DZ)</text>
+    <text x="957" y="95" fill="#475569" font-family="'Courier New', monospace" font-size="9">REF: EN 15978 / IFC 4.3 / RIBA</text>
+    <text x="957" y="110" fill="#15803d" font-family="'Courier New', monospace" font-size="9" font-weight="bold">STATUS: PUBLISHED / PEER-INDEXED</text>
+  </g>
+
+  <!-- NATURAL GRADE & LOW-CARBON FOUNDATION (y: 650 to 698) -->
+  <rect x="40" y="650" width="1120" height="48" fill="#f5ede3"/>
+  <rect x="40" y="650" width="1120" height="48" fill="url(#soilHatch)"/>
+  <line x1="40" y1="650" x2="1160" y2="650" stroke="#3e2723" stroke-width="3"/>
+  <text x="50" y="642" fill="#3e2723" font-family="'Courier New', monospace" font-size="10" font-weight="bold">NATURAL GRADE ±0.000 m · RECYCLED-AGGREGATE CEM III/B FOOTING (-45% GWP vs OPC)</text>
+
+  <!-- NORTH BIO-COMPOSITE WALL (280mm: x: 150 to 195, y: 265 to 650) -->
+  <rect x="150" y="265" width="45" height="385" fill="url(#bioInsulHatch)" stroke="#065f46" stroke-width="1.8"/>
+  <rect x="167" y="265" width="11" height="385" fill="url(#cltHatch)" stroke="#b45309" stroke-width="1"/>
+  <text x="206" y="555" fill="#065f46" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">280mm CLT + BIO-FIBER WALL</text>
+  <text x="206" y="568" fill="#475569" font-family="'Courier New', monospace" font-size="8">U = 0.16 W/m²·K · -38 kg CO₂e/m²</text>
+
+  <!-- NORTH CLERESTORY DAYLIGHT MONITOR (+4,800 mm: x: 150 to 210, y: 175 to 265) -->
+  <path d="M 150 265 L 150 175 L 210 175 L 210 265 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <rect x="165" y="185" width="30" height="48" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="210" y1="195" x2="245" y2="195" stroke="#0284c7" stroke-width="1"/>
+  <text x="252" y="193" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">NORTH CLERESTORY (+4,800mm)</text>
+  <text x="252" y="205" fill="#475569" font-family="'Courier New', monospace" font-size="8">sDA = 82% · Zero-Glare Daylight</text>
+
+  <!-- HYBRID FLOOR SLAB: 200mm CLT + 120mm CEM III/B TOPPING (x: 195 to 695, y: 605 to 650) -->
+  <rect x="195" y="605" width="500" height="16" fill="url(#lowCarbonConcHatch)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="195" y="621" width="500" height="29" fill="url(#cltHatch)" stroke="#78350f" stroke-width="1.5"/>
+  <text x="445" y="597" fill="#334155" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">320mm HYBRID SLAB: 200mm CLT + 120mm CEM III/B TOPPING (62% LESS CARBON vs RC SLAB)</text>
+
+  <!-- HYBRID CLT DIAGRID ROOF & 1,600mm OVERHANG (x: 195 to 805, y: 215 to 265) -->
+  <rect x="195" y="242" width="610" height="23" fill="url(#cltHatch)" stroke="#78350f" stroke-width="2"/>
+  <rect x="195" y="218" width="610" height="24" fill="url(#bioInsulHatch)" stroke="#059669" stroke-width="1"/>
+  <text x="455" y="233" fill="#065f46" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">CLT DIAGRID ROOF + 220mm WOOD-FIBER (U = 0.14 W/m²·K)</text>
+
+  <!-- SOUTH TRIPLE-GLAZED CURTAIN WALL (x: 685 to 700, y: 265 to 605) -->
+  <rect x="685" y="265" width="15" height="340" fill="#bae6fd" fill-opacity="0.7" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="720" y="210" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">1,600mm OVERHANG</text>
+  <line x1="825" y1="225" x2="775" y2="255" stroke="#d97706" stroke-width="2" marker-end="url(#arrowSolar)"/>
+  <text x="720" y="222" fill="#7c2d12" font-family="'Courier New', monospace" font-size="8">74° Summer Cutoff</text>
+
+  <!-- BIM GEOMETRY EXTRACTION WIREFRAME OVERLAY INSIDE SECTION -->
+  <g id="bim-wireframe" stroke="#0284c7" stroke-width="0.9" stroke-dasharray="3,3" fill="none">
+    <rect x="215" y="280" width="450" height="305"/>
+    <line x1="215" y1="280" x2="665" y2="585"/>
+    <line x1="665" y1="280" x2="215" y2="585"/>
+    <circle cx="215" cy="280" r="4" fill="#0284c7"/>
+    <circle cx="665" cy="280" r="4" fill="#0284c7"/>
+    <circle cx="215" cy="585" r="4" fill="#0284c7"/>
+    <circle cx="665" cy="585" r="4" fill="#0284c7"/>
+  </g>
+  <rect x="255" y="310" width="370" height="115" fill="#ffffff" fill-opacity="0.94" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="270" y="332" fill="#0f172a" font-family="Georgia, serif" font-size="15" font-weight="bold">Parametric BIM-LCA Optimization Zone</text>
+  <text x="270" y="352" fill="#0284c7" font-family="'Courier New', monospace" font-size="10" font-weight="bold">IFC 4.3 LoD 200 → REAL-TIME CARBON FEEDBACK</text>
+  <text x="270" y="370" fill="#334155" font-family="Arial, sans-serif" font-size="10">• Baseline RC Frame: 625 kg CO₂e/m² (Modules A1–A5)</text>
+  <text x="270" y="386" fill="#15803d" font-family="Arial, sans-serif" font-size="10" font-weight="bold">• AI-Optimized CLT Hybrid: 385 kg CO₂e/m² (-38.4%)</text>
+  <text x="270" y="402" fill="#334155" font-family="Arial, sans-serif" font-size="10">• RIBA 2030 Target (&lt;625 kg CO₂e/m²): EXCEEDED BY 38%</text>
+  <text x="270" y="417" fill="#0369a1" font-family="'Courier New', monospace" font-size="9" font-weight="bold">INFERENCE LATENCY: &lt; 1.2 s / ITERATION</text>
+
+  <!-- RIGHT PANEL: AI + OPENBIM-LCA DATA FLOW ARCHITECTURE (x: 825 to 1155, y: 155 to 635) -->
+  <g id="ai-bim-lca-pipeline">
+    <rect x="825" y="155" width="330" height="480" fill="#ffffff" fill-opacity="0.96" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="825" y="155" width="330" height="32" fill="#0f172a"/>
+    <text x="990" y="176" fill="#ffffff" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" text-anchor="middle">AI + BIM-LCA ENGINE (EN 15978)</text>
+
+    <!-- Node 1: OpenBIM IFC 4.3 -->
+    <rect x="845" y="205" width="290" height="68" rx="4" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="858" y="224" fill="#0369a1" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">1. OPENBIM GEOMETRY (IFC 4.3)</text>
+    <text x="858" y="240" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">LoD 100–200 Concept Massing, Spans &amp; WWR</text>
+    <text x="858" y="256" fill="#475569" font-family="'Courier New', monospace" font-size="8.5">Revit / Archicad / Speckle Stream</text>
+
+    <line x1="990" y1="273" x2="990" y2="298" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowData)"/>
+
+    <!-- Node 2: AI Semantic & EPD Mapper -->
+    <rect x="845" y="302" width="290" height="76" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+    <text x="858" y="321" fill="#854d0e" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">2. AI SURROGATE &amp; EPD MAPPER</text>
+    <text x="858" y="337" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">ML Quantity Proxy + Semantic Classification</text>
+    <text x="858" y="352" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">Probabilistic Uncertainty Quantification</text>
+    <text x="858" y="368" fill="#854d0e" font-family="'Courier New', monospace" font-size="8.5">DB: Ökobaudat / Ecoinvent / INIES EPD</text>
+
+    <line x1="990" y1="378" x2="990" y2="403" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowData)"/>
+
+    <!-- Node 3: EN 15978 Carbon Calculator -->
+    <rect x="845" y="407" width="290" height="82" rx="4" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+    <text x="858" y="426" fill="#166534" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">3. EN 15978 WHOLE-LIFE CARBON</text>
+    <text x="858" y="442" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">A1–A3 Product: 268 kg CO₂e/m²</text>
+    <text x="858" y="457" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">A4–A5 Site: 42 kg · B–C Lifecycle: 75 kg</text>
+    <text x="858" y="474" fill="#15803d" font-family="'Courier New', monospace" font-size="9" font-weight="bold">TOTAL UPFRONT: 385 kg CO₂e/m²</text>
+
+    <line x1="990" y1="489" x2="990" y2="514" stroke="#15803d" stroke-width="2" marker-end="url(#arrowCarbon)"/>
+
+    <!-- Node 4: Multi-Objective Pareto Loop -->
+    <rect x="845" y="518" width="290" height="96" rx="4" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.5"/>
+    <text x="858" y="537" fill="#6b21a8" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">4. PARETO OPTIMIZATION LOOP</text>
+    <text x="858" y="553" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• Structural Grid Span vs Slab Depth</text>
+    <text x="858" y="568" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• WWR Ratio vs Cooling Load (ISO 52016)</text>
+    <text x="858" y="583" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• Circular DfD Connectors (Module D)</text>
+    <text x="858" y="601" fill="#6b21a8" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">AI SAAS LAB27 / API READY</text>
+
+    <!-- Feedback Arrow back to BIM -->
+    <path d="M 845 566 L 745 566 L 745 400 L 665 400" fill="none" stroke="#7e22ce" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrowData)"/>
+    <text x="740" y="558" fill="#6b21a8" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="end">DESIGN FEEDBACK</text>
+  </g>
+
+  <!-- ENGINEERING DIMENSION CHAINS (MILLIMETERS) -->
+  <g id="dimension-chains" stroke="#0f172a" stroke-width="1">
+    <!-- Horizontal: Clear Interior Span = 7,200 mm (x: 195 to 685) -->
+    <line x1="195" y1="152" x2="685" y2="152"/>
+    <line x1="195" y1="147" x2="195" y2="157"/>
+    <line x1="685" y1="147" x2="685" y2="157"/>
+    <text x="440" y="145" fill="#0f172a" font-family="'Courier New', monospace" font-size="11" font-weight="bold" text-anchor="middle">CLEAR STRUCTURAL SPAN = 7,200 mm</text>
+
+    <!-- Horizontal: Overhang = 1,600 mm (x: 685 to 805) -->
+    <line x1="685" y1="152" x2="805" y2="152"/>
+    <line x1="805" y1="147" x2="805" y2="157"/>
+    <text x="745" y="145" fill="#c2410c" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" text-anchor="middle">1,600 mm</text>
+
+    <!-- Vertical: Clear Ceiling Height = 3,600 mm (y: 265 to 605) -->
+    <line x1="125" y1="265" x2="125" y2="605"/>
+    <line x1="120" y1="265" x2="130" y2="265"/>
+    <line x1="120" y1="605" x2="130" y2="605"/>
+    <text x="115" y="435" fill="#0f172a" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" transform="rotate(-90 115 435)" text-anchor="middle">CLEAR HEIGHT = 3,600 mm</text>
+
+    <!-- Vertical: North Clerestory = +4,800 mm (y: 175 to 650) -->
+    <line x1="85" y1="175" x2="85" y2="650"/>
+    <line x1="80" y1="175" x2="90" y2="175"/>
+    <line x1="80" y1="650" x2="90" y2="650"/>
+    <text x="75" y="412" fill="#0284c7" font-family="'Courier New', monospace" font-size="10" font-weight="bold" transform="rotate(-90 75 412)" text-anchor="middle">CLERESTORY = +4,800 mm</text>
+  </g>
+
+  <!-- ENGINEERING SPECIFICATION TABLE IN BLUEPRINT FOOTER -->
+  <g id="footer-specs">
+    <rect x="35" y="700" width="1130" height="85" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Column 1 -->
+    <text x="50" y="718" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">1. OPENBIM &amp; AI WORKFLOW</text>
+    <text x="50" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Schema: IFC 4.3 (LoD 100–300)</text>
+    <text x="50" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">AI Engine: ML Surrogate Carbon Proxy</text>
+    <text x="50" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Latency: &lt; 1.2 s Real-Time Feedback</text>
+    <text x="50" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Integration: AI SaaS Lab27 / Speckle</text>
+
+    <!-- Column 2 -->
+    <text x="335" y="718" fill="#15803d" font-family="'Courier New', monospace" font-size="9" font-weight="bold">2. EN 15978 CARBON BUDGET</text>
+    <text x="335" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Upfront (A1–A5): 310 kg CO₂e/m²</text>
+    <text x="335" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Whole-Life (A–C): 385 kg CO₂e/m²</text>
+    <text x="335" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Reduction vs RC Baseline: -38.4%</text>
+    <text x="335" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">RIBA 2030 Target: &lt; 625 kg CO₂e/m²</text>
+
+    <!-- Column 3 -->
+    <text x="625" y="718" fill="#b45309" font-family="'Courier New', monospace" font-size="9" font-weight="bold">3. HYBRID STRUCTURAL SECTION</text>
+    <text x="625" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Slab: 200mm CLT + 120mm CEM III/B</text>
+    <text x="625" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Wall: 280mm Bio-Fiber (U=0.16 W/m²·K)</text>
+    <text x="625" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Span: 7,200 mm · Height: 3,600 mm</text>
+    <text x="625" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Circularity: Reversible Timber Bolts</text>
+
+    <!-- Column 4 -->
+    <text x="915" y="718" fill="#6b21a8" font-family="'Courier New', monospace" font-size="9" font-weight="bold">4. INSTITUTIONAL STANDARDS</text>
+    <text x="915" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">EN 15978 / ISO 14040 / EU Level(s)</text>
+    <text x="915" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">ETH Zurich Early-Stage BIM-LCA</text>
+    <text x="915" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Fraunhofer IBP BIM2LCA / Ökobaudat</text>
+    <text x="915" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">RIBA 2030 &amp; AIA 2030 Commitment</text>
+  </g>
+</svg>
