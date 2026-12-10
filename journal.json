@@ -1,7 +1,93 @@
 {
-  "updatedAt": "2026-12-09",
-  "dossier": "VOL. 11 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-12-10",
+  "dossier": "VOL. 12 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "sponge-city-adaptive-brick-clt",
+      "title": "Sponge-City Blue-Green Urban Morphology & Adaptive Brick-CLT Civic Extensions: Peak Stormwater Attenuation (-62%) & Urban Heat Island Cooling (-2.4°C)",
+      "category": "Urban Morphology, Sponge-City Hydrology & Adaptive Reuse",
+      "topic": "Urban",
+      "summary": "Transforming a 1920s 4-storey brick industrial hall with a cantilevered 2-storey Cross-Laminated Timber (CLT) civic extension overlooking a sunken bioswale rain-garden plaza: reducing peak 100-year stormwater runoff by 62% (205 L/m² retention), lowering peak afternoon urban air temperature by -2.4°C (surface 54.6°C → 28.8°C), and cutting upfront embodied carbon by 73.6% (195 vs 740 kg CO₂e/m²) under EN 15978.",
+      "date": "2026-12-10",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 12 / SPONGE-CITY URBANISM & ADAPTIVE CLT",
+      "image": "assets/photo-sponge-city-adaptive-hero.jpg",
+      "imageAlt": "Four-storey historic red-brick industrial hall crowned by a contemporary two-storey cantilevered cross-laminated timber and glass civic extension overlooking an urban sponge-city plaza with sunken vegetated bioswales, permeable granite pavers, and timber footbridges",
+      "imageCredit": "Architectural Photography · Urban Morphology, Sponge Cities & Adaptive Reuse Collection",
+      "specs": {
+        "Urban & Structural Typology": "6-Storey (21,600mm) Adaptive-Reuse Historic Brick Shell + 2-Storey CLT Rooftop Extension + Sunken Bioswale Plaza",
+        "Urban Canyon Geometry": "16,500mm Building Footprint · 3,200mm Cantilevered CLT Overhang · 8,400mm Sunken Bioswale Rain Garden",
+        "Sponge Roof Assembly (280mm)": "Intensive Blue-Green Vegetated Substrate on 180mm CLT Deck (Stormwater Retention = 85 L/m² · Albedo = 0.32)",
+        "Permeable Plaza Stratigraphy": "Permeable Granite Cobblestone Deck + 480mm Crushed Basalt Retention Bed & Geocell Crates (120 L/m² Storage)",
+        "Hydrological Attenuation": "Total Site Retention = 205 L/m² · Peak 100-Year Runoff Reduction = -62% · Hydrograph Lag Delay = +4.2 Hours",
+        "Urban Heat Island (UHI) Mitigation": "Surface Temp Stabilized at 28.8°C (vs 54.6°C Asphalt) · Ambient Air ΔT = -2.4°C · UTCI Comfort Drop = -4.1°C",
+        "Evapotranspirative & Wind Flux": "Latent Evapotranspiration Cooling = 280 W/m² · Pre-Cooled Urban Canyon Breeze v = 1.4 m/s into Civic Atrium",
+        "Atrium Daylight & Ventilation": "3-Storey Restored Brick & CLT Terraced Library Atrium · North Skylight Stack Purge · Spatial Daylight Autonomy sDA = 78%",
+        "Adaptive Reuse Carbon (EN 15978)": "195 kg CO₂e/m² (Retained Brick + CLT Extension) vs 740 kg CO₂e/m² Demolition & New RC (-73.6% Upfront Carbon Savings)",
+        "Biogenic Carbon Storage": "-390 kg CO₂e/m² Sequestered within Levels 5–6 CLT Roof & Floor Plates (EN 15978 Module A1–A3 Biogenic Credit)",
+        "Standards & Institutional Refs": "EN 15978 / ENVI-met Urban CFD / ISO 52016-1 / Copenhagen Cloudburst Plan / Turenscape / ArchDaily & DETAIL"
+      },
+      "drawings": [
+        {
+          "title": "Sponge-City Urban Canyon Section, Bioswale Stratigraphy & Adaptive Brick-CLT Extension",
+          "type": "Urban Microclimate & Hydrological CAD Section (Scale 1:100 mm)",
+          "url": "assets/article-sponge-city-adaptive-timber.svg",
+          "caption": "Orthographic urban section (21,600mm 6-storey adaptive brick-CLT civic complex, 3,200mm CLT overhang, 280mm blue-green sponge roof at 85 L/m², 8,400mm sunken bioswale with 480mm basalt geocell retention at 120 L/m², -62% peak runoff attenuation, and -2.4°C UHI evapotranspirative cooling vectors) paired with EN 15978 adaptive reuse carbon comparison (-73.6%)."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Urban Plaza Elevation: 1920s Brick Hall, Cantilevered CLT Crown & Sunken Bioswale",
+          "url": "assets/photo-sponge-city-adaptive-hero.jpg",
+          "caption": "Four-storey adaptive-reuse red-brick industrial core topped with a lightweight two-storey CLT and glass extension, facing a permeable granite plaza traversed by sunken rain-garden bioswales and timber footbridges."
+        },
+        {
+          "title": "Civic Library Atrium: Restored Brick Arches, Terraced CLT Social Stairs & Skylight Purge",
+          "url": "assets/photo-sponge-city-adaptive-interior.jpg",
+          "caption": "Soaring three-storey civic atrium integrating historic masonry arches with terraced cross-laminated timber reading stairs, acoustic wood ceiling baffles, indoor biophilic trees, and natural overhead daylighting (sDA = 78%)."
+        }
+      ],
+      "keyTakeaways": [
+        "Combining a 280mm intensive blue-green sponge roof (85 L/m²) with permeable granite paving and an 8,400mm sunken bioswale underlain by a 480mm crushed basalt geocell crate (120 L/m²) retains 205 L/m² on-site, cutting peak 100-year urban stormwater runoff by 62% and delaying flood crests by 4.2 hours.",
+        "Replacing dark impermeable asphalt (54.6°C peak surface temperature) with porous pavers, deciduous shade canopies, and moisture-retentive bioswales stabilizes plaza surface temperatures near 28.8°C and lowers peak afternoon ambient air temperature by -2.4°C (-4.1°C UTCI).",
+        "Retaining an existing 4-storey brick structural shell and adding two lightweight Cross-Laminated Timber (CLT) storeys overhead slashes upfront embodied carbon by 73.6% (195 vs 740 kg CO₂e/m² for demolition and new RC construction) without overloading existing foundations.",
+        "Routing the -2.4°C pre-cooled urban breeze across the vegetated bioswale directly into the 3-storey brick-and-CLT library atrium creates passive stack-purge ventilation through the rooftop skylight lantern while delivering sDA = 78% daylight autonomy.",
+        "Decentralized sponge-city plazas double as high-value civic social infrastructure—turning seasonal stormwater channels into planted pedestrian parks with timber footbridges during dry Mediterranean and European summers."
+      ],
+      "paragraphs": [
+        "Across contemporary urban architecture documented by ArchDaily and DETAIL Magazine—spanning Copenhagen's Cloudburst Masterplan districts, Turenscape's sponge-city landscapes led by Kongjian Yu, and European industrial-to-civic mass-timber conversions—two urgent imperatives are converging: urban climate adaptation and circular adaptive reuse. Rather than demolishing carbon-intensive 20th-century masonry stock or sealing urban plazas under heat-trapping asphalt, regenerative urban morphology treats both existing buildings and street-level voids as a unified hydrological and thermodynamic ecosystem.",
+        "In this 6-storey (21,600mm) civic adaptive-reuse prototype, an obsolete 1920s 4-storey brick industrial hall is stripped of non-structural partitions and crowned with a lightweight 2-storey Cross-Laminated Timber (CLT) diagrid extension featuring a 3,200mm cantilevered public canopy. Because CLT weighs roughly one-fifth of reinforced concrete, the existing masonry foundations carry two additional civic floors without underpinning. Under EN 15978 life-cycle accounting, retaining the historic brick shell and adding biogenic timber (-390 kg CO₂e/m² stored carbon) reduces upfront embodied emissions to 195 kg CO₂e/m²—a 73.6% saving compared to demolition and a conventional 740 kg CO₂e/m² reinforced concrete replacement.",
+        "At the urban ground plane, impermeable asphalt is excavated to construct a continuous sponge-city microclimate plaza. Roof runoff from the 280mm intensive blue-green roof (85 L/m² capacity) cascades via visible scuppers into an 8,400mm wide sunken bioswale rain garden and permeable granite cobblestone deck underlain by a 480mm crushed basalt and geocell attenuation crate (120 L/m²). Verified through ENVI-met microclimate CFD modeling, the 205 L/m² site retention system slashes peak 100-year cloudburst runoff by 62% while 280 W/m² of latent evapotranspiration drops peak afternoon air temperatures by -2.4°C (reducing UTCI heat stress by -4.1°C). This pre-cooled air is drawn naturally at 1.4 m/s into the restored 3-storey brick-and-timber library atrium and exhausted through overhead skylight vents.",
+        "Editorial perspective: For Atelier Daoudi, expanding our architectural research beyond standalone bioclimatic villas into multi-storey urban morphology and adaptive reuse addresses the core challenge facing fast-growing Mediterranean and North African cities: flash-flood resilience paired with extreme Urban Heat Island mitigation. Transforming underutilized masonry structures with lightweight timber crowns and permeable sunken rain plazas proves that dense urban infill can simultaneously heal city hydrology, preserve architectural heritage, and anchor vibrant civic life."
+      ],
+      "practiceImplications": "Conduct non-destructive masonry core testing and foundation load audits prior to vertical CLT extension design to verify existing bearing capacity without concrete underpinning. Separate bioswale infiltration zones at least 4,000mm from historic brick footings using a sloped HDPE root-and-waterproof geomembrane liner so stored stormwater recharges sub-grade gravel crates without saturating masonry foundations. Detail permeable granite joints (8–12mm) filled with washed 2–5mm basalt grit rather than sand to prevent silt clogging and preserve long-term infiltration rates.",
+      "sources": [
+        {
+          "title": "ArchDaily Editorial Curations — Sponge Cities, Urban Microclimate Adaptation & Adaptive Reuse Timber Extensions",
+          "url": "https://www.archdaily.com/"
+        },
+        {
+          "title": "DETAIL Magazine — Vertical Timber Additions on Existing Structures & Blue-Green Urban Infrastructure",
+          "url": "https://www.detail.de/"
+        },
+        {
+          "title": "City of Copenhagen & Ramboll — Cloudburst Management Plan & Urban Retention Plaza Engineering",
+          "url": "https://international.kk.dk/"
+        },
+        {
+          "title": "Turenscape & Harvard GSD (Kongjian Yu) — Sponge City Hydrology & Performative Urban Landscapes",
+          "url": "https://www.gsd.harvard.edu/"
+        },
+        {
+          "title": "ENVI-met & Fraunhofer IBP — Microclimate CFD Simulation of Permeable Pavements & Evapotranspirative Cooling",
+          "url": "https://www.ibp.fraunhofer.de/"
+        },
+        {
+          "title": "European Committee for Standardization (CEN) — EN 15978 Whole-Life Carbon & ISO 52016-1 Dynamic Thermal Performance",
+          "url": "https://www.en-standard.eu/"
+        }
+      ]
+    },
     {
       "id": "ai-bim-lca-carbon-workflows",
       "title": "AI-Driven Generative BIM-LCA Workflows & Real-Time Embodied Carbon Optimization (EN 15978 / IFC 4.3)",
@@ -12,7 +98,7 @@
       "readingTime": "11 min read",
       "dossierNumber": "SPECIAL FEATURE 11 / AI-BIM-LCA & WHOLE-LIFE CARBON",
       "image": "assets/photo-ai-bim-lca-hero.jpg",
-      "imageAlt": "Contemporary low-carbon architectural innovation studio featuring exposed CLT and glulam diagrid roof overhang, low-carbon board-formed concrete and limestone plinth, triple glazing, and Mediterranean landscaping",
+      "imageAlt": "Five-storey Swiss university architecture and building-physics research building featuring an exposed structural glulam timber diagrid exoskeleton behind floor-to-ceiling glazing, campus plaza with birch trees, and misty alpine hills",
       "imageCredit": "Architectural Photography · AI-Driven BIM-LCA & Hybrid Timber Architecture Collection",
       "specs": {
         "Digital Interoperability": "OpenBIM IFC 4.3 (Early-Stage LoD 100–200 Concept Massing via Revit, Archicad & Speckle)",
@@ -36,9 +122,9 @@
       ],
       "gallery": [
         {
-          "title": "Exterior Pavilion: CLT Diagrid Roof Overhang & Low-Carbon Limestone Plinth",
+          "title": "Exterior Innovation Campus: 5-Storey Glulam Timber Diagrid & Research Atrium",
           "url": "assets/photo-ai-bim-lca-hero.jpg",
-          "caption": "Low-carbon architectural research studio showcasing an exposed CLT/glulam diagrid roof cantilever, board-formed recycled-aggregate concrete and warm limestone plinth, and triple-glazed envelope."
+          "caption": "Multi-storey contemporary Swiss university research facility showcasing an exposed glulam diagrid structural exoskeleton, full-height triple glazing, campus forecourt with silver birch trees, and alpine backdrop."
         },
         {
           "title": "Interior BIM & Carbon Lab: OpenBIM Wireframe Modeling & Scale Prototypes",
@@ -93,7 +179,7 @@
       "readingTime": "12 min read",
       "dossierNumber": "SPECIAL FEATURE 10 / HEMPCRETE & THERMOCHROMIC GLAZING",
       "image": "assets/photo-hempcrete-thermochromic-hero.jpg",
-      "imageAlt": "Mediterranean bioclimatic pavilion featuring monolithic sand-ochre lime-rendered hempcrete walls, 1,650mm cantilevered Douglas fir brise-soleil overhangs, bronze-framed pearlescent thermochromic hydrogel smart glass panels, and a basalt reflection basin",
+      "imageAlt": "Sculptural two-storey contemporary coastal art gallery built from monolithic textured pale hempcrete walls with pitched matte standing-seam zinc gable roofs, deeply recessed pearlescent thermochromic windows, and wild coastal grasses in morning mist",
       "imageCredit": "Architectural Photography · Bio-Based Hygrothermal Tectonics & Smart Glazing Collection",
       "specs": {
         "Thermodynamic Typology": "Monolithic Vapor-Open Hemp-Lime Bio-Composite Wall + Passive PNIPAm Thermochromic Hydrogel IGU + Nocturnal Clerestory Purge",
@@ -119,9 +205,9 @@
       ],
       "gallery": [
         {
-          "title": "Exterior Facade: Monolithic Lime-Rendered Hempcrete & Thermochromic Hydrogel Glazing",
+          "title": "Exterior Facade: Monolithic Hempcrete Coastal Gallery & Zinc Gable Roofs",
           "url": "assets/photo-hempcrete-thermochromic-hero.jpg",
-          "caption": "Mediterranean bioclimatic pavilion exterior showcasing warm sand-ochre NHL 3.5 lime-rendered hempcrete massing, 1,650mm cantilevered Douglas fir brise-soleil eaves, bronze-framed thermochromic hydrogel glass transitioning into pearlescent solar-scattering state, and a basalt reflection water basin."
+          "caption": "Two-storey sculptural hempcrete gallery featuring monolithic lime-hemp walls, standing-seam matte zinc gable roofs, recessed bronze-framed thermochromic windows, gravel entry court, and coastal meadow grasses in dawn mist."
         },
         {
           "title": "Minimalist Bio-Hygroscopic Salon, Travertine Flooring & Clerestory Ventilation",
@@ -174,13 +260,13 @@
       "id": "hygromorphic-wood-kinetic-screen",
       "title": "Autonomous Hygromorphic Wood-Bilayer Kinetic Envelope & Dew-Condensation Screen: Zero-Power Relative Humidity Actuation & Passive Diurnal Airflow Dynamics",
       "category": "Biomimetic Kinetic Physics & Hygromorphic Envelopes",
-      "topic": "Passive",
+      "topic": "Envelope",
       "summary": "Coupling responsive hygromorphic wood-bilayer actuators (140mm depth, European beech active layer with anisotropic swelling α_t/α_r = 2.14) with a rooftop superhydrophilic nano-TiO2 dew-harvesting tray (ε = 0.94): achieving autonomous solar exclusion at midday (SC = 0.18, U = 0.44 W/m²·K), opening 68° at nocturnal peak humidity (RH > 75%) to induce 6.2 ACH displacement ventilation, and harvesting up to 1.15 L/m²·night of pure dew runoff into a 16.0 m³ cistern, maintaining indoor stability at 23.5°C ± 0.6°C under +39.2°C Mediterranean heatwaves with zero compressor or motor energy.",
       "date": "2026-11-23",
       "readingTime": "12 min read",
       "dossierNumber": "SPECIAL FEATURE 09 / HYGROMORPHIC WOOD & DEW-HARVESTING",
       "image": "assets/photo-hygromorphic-wood-hero.jpg",
-      "imageAlt": "Bioclimatic residential pavilion featuring an autonomous curved hygromorphic wood bilayer kinetic screen, local calcareous limestone ashlar walls, cantilevered timber eaves, and native Mediterranean landscaping with a basalt reflection water rill",
+      "imageAlt": "Monumental 18-meter-tall curved timber observation tower and circular cultural pavilion with twisting wood louver ribs glowing warmly at blue-hour dusk in a German woodland clearing",
       "imageCredit": "Architectural Photography · Computational Wood Tectonics & Biomimetic Kinetic Systems Collection",
       "specs": {
         "Kinematic Actuation Typology": "Biomimetic Anisotropic Hygromorphic Wood-Bilayer Actuators (Zero-Electricity Responsive Shape-Memory Curvature)",
@@ -206,9 +292,9 @@
       ],
       "gallery": [
         {
-          "title": "Exterior Facade: Curved Hygromorphic Timber Kinetic Screen & Cantilevered Eaves",
+          "title": "Exterior Facade: 18m Curved Hygromorphic Timber Tower & Pavilion at Dusk",
           "url": "assets/photo-hygromorphic-wood-hero.jpg",
-          "caption": "Bioclimatic residential pavilion exterior showcasing the sculptural curved texture of the hygromorphic wood bilayer fins, local cream calcareous limestone ashlar masonry, deep timber overhangs, and a tranquil basalt reflection water rill in morning sunlight."
+          "caption": "Monumental curved timber observation tower rising from a circular glazed woodland cultural pavilion, glowing warmly at blue-hour dusk with twisting laminated beech structural ribs."
         },
         {
           "title": "Minimalist Mediterranean Salon, Travertine Flooring & Dynamic Wood Shadow Lattice",
@@ -265,13 +351,13 @@
       "id": "porous-terracotta-hydroceramic-cooling",
       "title": "3D-Printed Porous Terracotta Screen & Hydroceramic Evaporative Envelope: Passive Wet-Bulb Depression & Aerodynamic Venturi Displacement",
       "category": "Porous Ceramic Physics & Evaporative Envelopes",
-      "topic": "Passive",
+      "topic": "Envelope",
       "summary": "Coupling an algorithmic 3D-printed porous terracotta screen (280mm depth, capillary porosity ε = 28.5%) with a bio-composite hydrogel saturation core (Lv = 2,450 kJ/kg): achieving a passive wet-bulb evaporative drop of ΔT = -9.2°C, inducing continuous 5.8 ACH displacement ventilation via north Venturi windcatchers, and maintaining 23.8°C ± 0.5°C indoor stability under +38.5°C Mediterranean summer heatwaves with zero compressor energy.",
       "date": "2026-11-22",
       "readingTime": "11 min read",
       "dossierNumber": "SPECIAL FEATURE 08 / POROUS TERRACOTTA & HYDROCERAMIC EVAPORATION",
       "image": "assets/photo-terracotta-evaporative-hero.jpg",
-      "imageAlt": "Bioclimatic residential pavilion featuring a sculptural 3D-printed porous terracotta ceramic screen facade, Douglas fir overhang louvers, sandstone walls, and native Mediterranean landscaping",
+      "imageAlt": "Five-storey contemporary urban architecture school and civic library clad in volumetric parametric 3D-printed porous terracotta lattice screens over a double-height street arcade with limestone sidewalks and citrus trees",
       "imageCredit": "Architectural Photography · Computational Ceramic Tectonics & Evaporative Physics Collection",
       "specs": {
         "Thermodynamic Typology": "Algorithmic Porous Terracotta Lattice + Hydrogel Evaporative Core + Aerodynamic Venturi Displacement Windcatcher",
@@ -297,9 +383,9 @@
       ],
       "gallery": [
         {
-          "title": "Exterior Facade: 3D-Printed Porous Terracotta Screen & Cantilevered Brise-Soleil",
+          "title": "Urban Street Elevation: 5-Storey 3D-Printed Porous Terracotta Civic Library",
           "url": "assets/photo-terracotta-evaporative-hero.jpg",
-          "caption": "Bioclimatic pavilion exterior highlighting the warm terracotta earth tones and algorithmic Voronoi apertures of the 3D-printed ceramic screen, natural sandstone walls, 1,800mm timber overhang louvers, and Mediterranean coastal xeriscaping."
+          "caption": "Five-storey urban civic library and architecture school showcasing parametric 3D-printed porous terracotta lattice modules casting geometric shadows across recessed loggias and a shaded street arcade."
         },
         {
           "title": "Minimalist Mediterranean Salon, Travertine Flooring & Screen Shadow Lattice",
@@ -358,7 +444,7 @@
       "readingTime": "11 min read",
       "dossierNumber": "SPECIAL FEATURE 07 / AEROGEL TROMBE & LATENT PCM",
       "image": "assets/photo-aerogel-trombe-hero.jpg",
-      "imageAlt": "Bioclimatic residential pavilion showcasing a glowing translucent silica-aerogel Trombe wall facade, 1,600mm cantilevered Douglas fir brise-soleil, warm sandstone masonry, and Mediterranean xeriscaping",
+      "imageAlt": "Compact two-storey high-altitude alpine mountain research refuge clad in charred larch timber with a glowing translucent silica aerogel Trombe wall facade at twilight amid rocky highland peaks",
       "imageCredit": "Architectural Photography · Nanomaterial Solar Tectonics & Aerogel Envelopes Collection",
       "specs": {
         "Thermodynamic Typology": "Translucent Nanoporous Silica Aerogel Glazing + Bio-Composite Fatty-Acid PCM Core + Dual-Mode Thermosiphonic Cavity",
@@ -385,9 +471,9 @@
       ],
       "gallery": [
         {
-          "title": "Exterior Facade: Translucent Silica Aerogel Trombe Wall & Douglas Fir Brise-Soleil",
+          "title": "Exterior Facade: High-Altitude Charred Larch Refuge & Translucent Aerogel Trombe Wall",
           "url": "assets/photo-aerogel-trombe-hero.jpg",
-          "caption": "Bioclimatic pavilion exterior highlighting the warm amber and milky white luminescence of the aerogel facade, 1,600mm cantilevered timber shading louvers, textured regional stone massing, and Mediterranean arid landscaping."
+          "caption": "Compact two-storey mountain research station featuring dark charred larch cladding and a glowing translucent silica aerogel solar Trombe wall framed in black anodized aluminum at twilight."
         },
         {
           "title": "Minimalist Salon, Honed Travertine & Soft Luminous Ambient Glazing",

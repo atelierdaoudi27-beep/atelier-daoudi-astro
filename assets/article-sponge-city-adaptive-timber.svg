@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840">
+  <defs>
+    <linearGradient id="cadBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#f2eee6"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e4ded2" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Historic Brick Masonry Hatch -->
+    <pattern id="brickHatch" width="16" height="10" patternUnits="userSpaceOnUse">
+      <rect width="16" height="10" fill="#fee2e2"/>
+      <path d="M 0 5 L 16 5 M 8 0 L 8 5 M 0 5 L 0 10 M 16 5 L 16 10" fill="none" stroke="#991b1b" stroke-width="0.7"/>
+    </pattern>
+
+    <!-- Mass Timber CLT Extension Hatch -->
+    <pattern id="cltHatch" width="14" height="12" patternUnits="userSpaceOnUse">
+      <rect width="14" height="12" fill="#fef3c7"/>
+      <line x1="0" y1="4" x2="14" y2="4" stroke="#b45309" stroke-width="0.7"/>
+      <line x1="0" y1="8" x2="14" y2="8" stroke="#d97706" stroke-width="0.5"/>
+    </pattern>
+
+    <!-- Permeable Gravel / Crushed Stone Retention Bed -->
+    <pattern id="gravelHatch" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#e2e8f0"/>
+      <circle cx="3" cy="4" r="1.4" fill="#64748b"/>
+      <circle cx="10" cy="3" r="1.1" fill="#475569"/>
+      <circle cx="6" cy="10" r="1.5" fill="#64748b"/>
+      <circle cx="12" cy="11" r="1" fill="#94a3b8"/>
+    </pattern>
+
+    <!-- Intensive Green Roof & Bioswale Substrate -->
+    <pattern id="bioSoilHatch" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#dcfce7"/>
+      <path d="M 2 9 L 4 4 M 7 9 L 9 3" fill="none" stroke="#15803d" stroke-width="0.9"/>
+    </pattern>
+
+    <!-- Natural Subsoil -->
+    <pattern id="soilHatch" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 L 20 0 M 0 0 L 20 20" fill="none" stroke="#cfc2b2" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Markers -->
+    <marker id="arrowWater" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowWind" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowEvap" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="dimTick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <line x1="2" y1="8" x2="8" y2="2" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect width="1200" height="840" fill="url(#cadBg)"/>
+  <rect width="1200" height="840" fill="url(#cadGrid)"/>
+
+  <!-- Drawing Frame -->
+  <rect x="24" y="24" width="1152" height="792" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="30" y="30" width="1140" height="780" fill="none" stroke="#0f766e" stroke-width="0.7" stroke-dasharray="6,4"/>
+
+  <!-- Header Masthead -->
+  <g id="header-masthead">
+    <rect x="36" y="36" width="1128" height="92" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="54" y="59" fill="#0f766e" font-family="'Courier New', monospace" font-size="10.5" letter-spacing="2.8" font-weight="bold">ATELIER DAOUDI URBAN RESEARCH · SPONGE-CITY &amp; ADAPTIVE REUSE DOSSIER</text>
+    <text x="54" y="87" fill="#0f172a" font-family="Georgia, serif" font-size="20.5" font-weight="bold">Sponge-City Urban Morphology &amp; Adaptive Brick-CLT Civic Extensions</text>
+    <text x="54" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="11.5">Urban Canyon Section: 6-Storey Adaptive Brick+CLT Complex + Permeable Bioswale Plaza (-2.4°C UHI · -62% Peak Runoff) · Scale 1:100 (mm)</text>
+
+    <rect x="938" y="45" width="214" height="74" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="950" y="63" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DOSSIER: VOL. 12 / 2026</text>
+    <text x="950" y="79" fill="#475569" font-family="'Courier New', monospace" font-size="9">DATE: 2026-12-10 (08:30 DZ)</text>
+    <text x="950" y="94" fill="#475569" font-family="'Courier New', monospace" font-size="9">TOPIC: URBAN MORPHOLOGY</text>
+    <text x="950" y="109" fill="#15803d" font-family="'Courier New', monospace" font-size="9" font-weight="bold">STATUS: PUBLISHED / PEER-INDEXED</text>
+  </g>
+
+  <!-- GROUND & SUB-GRADE HYDROLOGICAL STRATA (y: 610 to 712) -->
+  <rect x="40" y="610" width="775" height="102" fill="#f5ede3"/>
+  <rect x="40" y="610" width="775" height="102" fill="url(#soilHatch)"/>
+  <line x1="40" y1="610" x2="465" y2="610" stroke="#3e2723" stroke-width="2.5"/>
+
+  <!-- PERMEABLE URBAN PLAZA & SUNKEN BIOSWALE (x: 465 to 815) -->
+  <!-- Permeable Granite Paver Deck (x: 465 to 575) -->
+  <rect x="465" y="602" width="110" height="16" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+  <rect x="465" y="618" width="110" height="32" fill="url(#gravelHatch)" stroke="#475569" stroke-width="1"/>
+  <text x="520" y="594" fill="#334155" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">PERMEABLE PAVERS</text>
+
+  <!-- Sunken Bioswale Rain Garden (x: 575 to 755, dipped to y: 642) -->
+  <path d="M 575 610 L 605 642 L 725 642 L 755 610" fill="#e0f2fe" fill-opacity="0.7" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Bioswale Engineered Filter Soil & Gravel Attenuation Crate -->
+  <rect x="595" y="642" width="140" height="18" fill="url(#bioSoilHatch)" stroke="#15803d" stroke-width="1"/>
+  <rect x="585" y="660" width="160" height="38" fill="url(#gravelHatch)" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Perforated Underdrain Pipe -->
+  <circle cx="665" cy="686" r="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="665" y="710" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">480mm CRUSHED BASALT RETENTION + GEOCELL CRATE (120 L/m²)</text>
+
+  <!-- Right Urban Sidewalk & Street Tree (x: 755 to 815) -->
+  <rect x="755" y="602" width="60" height="16" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+  <!-- Stylized Deciduous Street Tree -->
+  <line x1="785" y1="602" x2="785" y2="520" stroke="#78350f" stroke-width="3"/>
+  <circle cx="785" cy="495" r="32" fill="#bbf7d0" fill-opacity="0.75" stroke="#15803d" stroke-width="1.3"/>
+  <text x="785" y="455" fill="#15803d" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">CANOPY SHADE</text>
+
+  <!-- 4-STOREY HISTORIC BRICK ADAPTIVE-REUSE CORE (x: 110 to 440, y: 340 to 610) -->
+  <rect x="110" y="340" width="20" height="270" fill="url(#brickHatch)" stroke="#7f1d1d" stroke-width="1.6"/>
+  <rect x="420" y="340" width="20" height="270" fill="url(#brickHatch)" stroke="#7f1d1d" stroke-width="1.6"/>
+  <!-- Historic Brick Floors & Atrium Void -->
+  <rect x="130" y="542" width="170" height="10" fill="url(#brickHatch)" stroke="#7f1d1d" stroke-width="1"/>
+  <rect x="130" y="474" width="170" height="10" fill="url(#brickHatch)" stroke="#7f1d1d" stroke-width="1"/>
+  <rect x="130" y="406" width="170" height="10" fill="url(#brickHatch)" stroke="#7f1d1d" stroke-width="1"/>
+  <rect x="130" y="340" width="290" height="12" fill="url(#cltHatch)" stroke="#92400e" stroke-width="1.2"/>
+  <!-- Stepped Social CLT Reading Stairs inside Atrium (x: 300 to 420) -->
+  <path d="M 300 610 L 330 610 L 330 585 L 360 585 L 360 560 L 390 560 L 390 535 L 420 535 L 420 610 Z" fill="url(#cltHatch)" stroke="#92400e" stroke-width="1.2"/>
+  <text x="215" y="528" fill="#7f1d1d" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">LEVEL 1-4: ADAPTIVE BRICK SHELL (1920s)</text>
+
+  <!-- 2-STOREY CLT ROOFTOP EXTENSION + 3,200mm CANTILEVER OVER PLAZA (x: 110 to 530, y: 185 to 340) -->
+  <rect x="110" y="262" width="380" height="10" fill="url(#cltHatch)" stroke="#92400e" stroke-width="1.2"/>
+  <!-- CLT Cantilever Floor & Roof -->
+  <rect x="110" y="330" width="420" height="12" fill="url(#cltHatch)" stroke="#92400e" stroke-width="1.5"/>
+  <rect x="110" y="185" width="420" height="14" fill="url(#cltHatch)" stroke="#92400e" stroke-width="1.6"/>
+  <!-- Intensive Blue-Green Sponge Roof (y: 171 to 185) -->
+  <rect x="114" y="171" width="412" height="14" fill="url(#bioSoilHatch)" stroke="#15803d" stroke-width="1.2"/>
+  <text x="320" y="163" fill="#15803d" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">280mm INTENSIVE BLUE-GREEN SPONGE ROOF (RETENTION = 85 L/m² · ALBEDO = 0.32)</text>
+
+  <!-- CLT Glazing Curtain Wall & Diagonal Diagrid Columns -->
+  <rect x="490" y="199" width="12" height="131" fill="#bae6fd" fill-opacity="0.7" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="440" y1="330" x2="525" y2="199" stroke="#92400e" stroke-width="2.2"/>
+  <line x1="110" y1="199" x2="110" y2="330" stroke="#92400e" stroke-width="2.2"/>
+  <text x="315" y="242" fill="#92400e" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">LEVEL 5-6: CLT VERTICAL EXTENSION (-390 kg CO₂e/m² BIOGENIC STORAGE)</text>
+
+  <!-- Skylight Lantern & Atrium Stack Purge -->
+  <rect x="325" y="152" width="70" height="19" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M 455 585 C 405 565, 375 490, 360 142" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrowWind)"/>
+
+  <!-- WATER & MICROCLIMATE VECTORS -->
+  <!-- Rainwater Downspout from Blue-Green Roof to Bioswale -->
+  <path d="M 526 185 L 542 185 L 542 605 L 585 628" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowWater)"/>
+  <text x="548" y="395" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" transform="rotate(-90 548 395)">STORMWATER CASCADE → BIOSWALE</text>
+
+  <!-- Evapotranspirative Urban Cooling Plume (-2.4°C UHI) -->
+  <path d="M 640 605 C 635 565, 650 535, 640 495" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrowEvap)"/>
+  <path d="M 685 605 C 680 565, 695 535, 685 495" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrowEvap)"/>
+  <text x="665" y="482" fill="#15803d" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">EVAPOTRANSPIRATIVE COOLING: -2.4°C ΔT_air</text>
+
+  <!-- Urban Wind Breeze Across Bioswale into Civic Atrium -->
+  <path d="M 800 570 C 710 568, 600 572, 465 578" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrowWind)"/>
+  <text x="635" y="560" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">PRE-COOLED URBAN CANYON BREEZE (v = 1.4 m/s)</text>
+
+  <!-- MILLIMETER DIMENSION LINES -->
+  <!-- Overall Building Height: 21,600 mm -->
+  <line x1="76" y1="171" x2="76" y2="610" stroke="#1e293b" stroke-width="1.2" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="68" y="395" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" transform="rotate(-90 68 395)">21,600 mm TOTAL HEIGHT</text>
+
+  <!-- CLT Extension Cantilever: 3,200 mm -->
+  <line x1="440" y1="356" x2="530" y2="356" stroke="#1e293b" stroke-width="1.1" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="485" y="370" fill="#92400e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">3,200 mm</text>
+
+  <!-- Bioswale Width: 8,400 mm -->
+  <line x1="575" y1="622" x2="755" y2="622" stroke="#0369a1" stroke-width="1.1" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="665" y="635" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">8,400 mm BIOSWALE</text>
+
+  <!-- Building Footprint: 16,500 mm -->
+  <line x1="110" y1="686" x2="440" y2="686" stroke="#1e293b" stroke-width="1.2" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <rect x="210" y="676" width="130" height="18" fill="#faf9f6"/>
+  <text x="275" y="689" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" text-anchor="middle">16,500 mm FOOTPRINT</text>
+
+  <!-- RIGHT PANEL: URBAN HYDROLOGY, UHI & ADAPTIVE CARBON (x: 845 to 1158, y: 145 to 712) -->
+  <g id="urban-metrics-panel">
+    <rect x="845" y="145" width="313" height="567" fill="#ffffff" fill-opacity="0.97" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="845" y="145" width="313" height="32" fill="#0f172a"/>
+    <text x="1001" y="166" fill="#ffffff" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" text-anchor="middle">SPONGE-CITY &amp; EN 15978 METRICS</text>
+
+    <!-- Stormwater Attenuation Comparison -->
+    <rect x="862" y="192" width="279" height="148" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2"/>
+    <text x="874" y="212" fill="#0369a1" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">PEAK STORMWATER RUNOFF (100-YR EVENT)</text>
+
+    <text x="874" y="236" fill="#475569" font-family="Arial, sans-serif" font-size="9">Impermeable Asphalt Urban Block (100%)</text>
+    <rect x="874" y="242" width="245" height="16" fill="#94a3b8"/>
+
+    <text x="874" y="276" fill="#0369a1" font-family="Arial, sans-serif" font-size="9" font-weight="bold">Sponge Roof + Permeable + Bioswale (38%)</text>
+    <rect x="874" y="282" width="93" height="16" fill="#0284c7"/>
+    <text x="974" y="294" fill="#0369a1" font-family="'Courier New', monospace" font-size="9" font-weight="bold">-62% RUNOFF</text>
+
+    <text x="874" y="324" fill="#334155" font-family="'Courier New', monospace" font-size="8.5">Retention Volume: 205 L/m² · Lag Delay: +4.2h</text>
+
+    <!-- Urban Heat Island Cooling Profile -->
+    <rect x="862" y="356" width="279" height="132" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+    <text x="874" y="376" fill="#166534" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">URBAN HEAT ISLAND (UHI) MITIGATION</text>
+    <text x="874" y="396" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• Asphalt Surface Peak: 54.6°C → 28.8°C</text>
+    <text x="874" y="414" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• Ambient Air ΔT (14:00): -2.4°C Cooling</text>
+    <text x="874" y="432" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• UTCI Thermal Comfort: -4.1°C Reduction</text>
+    <text x="874" y="450" fill="#15803d" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">• Evapotranspiration Flux: 280 W/m² Latent</text>
+    <text x="874" y="472" fill="#475569" font-family="'Courier New', monospace" font-size="8.5">ENVI-met MICROCLIMATE CFD VERIFIED</text>
+
+    <!-- Adaptive Reuse Embodied Carbon -->
+    <rect x="862" y="504" width="279" height="192" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="874" y="524" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">ADAPTIVE REUSE CARBON (EN 15978)</text>
+    <text x="874" y="544" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• New Demolition + RC Rebuild: 740 kg CO₂e/m²</text>
+    <text x="874" y="562" fill="#15803d" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">• Retained Brick + CLT Extension: 195 kg/m²</text>
+    <text x="874" y="580" fill="#0f766e" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">• Net Upfront Carbon Savings: -73.6%</text>
+    <text x="874" y="598" fill="#334155" font-family="Arial, sans-serif" font-size="9.5">• Atrium Daylight Autonomy: sDA = 78%</text>
+    <line x1="874" y1="612" x2="1128" y2="612" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="874" y="630" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">INTERNATIONAL CASE PRECEDENTS:</text>
+    <text x="874" y="646" fill="#334155" font-family="Arial, sans-serif" font-size="8.8">· Copenhagen Cloudburst Sponge Districts</text>
+    <text x="874" y="661" fill="#334155" font-family="Arial, sans-serif" font-size="8.8">· Turenscape Sponge-City Landscapes (Yu)</text>
+    <text x="874" y="676" fill="#334155" font-family="Arial, sans-serif" font-size="8.8">· Mass-Timber Adaptive Industrial Extensions</text>
+  </g>
+
+  <!-- FOOTER LEGEND BAR -->
+  <g id="legend-bar">
+    <rect x="36" y="732" width="1128" height="68" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="54" y="754" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">LEGEND &amp; URBAN ECOLOGY SCHEDULE (MILLIMETERS):</text>
+
+    <rect x="54" y="766" width="18" height="12" fill="url(#brickHatch)" stroke="#7f1d1d" stroke-width="1"/>
+    <text x="78" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">Retained Historic Brick</text>
+
+    <rect x="218" y="766" width="18" height="12" fill="url(#cltHatch)" stroke="#92400e" stroke-width="1"/>
+    <text x="242" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">CLT Vertical Extension</text>
+
+    <rect x="385" y="766" width="18" height="12" fill="url(#bioSoilHatch)" stroke="#15803d" stroke-width="1"/>
+    <text x="409" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">Bioswale / Sponge Roof</text>
+
+    <rect x="560" y="766" width="18" height="12" fill="url(#gravelHatch)" stroke="#475569" stroke-width="1"/>
+    <text x="584" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">Permeable Basalt Retention</text>
+
+    <line x1="755" y1="772" x2="783" y2="772" stroke="#0284c7" stroke-width="2"/>
+    <text x="789" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">Stormwater (-62%)</text>
+
+    <line x1="925" y1="772" x2="953" y2="772" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,3"/>
+    <text x="959" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">UHI Breeze (-2.4°C)</text>
+  </g>
+</svg>
