@@ -11,14 +11,14 @@ if (!fs.existsSync(exportDir)) {
   fs.mkdirSync(exportDir, { recursive: true });
 }
 
-// KDP Paperback Cover Exact Math for 8.5" x 11", 81 pages, Premium Color (White Paper)
-const PAGE_COUNT = 81;
+// KDP Paperback Cover Exact Math for 8.5" x 11", 83 pages, Premium Color (White Paper)
+const PAGE_COUNT = 83;
 const PAPER_CALIPER_IN = 0.002347; // KDP Premium Color paper thickness per page
 const TRIM_W = 8.5;
 const TRIM_H = 11.0;
 const BLEED = 0.125;
-const SPINE_W = Number((PAGE_COUNT * PAPER_CALIPER_IN).toFixed(4)); // 0.1901 in
-const TOTAL_W = Number((BLEED + TRIM_W + SPINE_W + TRIM_W + BLEED).toFixed(4)); // 17.4401 in
+const SPINE_W = Number((PAGE_COUNT * PAPER_CALIPER_IN).toFixed(4)); // 0.1948 in
+const TOTAL_W = Number((BLEED + TRIM_W + SPINE_W + TRIM_W + BLEED).toFixed(4)); // 17.4448 in
 const TOTAL_H = Number((BLEED + TRIM_H + BLEED).toFixed(4)); // 11.25 in
 
 const toFileUri = (relPath) => {
@@ -399,10 +399,10 @@ const htmlContent = `<!DOCTYPE html>
           <div class="back-kicker">ABOUT THIS VOLUME · EDITION 2026</div>
           <h2>Reclaiming Thermodynamic Intelligence in Contemporary Architecture</h2>
           <p>
-            Compiled from the peer-indexed research archive of Atelier Daoudi, this inaugural compendium unites sixteen rigorous architectural dossiers spanning passive Mediterranean bioclimatism, hemp-lime thermochromic envelopes, hygromorphic wood facades, 3D-printed hydroceramic cooling, and silica aerogel Trombe matrices.
+            Compiled from the research archive of Atelier Daoudi, this inaugural compendium unites sixteen architectural dossiers spanning passive Mediterranean bioclimatism, hemp-lime thermochromic envelopes, hygromorphic wood facades, 3D-printed hydroceramic cooling, and silica aerogel Trombe matrices.
           </p>
           <p>
-            Structured to bridge the technical precision of <em>Detail Magazine</em> with the spatial clarity of <em>ArchDaily</em>, each dossier pairs empirical building physics and 1:50 &amp; 1:10 CAD vector sections with international precedent studies and architectural photography.
+            Each dossier pairs empirical building physics and 1:50 &amp; 1:10 CAD vector sections with international precedent analyses, millimeter-scale construction assemblies, and regional climate calibration matrices.
           </p>
 
           <div class="back-pillars">
@@ -464,7 +464,7 @@ const htmlContent = `<!DOCTYPE html>
           <span class="front-photo-label">BIOCLIMATIC TECTONICS</span>
         </div>
         <div class="front-cad-box">
-          <img src="${toFileUri('assets/article-hygromorphic-wood-facade.svg')}" alt="Architectural CAD Blueprint" />
+          <img src="${toFileUri('kdp-export/svgs/article-hygromorphic-wood-facade.svg')}" alt="Architectural CAD Blueprint" />
           <div class="front-cad-caption">
             <strong>TECHNICAL CAD SECTIONS</strong><br>
             Scale 1:50 Metric (mm)<br>

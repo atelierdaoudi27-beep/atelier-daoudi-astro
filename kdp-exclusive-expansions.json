@@ -316,7 +316,7 @@
       {
         "name": "Net Sub-Ambient Radiative Cooling Power",
         "formula": "P<sub>net</sub>(T<sub>s</sub>) = P<sub>rad</sub>(T<sub>s</sub>) − P<sub>atm</sub>(T<sub>amb</sub>) − P<sub>sun</sub> − P<sub>cond+conv</sub>",
-        "variables": "BaSO<sub>4</sub> / PTFE photonic coating: solar reflectance ρ<sub>sol</sub> = 0.96, atmospheric window (8–13 μm) emissivity ε<sub>LW</sub> = 0.95."
+        "variables": "BaSO₄ / PTFE photonic coating: solar reflectance ρ<sub>sol</sub> = 0.96, atmospheric window (8–13 μm) emissivity ε<sub>LW</sub> = 0.95."
       },
       {
         "name": "Capillary Vault Radiant Heat Absorption",
@@ -327,7 +327,7 @@
     "assembly": [
       {
         "layer": "01 Radiative Sky Emitter",
-        "material": "BaSO<sub>4</sub> Photonic Cooling Membrane",
+        "material": "BaSO₄ Photonic Cooling Membrane",
         "thicknessMm": "2",
         "lambda": "Coat",
         "rValue": "ε = 0.95 / ρ = 0.96"
@@ -1089,7 +1089,8 @@
       "location": "Paris, France / Mediterranean Basin",
       "comparison": "Demonstrates ventilated double-skin ceramic louver rainscreens that cut direct facade solar transmission by 48% via open-joint chimney convection.",
       "photo": "kdp-export/precedents/prec_piano_terracotta.jpg"
-    }
+    },
+    "heroOverride": "kdp-export/precedents/PLATE_15_2_Terracotta_Rainscreen.jpg"
   },
   "urban-microclimate-albedo": {
     "equations": [
@@ -1167,7 +1168,8 @@
       "location": "Barcelona, Spain / Athens, Greece",
       "comparison": "Empirical proof that high-albedo permeable limestone paving (ρ = 0.62) + tree canopy cuts outdoor Physiological Equivalent Temperature (PET) by 7.5°C.",
       "photo": "kdp-export/precedents/prec_barcelona_superilles.jpg"
-    }
+    },
+    "heroOverride": "kdp-export/precedents/PLATE_16_2_Urban_Morphology.jpg"
   },
   "hempcrete-thermochromic-hydrogel-envelope": {
     "equations": [

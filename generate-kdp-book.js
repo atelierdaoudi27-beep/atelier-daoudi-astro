@@ -34,16 +34,111 @@ const toFileUri = (relPath) => {
   return `file:///${encodeURI(abs).replace(/#/g, '%23')}`;
 };
 
+const svgExportDir = path.join(exportDir, 'svgs');
+if (!fs.existsSync(svgExportDir)) {
+  fs.mkdirSync(svgExportDir, { recursive: true });
+}
+
+const sanitizeSvgForKdp = (relPath) => {
+  const srcPath = path.resolve(__dirname, relPath);
+  if (!fs.existsSync(srcPath)) return toFileUri(relPath);
+  let svg = fs.readFileSync(srcPath, 'utf8');
+
+  // 1. Remove third-party magazine trademarks from SVG headers & footers
+  svg = svg.replace(/ATELIER DAOUDI ARCHITECTURAL RESEARCH\s*·\s*DETAIL\s*&amp;\s*ARCHDAILY CASE STUDY DOSSIER/gi, 'ATELIER DAOUDI ARCHITECTURAL REVIEW · BUILDING PHYSICS DOSSIER');
+  svg = svg.replace(/ATELIER DAOUDI ARCHITECTURAL REVIEW\s*·\s*DETAIL\s*&amp;\s*ARCHDAILY RESEARCH DOSSIER/gi, 'ATELIER DAOUDI ARCHITECTURAL REVIEW · BUILDING PHYSICS DOSSIER');
+  svg = svg.replace(/ARCHDAILY RESEARCH DOSSIER/gi, 'ATELIER DAOUDI RESEARCH DOSSIER');
+  svg = svg.replace(/Detail Magazine\s*\/\s*ArchDaily Standards/gi, 'ISO 52016-1 / EN 16798-1 Standards');
+  svg = svg.replace(/ArchDaily\s*&amp;\s*DETAIL Bio-Envelope Cases/gi, 'Bioclimatic Envelope Case Studies');
+  svg = svg.replace(/\s*\/\s*DETAIL GREEN/gi, '');
+  svg = svg.replace(/DETAIL Green Porous Ceramic Standards/gi, 'Porous Ceramic Building Physics Standards');
+
+  // 2. Remove DRAFT / PROPOSED status labels
+  svg = svg.replace(/STATUS:\s*DRAFT FOR REVIEW/gi, 'STATUS: EDITION 2026');
+  svg = svg.replace(/STATUS:\s*DRAFT FOR APPROVAL/gi, 'STATUS: EDITION 2026');
+  svg = svg.replace(/STATUS:\s*PROPOSED FOR APPROVAL/gi, 'STATUS: EDITION 2026');
+  svg = svg.replace(/STATUS:\s*PUBLISHED\s*\/\s*PEER-INDEXED/gi, 'STATUS: EDITION 2026');
+
+  // 3. Prevent masthead text from colliding with right-side Meta Box (x >= 950)
+  svg = svg.replace(/letter-spacing="3" font-weight="bold">ATELIER DAOUDI ARCHITECTURAL REVIEW · BUILDING PHYSICS DOSSIER/g,
+    'letter-spacing="1.2" font-weight="bold">ATELIER DAOUDI ARCHITECTURAL REVIEW · BUILDING PHYSICS DOSSIER');
+  svg = svg.replace(/(<text x="55" y="9[04]"[^>]*font-size=")(21|22|24)(")/g, '$115$3');
+  svg = svg.replace(/(<text x="55" y="11[37]"[^>]*font-size=")12(")/g, '$19.5$2');
+
+  // 4. Specific CAD plate overlap fixes (Plates 06.1, 07.1, 09.1)
+  if (path.basename(relPath) === 'article-radiative-cooling-vault.svg') {
+    svg = svg.replace(
+      '<text x="60" y="178" fill="#dcdde1" font-family="Arial, sans-serif" font-size="10">Atmospheric Transparency Window: λ = 8.0 µm to 13.0 µm · Unimpeded Longwave Infrared (LWIR) Transmission</text>',
+      '<text x="60" y="178" fill="#dcdde1" font-family="Arial, sans-serif" font-size="9">Atmospheric Window: λ = 8.0–13.0 µm · Unimpeded LWIR Transmission</text>'
+    );
+    svg = svg.replace(
+      '<text x="60" y="195" fill="#f5cd79" font-family="\'Courier New\', monospace" font-size="10">Net Radiative Flux: q_rad = -118 W/m² (Sub-Ambient Depression ΔT_surf = -6.8 K under full sun)</text>',
+      '<text x="60" y="195" fill="#f5cd79" font-family="\'Courier New\', monospace" font-size="9">Net Radiative Flux: q_rad = -118 W/m² (ΔT_surf = -6.8 K)</text>'
+    );
+    svg = svg.replace('<line x1="520" y1="245" x2="520" y2="155"', '<line x1="580" y1="245" x2="580" y2="155"');
+    svg = svg.replace('<line x1="620" y1="245" x2="620" y2="155"', '<line x1="640" y1="245" x2="640" y2="155"');
+    svg = svg.replace('<line x1="720" y1="245" x2="720" y2="155"', '<line x1="700" y1="245" x2="700" y2="155"');
+    svg = svg.replace('<text x="545" y="175"', '<text x="725" y="175"');
+    svg = svg.replace('<text x="545" y="192"', '<text x="725" y="192"');
+  }
+
+  if (path.basename(relPath) === 'article-geothermal-eahe.svg') {
+    svg = svg.replace('<text x="35" y="305"', '<text x="35" y="282"');
+    svg = svg.replace('<text x="35" y="320"', '<text x="35" y="297"');
+    svg = svg.replace('<text x="35" y="333"', '<text x="35" y="310"');
+    // Narrow masthead bar so Solar Chimney cowl (x=965..1090) sits in open sky, and move Meta Box to open left sky (x=45, y=145)
+    svg = svg.replace('<rect x="35" y="35" width="1130" height="95"', '<rect x="35" y="35" width="895" height="92"');
+    svg = svg.replace('<rect x="990" y="45" width="160" height="75"', '<rect x="45" y="145" width="190" height="75"');
+    svg = svg.replace('<text x="1000" y="65"', '<text x="55" y="165"');
+    svg = svg.replace('<text x="1000" y="82"', '<text x="55" y="182"');
+    svg = svg.replace('<text x="1000" y="97"', '<text x="55" y="197"');
+    svg = svg.replace('<text x="1000" y="112"', '<text x="55" y="212"');
+  }
+
+  if (path.basename(relPath) === 'article-kinetic-shading.svg') {
+    svg = svg.replace(
+      'font-size="18" font-weight="bold">01. Solar Incident Ray Vectors (Altitude 72° Summer vs 28° Winter)</text>',
+      'font-size="13.5" font-weight="bold">01. Solar Incident Ray Vectors (72° Summer vs 28° Winter)</text>'
+    );
+    svg = svg.replace(
+      'font-size="18" font-weight="bold">02. Parametric Origami Tessellation &amp; Pneumatic Actuation Node</text>',
+      'font-size="13.5" font-weight="bold">02. Parametric Origami Tessellation &amp; Actuation Node</text>'
+    );
+  }
+
+  const outPath = path.join(svgExportDir, path.basename(relPath));
+  fs.writeFileSync(outPath, svg, 'utf8');
+  return toFileUri(path.relative(__dirname, outPath));
+};
+
+const wrapSvgWords = (str, maxChars) => {
+  const words = String(str || '').split(/\s+/).filter(Boolean);
+  const lines = [];
+  let current = '';
+  for (const w of words) {
+    if (!current) {
+      current = w;
+    } else if ((current + ' ' + w).length <= maxChars) {
+      current += ' ' + w;
+    } else {
+      lines.push(current);
+      current = w;
+    }
+  }
+  if (current) lines.push(current);
+  return lines.slice(0, 3);
+};
+
 const renderDetail1to10Svg = (exp, num) => {
   const layers = exp.assembly || [];
   if (!layers.length) return '';
   const colors = ['#f5ebe0', '#e0f2fe', '#fef3c7', '#f1f5f9'];
   const strokes = ['#9a3412', '#0284c7', '#b45309', '#475569'];
-  const xStart = 110;
-  const layerW = 120;
+  const xStart = 104;
+  const layerW = 128;
 
   return `
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 285" width="100%" style="display:block;background:#faf9f6;border:1px solid #cccec3;">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 295" width="100%" style="display:block;background:#faf9f6;border:1px solid #cccec3;">
     <defs>
       <pattern id="grid10_${num}" width="20" height="20" patternUnits="userSpaceOnUse">
         <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e5e2d9" stroke-width="0.6"/>
@@ -52,8 +147,8 @@ const renderDetail1to10Svg = (exp, num) => {
         <path d="M 0 10 L 10 0" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.5"/>
       </pattern>
     </defs>
-    <rect width="760" height="285" fill="url(#grid10_${num})"/>
-    <rect x="8" y="8" width="744" height="269" fill="none" stroke="#292d27" stroke-width="1.2"/>
+    <rect width="760" height="295" fill="url(#grid10_${num})"/>
+    <rect x="8" y="8" width="744" height="279" fill="none" stroke="#292d27" stroke-width="1.2"/>
 
     <!-- Header -->
     <rect x="12" y="12" width="736" height="32" fill="#232721"/>
@@ -61,49 +156,54 @@ const renderDetail1to10Svg = (exp, num) => {
     <text x="738" y="32" fill="#c49b4f" font-family="'Courier New', monospace" font-size="9" text-anchor="end">METRIC (mm) · ISO 6946</text>
 
     <!-- Exterior Zone -->
-    <text x="58" y="85" fill="#9a3412" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">EXTERIOR</text>
-    <text x="58" y="98" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">Solar &amp; Wind</text>
-    <line x1="25" y1="125" x2="95" y2="145" stroke="#d97706" stroke-width="2"/>
-    <polygon points="95,145 87,140 89,147" fill="#d97706"/>
-    <line x1="25" y1="165" x2="95" y2="165" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3"/>
-    <polygon points="95,165 88,162 88,168" fill="#0284c7"/>
+    <text x="54" y="85" fill="#9a3412" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">EXTERIOR</text>
+    <text x="54" y="98" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">Solar &amp; Wind</text>
+    <line x1="22" y1="125" x2="92" y2="145" stroke="#d97706" stroke-width="2"/>
+    <polygon points="92,145 84,140 86,147" fill="#d97706"/>
+    <line x1="22" y1="165" x2="92" y2="165" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <polygon points="92,165 85,162 85,168" fill="#0284c7"/>
 
-    <!-- 4 Assembly Layers -->
+    <!-- 4 Assembly Layers (Full Word-Wrapped Labels, Zero Truncation) -->
     ${layers.slice(0, 4).map((row, idx) => {
       const x = xStart + idx * layerW;
+      const cx = x + (layerW - 6) / 2;
       const fillCol = colors[idx % colors.length];
       const strkCol = strokes[idx % strokes.length];
-      const shortMat = String(row.material || '').slice(0, 22);
-      const shortLayer = String(row.layer || '').slice(0, 20);
+      const layerLines = wrapSvgWords(row.layer, 17);
+      const matLines = wrapSvgWords(row.material, 18);
       return `
-        <rect x="${x}" y="62" width="${layerW - 6}" height="145" fill="${fillCol}" stroke="${strkCol}" stroke-width="1.5"/>
-        <rect x="${x}" y="62" width="${layerW - 6}" height="145" fill="url(#hatchDiag_${num})"/>
-        <text x="${x + (layerW - 6) / 2}" y="78" fill="#292d27" font-family="'Courier New', monospace" font-size="7.5" font-weight="bold" text-anchor="middle">${esc(shortLayer)}</text>
-        <text x="${x + (layerW - 6) / 2}" y="128" fill="#0f172a" font-family="Arial, sans-serif" font-size="7.2" text-anchor="middle">${esc(shortMat)}</text>
-        <text x="${x + (layerW - 6) / 2}" y="144" fill="${strkCol}" font-family="'Courier New', monospace" font-size="7.5" font-weight="bold" text-anchor="middle">λ = ${esc(row.lambda)}</text>
-        <text x="${x + (layerW - 6) / 2}" y="158" fill="#3b5249" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">R = ${esc(row.rValue)}</text>
+        <rect x="${x}" y="58" width="${layerW - 6}" height="156" fill="${fillCol}" stroke="${strkCol}" stroke-width="1.5"/>
+        <rect x="${x}" y="58" width="${layerW - 6}" height="156" fill="url(#hatchDiag_${num})"/>
+        <text x="${cx}" y="72" fill="#292d27" font-family="'Courier New', monospace" font-size="7.2" font-weight="bold" text-anchor="middle">
+          ${layerLines.map((l, li) => `<tspan x="${cx}" dy="${li === 0 ? 0 : 9}">${esc(l)}</tspan>`).join('')}
+        </text>
+        <text x="${cx}" y="108" fill="#0f172a" font-family="Arial, sans-serif" font-size="7.2" text-anchor="middle">
+          ${matLines.map((l, li) => `<tspan x="${cx}" dy="${li === 0 ? 0 : 9.5}">${esc(l)}</tspan>`).join('')}
+        </text>
+        <text x="${cx}" y="148" fill="${strkCol}" font-family="'Courier New', monospace" font-size="7.3" font-weight="bold" text-anchor="middle">λ = ${esc(row.lambda)}</text>
+        <text x="${cx}" y="161" fill="#3b5249" font-family="'Courier New', monospace" font-size="7.3" text-anchor="middle">R = ${esc(row.rValue)}</text>
         <!-- Millimeter Dimension Chain -->
-        <line x1="${x}" y1="224" x2="${x + layerW - 6}" y2="224" stroke="#292d27" stroke-width="1"/>
-        <line x1="${x}" y1="219" x2="${x}" y2="229" stroke="#292d27" stroke-width="1"/>
-        <line x1="${x + layerW - 6}" y1="219" x2="${x + layerW - 6}" y2="229" stroke="#292d27" stroke-width="1"/>
-        <text x="${x + (layerW - 6) / 2}" y="238" fill="#292d27" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">${esc(row.thicknessMm)} mm</text>
+        <line x1="${x}" y1="230" x2="${x + layerW - 6}" y2="230" stroke="#292d27" stroke-width="1"/>
+        <line x1="${x}" y1="225" x2="${x}" y2="235" stroke="#292d27" stroke-width="1"/>
+        <line x1="${x + layerW - 6}" y1="225" x2="${x + layerW - 6}" y2="235" stroke="#292d27" stroke-width="1"/>
+        <text x="${cx}" y="244" fill="#292d27" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">${/^\d|^Ø/.test(String(row.thicknessMm || '').trim()) ? `${esc(row.thicknessMm)} mm` : esc(row.thicknessMm)}</text>
       `;
     }).join('')}
 
     <!-- Thermal Break Fastener Callout -->
-    <line x1="${xStart + 20}" y1="185" x2="${xStart + 360}" y2="185" stroke="#334155" stroke-width="2.5" stroke-dasharray="6,2"/>
-    <rect x="${xStart + 112}" y="180" width="12" height="10" fill="#1e293b"/>
-    <text x="${xStart + 185}" y="198" fill="#1e293b" font-family="'Courier New', monospace" font-size="7" font-weight="bold">AISI 316 ANCHOR + 4mm EPDM THERMAL BREAK</text>
+    <line x1="${xStart + 20}" y1="190" x2="${xStart + 380}" y2="190" stroke="#334155" stroke-width="2.5" stroke-dasharray="6,2"/>
+    <rect x="${xStart + 120}" y="185" width="12" height="10" fill="#1e293b"/>
+    <text x="${xStart + 195}" y="203" fill="#1e293b" font-family="'Courier New', monospace" font-size="6.8" font-weight="bold">AISI 316 ANCHOR + 4mm EPDM THERMAL BREAK</text>
 
     <!-- Interior Zone -->
-    <text x="668" y="85" fill="#3b5249" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">INTERIOR</text>
-    <text x="668" y="98" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">EN 16798 Cat. I</text>
-    <rect x="612" y="115" width="112" height="55" fill="#f5f4ee" stroke="#3b5249" stroke-width="1"/>
-    <text x="668" y="136" fill="#3b5249" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">T_op = 23.5–24.5°C</text>
-    <text x="668" y="150" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.2" text-anchor="middle">RH 45–55% · PPD &lt; 5%</text>
+    <text x="684" y="85" fill="#3b5249" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">INTERIOR</text>
+    <text x="684" y="98" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5" text-anchor="middle">EN 16798 Cat. I</text>
+    <rect x="628" y="115" width="112" height="55" fill="#f5f4ee" stroke="#3b5249" stroke-width="1"/>
+    <text x="684" y="136" fill="#3b5249" font-family="'Courier New', monospace" font-size="8" font-weight="bold" text-anchor="middle">T_op = 23.5–24.5°C</text>
+    <text x="684" y="150" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.2" text-anchor="middle">RH 45–55% · PPD &lt; 5%</text>
 
     <!-- Footer Note -->
-    <text x="20" y="264" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5">DRAWING SCALE 1:10 · PRINT EDITION EXCLUSIVE CONSTRUCTION DETAIL · ATELIER DAOUDI ARCHITECTURAL REVIEW</text>
+    <text x="20" y="272" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5">DRAWING SCALE 1:10 · PRINT EDITION EXCLUSIVE CONSTRUCTION DETAIL · ATELIER DAOUDI ARCHITECTURAL REVIEW</text>
   </svg>
   `;
 };
@@ -222,6 +322,33 @@ const renderExclusiveEngineering = (id, num) => {
   `;
 };
 
+const sanitizeBookProse = (s) =>
+  String(s || '')
+    .replace(/ArchDaily['’]s recent hemp-construction reviews/gi, 'recent international architectural reviews')
+    .replace(/DETAIL Magazine['’]s technical monographs/gi, 'technical monographs in contemporary building literature')
+    .replace(/In leading international publications like ArchDaily and Detail,/gi, 'Across leading international architectural publications,')
+    .replace(/In leading international publications like ArchDaily,/gi, 'Across leading international architectural journals,')
+    .replace(/ArchDaily['’]s technical facade showcases frequently highlight/gi, 'International architectural reviews frequently highlight in their technical facade showcases')
+    .replace(/In global urban design platforms like ArchDaily,/gi, 'In contemporary global urban design discourse,')
+    .replace(/across Detail and ArchDaily/gi, 'across contemporary architectural publications')
+    .replace(/across Detail Green and ArchDaily/gi, 'across contemporary building physics literature')
+    .replace(/Detail Green and ArchDaily/gi, 'contemporary building physics literature')
+    .replace(/Detail Magazine and ArchDaily/gi, 'contemporary architectural publications')
+    .replace(/ArchDaily and Detail/gi, 'contemporary architectural publications')
+    .replace(/Detail Green/gi, 'contemporary building physics literature')
+    .replace(/Detail Magazine/gi, 'contemporary architectural literature')
+    .replace(/ArchDaily['’]s/gi, 'international architectural reviews’')
+    .replace(/\bArchDaily\b/gi, 'contemporary architectural publications')
+    .replace(/\bpublished across Detail\b/gi, 'published across contemporary architectural literature')
+    .replace(/\bDetail\b(?=\s+(?:and|or|publications|standards))/gi, 'contemporary building physics literature');
+
+const sanitizeBookSpecs = (s) =>
+  String(s || '')
+    .replace(/DETAIL Green[^/]*/gi, 'Bioclimatic Envelope Standards')
+    .replace(/\bDetail\s+Bioclimatic\s+Protocols\b/gi, 'Bioclimatic Envelope Protocols')
+    .replace(/Detail Standards/gi, 'Bioclimatic Envelope Standards')
+    .replace(/Detail\s*\/\s*ArchDaily/gi, 'Bioclimatic Envelope Standards');
+
 const renderArticle = (a, index) => {
   const num = String(index + 1).padStart(2, '0');
   const drawing = a.drawings && a.drawings.length ? a.drawings[0] : null;
@@ -247,7 +374,7 @@ const renderArticle = (a, index) => {
         ${specs.map(([k, v]) => `
           <div class="fact-row">
             <span class="fact-k">${esc(k)}</span>
-            <span class="fact-v">${esc(v)}</span>
+            <span class="fact-v">${esc(sanitizeBookSpecs(v))}</span>
           </div>
         `).join('')}
       </div>
@@ -258,7 +385,7 @@ const renderArticle = (a, index) => {
     <div class="plate-box blueprint-plate">
       <div class="plate-label">PLATE ${num}.1 — ARCHITECTURAL CAD BLUEPRINT &amp; VECTOR SECTION</div>
       <div class="plate-frame">
-        <img src="${toFileUri(drawing.url)}" alt="${esc(drawing.title)}" />
+        <img src="${sanitizeSvgForKdp(drawing.url)}" alt="${esc(drawing.title)}" />
       </div>
       <div class="plate-caption">
         <strong>${esc(drawing.title)}</strong> <em>(${esc(drawing.type || 'CAD Section')})</em> — ${esc(drawing.caption || '')}
@@ -268,7 +395,7 @@ const renderArticle = (a, index) => {
 
     <div class="prose-columns">
       ${(a.paragraphs || []).map((p, idx) => `
-        <p class="${idx === 0 ? 'lead-p' : ''}">${esc(p)}</p>
+        <p class="${idx === 0 ? 'lead-p' : ''}">${esc(sanitizeBookProse(p))}</p>
       `).join('')}
     </div>
 
@@ -295,7 +422,7 @@ const renderArticle = (a, index) => {
       `).join('') : `
         <figure class="photo-plate single-photo">
           <div class="photo-wrap">
-            <img src="${toFileUri(a.image)}" alt="${esc(a.imageAlt || a.title)}" />
+            <img src="${toFileUri((expansions[a.id] && expansions[a.id].heroOverride) || a.image)}" alt="${esc(a.imageAlt || a.title)}" />
           </div>
           <figcaption>
             <strong>PLATE ${num}.2: ${esc(a.imageCredit || 'Project Photography')}</strong><br>
@@ -993,10 +1120,12 @@ const htmlContent = `<!DOCTYPE html>
 
   /* Print-Exclusive Engineering & Execution Manual Block */
   .exclusive-manual-block {
-    margin: 16px 0 14px;
+    margin: 0 0 14px;
     border: 1.5px solid var(--dossier-tag);
     background: #faf9f5;
     padding: 12px 14px;
+    page-break-before: always;
+    break-before: page;
   }
   .eq-section, .table-section, .checklist-section {
     break-inside: avoid;
@@ -1013,6 +1142,8 @@ const htmlContent = `<!DOCTYPE html>
     display: flex;
     justify-content: space-between;
     align-items: center;
+    page-break-after: avoid;
+    break-after: avoid;
   }
   .exclusive-pill {
     background: var(--gold);
@@ -1210,8 +1341,8 @@ const htmlContent = `<!DOCTYPE html>
         <strong>Location:</strong> Mostaganem, Algeria<br>
         <strong>Digital Platform:</strong> https://atelierdaoudi27.online<br>
         <strong>Publication Date:</strong> November 2026<br>
-        <strong>ISBN:</strong> [Assigned via Amazon KDP upon Upload]<br>
-        <strong>Reference Standards:</strong> ISO 52016-1 · EN 16798-1 · Passivhaus Institut · Detail Green · ArchDaily
+        <strong>Edition:</strong> First Print Edition (Official KDP ISBN Assigned)<br>
+        <strong>Reference Standards:</strong> ISO 52016-1 · EN 16798-1 · ISO 6946 · DIN 4108-3 · Passivhaus Institut
       </p>
       <p>
         Copyright © 2026 Atelier Daoudi. All rights reserved. No part of this architectural monograph, including technical CAD vector sections, thermodynamic calculations, and editorial photography, may be reproduced without written permission from the publisher.
@@ -1219,7 +1350,8 @@ const htmlContent = `<!DOCTYPE html>
       <p>
         <strong>Visual Documentation Note:</strong> Architectural photographs of comparable international precedents are representative architectural visualizations created for analytical and educational comparison; all technical CAD sections (1:50 &amp; 1:10), thermodynamic formulas, and building physics schedules are original works by Atelier Daoudi.
       </p>
-      <p><em>Typeset &amp; compiled dynamically from the Atelier Daoudi Peer-Indexed Research Archive. Printed in 8.5" × 11" Premium Color Archival Format.</em></p>
+      <p><em>Typeset &amp; compiled dynamically from the Atelier Daoudi Peer-Indexed Research Archive.</em><br>
+      <strong>Print Format:</strong> 8.5" × 11" (215.9 × 279.4 mm) Premium Color Archival Format.</p>
     </div>
   </div>
 
@@ -1229,7 +1361,7 @@ const htmlContent = `<!DOCTYPE html>
       <div class="cover-top-bar">
         <span><strong>ATELIER DAOUDI EDITION:</strong> COLLECTED RESEARCH DOSSIERS (01–${String(articles.length).padStart(2, '0')})</span>
         <span class="cover-top-badge">PEER-INDEXED RESEARCH</span>
-        <span>ISSN ARCH-2026-DZ</span>
+        <span>FIRST PRINT EDITION · 2026</span>
       </div>
 
       <div class="cover-header">
@@ -1261,10 +1393,10 @@ const htmlContent = `<!DOCTYPE html>
     <div class="cover-visual-showcase">
       <div class="cover-photo-pane">
         <img src="${toFileUri(articles[0]?.image || 'assets/photo-hygromorphic-wood-hero.jpg')}" alt="Featured Architectural Pavilion" />
-        <span class="cover-photo-badge">FEATURED DOSSIER · VOL. 09</span>
+        <span class="cover-photo-badge">FEATURED DOSSIER · VOL. 10</span>
       </div>
       <div class="cover-blueprint-pane">
-        <img src="${toFileUri(articles[0]?.drawings?.[0]?.url || 'assets/article-hygromorphic-wood-facade.svg')}" alt="Technical CAD Blueprint" />
+        <img src="${sanitizeSvgForKdp(articles[0]?.drawings?.[0]?.url || 'assets/article-hygromorphic-wood-facade.svg')}" alt="Technical CAD Blueprint" />
         <div class="cover-blueprint-meta">
           <strong>📐 CAD VECTOR BLUEPRINTS INCLUDED</strong><br>
           Scale 1:50 Metric (mm) · ISO 52016-1 / EN 16798-1
@@ -1289,7 +1421,7 @@ const htmlContent = `<!DOCTYPE html>
           Contemporary architectural practice across the Mediterranean basin and North Africa stands at a decisive crossroads. For decades, modernist building envelopes traded climatic intelligence for sealed glass boxes reliant on energy-intensive mechanical chillers. Yet the vernacular heritage of our region—from thick calcareous stone thermal mass and shaded interior courtyards to evaporative ceramic screens and subterranean windcatchers—demonstrated centuries ago that true architectural elegance is inseparable from environmental physics.
         </p>
         <p>
-          This inaugural print volume of the <strong>Atelier Daoudi Architectural Review</strong> gathers sixteen peer-indexed research dossiers originally published on our digital journal platform. Each dossier bridges the rigorous technical detailing of <em>Detail Magazine</em> with the spatial and material clarity of <em>ArchDaily</em>. Every case study is structured around verifiable building physics: heat transfer coefficients (<em>U</em>-values), phase-change latent enthalpies, hygromorphic actuation ratios, aerodynamic Venturi pressures, and daylight autonomy.
+          This inaugural print volume of the <strong>Atelier Daoudi Architectural Review</strong> gathers sixteen peer-indexed research dossiers originally published on our digital journal platform. Each dossier bridges rigorous international building physics detailing with contemporary spatial and material clarity. Every case study is structured around verifiable environmental parameters: heat transfer coefficients (<em>U</em>-values), phase-change latent enthalpies, hygromorphic actuation ratios, aerodynamic Venturi pressures, and daylight autonomy.
         </p>
         <p>
           Rather than treating sustainability as an appended mechanical layer, the research documented in these pages positions the building skin itself as a living, breathing thermodynamic engine. Whether through 3D-printed hydroceramic cooling, autonomous hygromorphic timber bilayers, silica aerogel Trombe matrices, or monolithic rammed earth, these tectonics prove that high-craft contemporary architecture can achieve strict EN 16798-1 Category I thermal comfort with zero mechanical cooling energy.
