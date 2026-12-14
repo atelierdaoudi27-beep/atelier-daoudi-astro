@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-10",
-  "dossier": "VOL. 12 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-12-14",
+  "dossier": "VOL. 13 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "superhygroscopic-geopolymer-quarry-waste",
+      "title": "3D-Printed Superhygroscopic Geopolymer Envelopes from Marble Quarry Waste: Zero-Energy Passive Indoor Dehumidification (MBV > 14 g/m²·%RH) & Gyroid Micro-Pore Climate Buffering",
+      "category": "Hygroscopic Building Physics, Circular Geopolymers & Digital Fabrication",
+      "topic": "Passive",
+      "summary": "Upcycling marble quarry dust (up to 40% stone extraction waste) with an alkali-activated metakaolin-silicate geopolymer via Binder Jetting (GeoBJT) into 200 × 200 × 40 mm gyroid lattice panels: cutting material volume by 60% while multiplying surface area ~4×, achieving Nordtest MBV > 14 g/(m²·%RH), lowering indoor hygrothermal discomfort by up to 85% across the 40–60% RH comfort band, delivering NRC ≈ 0.60 acoustic absorption, and reducing embodied CO₂ by 50–80% vs OPC concrete.",
+      "date": "2026-12-14",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 13 / HYGROSCOPIC GEOPOLYMER & QUARRY WASTE",
+      "image": "assets/photo-geopolymer-hygroscopic-hero.jpg",
+      "imageAlt": "Contemporary Mediterranean coastal cultural research pavilion constructed with pale ivory 3D-printed mineral geopolymer facade panels featuring subtle parametric reliefs, cantilevered anodized bronze sun-shading eaves, recessed timber-framed glazing, travertine entry plinth, and wild olive and rosemary courtyard landscaping",
+      "imageCredit": "Architectural Photography · Hygroscopic Bio-Mineral Tectonics & Digital Fabrication Collection",
+      "specs": {
+        "Material & Digital Fabrication": "Geopolymer Binder Jetting (GeoBJT) 3D Printing with Finely Ground Marble Quarry Waste Powder",
+        "Zero-OPC Circular Binder": "Metakaolin + Potassium/Sodium Silicate Alkaline Solution (Zero Portland Cement · Zero VOCs)",
+        "Modular Gyroid Component": "200 × 200 × 40mm Porous Gyroid Lattice Tiles (-60% Material Volume · ~4× Exposed Surface Area)",
+        "Moisture Buffer Value (Nordtest)": "MBV > 14.0 g/(m²·%RH) (vs > 6.0 Flat Geopolymer · ~0.4 Conventional Cement Plaster)",
+        "Passive Indoor Humidity Target": "40% – 60% RH Comfort Band · Up to -85% Reduction in Annual Hygrothermal Discomfort",
+        "Wall Assembly Section (340mm)": "20mm Hydraulic Lime-Marble Render + 200mm CEM III/B Core + 80mm Mineral Fiber + 40mm GeoBJT Gyroid Lining",
+        "Thermal & Acoustic Performance": "Wall U-Value = 0.19 W/(m²·K) · Acoustic Absorption NRC ≈ 0.60 (vs ~0.05 Concrete) · R_w = 48 dB",
+        "Solar & Purge Geometry": "7,200mm Clear Span · +4,800mm North Clerestory Purge (4.8 ACH) · 1,650mm Overhang (74° Cutoff)",
+        "Embodied Carbon Reduction": "-50% to -80% Embodied CO₂ vs Ordinary Portland Cement (Diverting Quarry Dust Waste)",
+        "Standards & Institutional Refs": "ETH Zurich (Sustainable Construction & DBT) / Nature Communications / Nordtest MBV / EN 15978 / EN 16798-1"
+      },
+      "drawings": [
+        {
+          "title": "3D-Printed Superhygroscopic Marble-Geopolymer Envelope & Passive Dehumidification Section",
+          "type": "Thermodynamic & Hygrothermal CAD Section (Scale 1:50 mm)",
+          "url": "assets/article-geopolymer-hygroscopic.svg",
+          "caption": "Orthographic 1:50 section (7,200mm clear gallery span, +4,800mm north clerestory purge at 4.8 ACH, 1,650mm cantilevered bronze brise-soleil at 74° summer cutoff, 340mm composite wall with 40mm GeoBJT gyroid marble-geopolymer lining achieving MBV > 14 g/m²·%RH, -60% material volume, ~4× surface area, and -85% hygrothermal discomfort)."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Exterior Elevation: Coastal Research Library with Parametric Geopolymer Facade & Bronze Eaves",
+          "url": "assets/photo-geopolymer-hygroscopic-hero.jpg",
+          "caption": "Contemporary Mediterranean coastal research pavilion clad in pale ivory 3D-printed mineral geopolymer panels with subtle parametric reliefs, cantilevered anodized bronze shading eaves, recessed timber-framed glazing, and travertine entry plinth."
+        },
+        {
+          "title": "Interior Reading Gallery: 3D-Printed Gyroid Acoustic-Hygroscopic Lining & Clerestory Daylight",
+          "url": "assets/photo-geopolymer-hygroscopic-interior.jpg",
+          "caption": "Minimalist reading gallery lined with 3D-printed pale marble-geopolymer gyroid wall and ceiling tiles (MBV > 14 g/m²·%RH, NRC ≈ 0.60), oiled white oak reading tables, honed Roman travertine flooring, and diffused north clerestory daylighting."
+        }
+      ],
+      "keyTakeaways": [
+        "Binder-jet 3D-printed (GeoBJT) gyroid panels fabricated from marble quarry dust and metakaolin-silicate geopolymer achieve a Nordtest Moisture Buffer Value (MBV) exceeding 14 g/(m²·%RH)—more than double flat full-volume geopolymer (> 6) and over 30 times conventional cement plaster (~0.4).",
+        "Topologically optimized 200 × 200 × 40 mm gyroid lattice geometry cuts material volume by 60% while multiplying the air-exposed reactive surface area by nearly 4× compared to solid blocks.",
+        "In high-occupancy rooms such as reading galleries, studios, and libraries, passive moisture adsorption during daytime peaks stabilizes indoor air within 40–60% RH and cuts annual hygrothermal discomfort by up to 85% with zero mechanical dehumidifiers.",
+        "Upcycling finely ground marble quarry waste (which accounts for up to 40% of stone extraction output) and eliminating Portland cement clinker reduces embodied CO₂ emissions by 50% to 80% with zero VOCs.",
+        "The open porous mineral network simultaneously serves as an effective interior sound absorber (NRC ≈ 0.60 vs ~0.05 for cast concrete), solving humidity buffering and reverberation control in one architectural skin."
+      ],
+      "paragraphs": [
+        "Recent peer-reviewed breakthroughs from ETH Zurich's Chair of Sustainable Construction and Chair of Digital Building Technologies (DBT)—published in Nature Communications and aligned with ArchDaily and DETAIL Magazine's circular mineral-tectonic discourse—redefine interior wall and ceiling finishes from inert decorative surfaces into passive atmospheric regulators. Rather than relying on energy-intensive mechanical HVAC dehumidification in humid coastal climates and crowded civic interiors, researchers demonstrated how mineral waste streams can be digitally printed into superhygroscopic architectural components.",
+        "Using Geopolymer Binder Jetting (GeoBJT), finely ground marble quarry powder—an abundant industrial byproduct constituting up to 40% of natural stone extraction waste—is deposited in thin powder-bed layers and selectively bound with a potassium- or sodium-silicate metakaolin alkaline solution. Eliminating Ordinary Portland Cement (OPC) and synthetic organic resins avoids high-temperature clinker calcination and volatile organic compound (VOC) off-gassing while reducing embodied carbon by 50% to 80%. Prototype 200 × 200 × 40 mm wall and ceiling tiles printed with intricate gyroid lattice geometries reduce total material volume by 60% while expanding the exposed surface area to roughly four times that of a flat block.",
+        "Evaluated under the Nordtest moisture buffering protocol, flat full-volume geopolymer samples already exceed MBV > 6 g/(m²·%RH), while the 3D-printed gyroid panels achieve MBV > 14 g/(m²·%RH). When integrated into a 340mm composite gallery envelope alongside an 80mm mineral fiber layer and a +4,800mm north clerestory stack purge (4.8 ACH), the panels adsorb excess daytime humidity generated by occupants—stabilizing indoor air within the 40–60% RH EN 16798-1 comfort band and cutting hygrothermal discomfort by up to 85%—before desorbing stored moisture during cool nocturnal cross-ventilation. Simultaneously, the porous mineral lattice delivers an acoustic absorption coefficient of NRC ≈ 0.60.",
+        "Editorial perspective: For Atelier Daoudi's work across Mediterranean and North African coastal cities such as Mostaganem, Oran, and Algiers—where summer thermal loads coincide with oppressive marine humidity—superhygroscopic quarry-waste geopolymers bridge regional stone resources and computational building physics. Paired with honed travertine thermal mass, oiled oak millwork, and calibrated 1,650mm bronze sunshades (74° summer cutoff), these breathable mineral linings offer a sculptural, zero-energy defense against indoor mugginess and acoustic glare."
+      ],
+      "practiceImplications": "Test local marble or limestone quarry dust particle-size distribution and carbonate purity before calibrating potassium-silicate/metakaolin binder ratios so open capillary porosity remains unobstructed without surface efflorescence. Mount 40mm GeoBJT gyroid tiles onto reversible dry-fix mechanical clips or vapor-open mineral adhesives and strictly prohibit acrylic, silicone, or film-forming sealants that block vapor diffusion. Pair interior hygroscopic linings with operable north clerestory louvers to guarantee overnight purge desorption (4–5 ACH) and reset moisture-buffering capacity daily.",
+      "sources": [
+        {
+          "title": "ETH Zurich (Chair of Sustainable Construction & Digital Building Technologies) — 3D-Printed Geopolymer Components from Marble Quarry Waste for Passive Dehumidification",
+          "url": "https://ethz.ch/"
+        },
+        {
+          "title": "Nature Communications (Posani, Habert, Dillenburger et al.) — Superhygroscopic Geopolymer Binder-Jetted Panels (MBV > 14 g/m²·%RH)",
+          "url": "https://www.nature.com/ncomms/"
+        },
+        {
+          "title": "ArchDaily Editorial Reviews — Circular Biomaterials, Geopolymers & Digital Fabrication Architecture",
+          "url": "https://www.archdaily.com/"
+        },
+        {
+          "title": "DETAIL Magazine — Climate-Adaptive Envelopes & Mineral Hygrothermal Building Physics",
+          "url": "https://www.detail.de/"
+        },
+        {
+          "title": "CEN / Nordtest / ISO — Nordtest Moisture Buffer Value (MBV), EN 15978 Carbon Accounting & EN 16798-1 Indoor Climate",
+          "url": "https://www.en-standard.eu/"
+        }
+      ]
+    },
     {
       "id": "sponge-city-adaptive-brick-clt",
       "title": "Sponge-City Blue-Green Urban Morphology & Adaptive Brick-CLT Civic Extensions: Peak Stormwater Attenuation (-62%) & Urban Heat Island Cooling (-2.4°C)",

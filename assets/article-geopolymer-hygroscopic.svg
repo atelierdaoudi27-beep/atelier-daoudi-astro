@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840">
+  <defs>
+    <linearGradient id="cadBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#f2eee6"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e4ded2" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- GeoBJT 3D-Printed Gyroid Geopolymer Hatch -->
+    <pattern id="gyroidHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#fef3c7"/>
+      <path d="M 0 8 Q 4 2, 8 8 T 16 8" fill="none" stroke="#b45309" stroke-width="1"/>
+      <path d="M 0 16 Q 4 10, 8 16 T 16 16" fill="none" stroke="#d97706" stroke-width="0.8"/>
+      <circle cx="4" cy="5" r="1.1" fill="#92400e"/>
+      <circle cx="12" cy="11" r="1.1" fill="#92400e"/>
+    </pattern>
+
+    <!-- Mineral Wood-Fiber Insulation Hatch -->
+    <pattern id="insulHatch" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#ecfdf5"/>
+      <path d="M 0 7 Q 3.5 2, 7 7 T 14 7" fill="none" stroke="#059669" stroke-width="0.8"/>
+    </pattern>
+
+    <!-- Low-Clinker Structural Core Hatch -->
+    <pattern id="coreHatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#e2e8f0"/>
+      <line x1="0" y1="16" x2="16" y2="0" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="5" cy="5" r="1" fill="#475569"/>
+      <circle cx="11" cy="11" r="1" fill="#475569"/>
+    </pattern>
+
+    <!-- Travertine / Ground Subsoil -->
+    <pattern id="soilHatch" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 L 20 0 M 0 0 L 20 20" fill="none" stroke="#cfc2b2" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Markers -->
+    <marker id="arrowMoisture" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowPurge" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowSolar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="dimTick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <line x1="2" y1="8" x2="8" y2="2" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect width="1200" height="840" fill="url(#cadBg)"/>
+  <rect width="1200" height="840" fill="url(#cadGrid)"/>
+
+  <!-- Drawing Frame -->
+  <rect x="24" y="24" width="1152" height="792" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="30" y="30" width="1140" height="780" fill="none" stroke="#0f766e" stroke-width="0.7" stroke-dasharray="6,4"/>
+
+  <!-- Header Masthead -->
+  <g id="header-masthead">
+    <rect x="36" y="36" width="1128" height="92" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="54" y="59" fill="#0f766e" font-family="'Courier New', monospace" font-size="10.5" letter-spacing="2.8" font-weight="bold">ATELIER DAOUDI RESEARCH · HYGROSCOPIC BIO-MINERAL &amp; DIGITAL FABRICATION DOSSIER</text>
+    <text x="54" y="87" fill="#0f172a" font-family="Georgia, serif" font-size="20" font-weight="bold">3D-Printed Superhygroscopic Geopolymer Envelopes (Quarry-Waste GeoBJT)</text>
+    <text x="54" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="11.5">Thermodynamic &amp; Hygrothermal Section: Gyroid Panels (MBV &gt; 14 g/m²·%RH · -85% Humidity Discomfort) · Scale 1:50 (mm)</text>
+
+    <rect x="938" y="45" width="214" height="74" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="950" y="63" fill="#0f172a" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DOSSIER: VOL. 13 / 2026</text>
+    <text x="950" y="79" fill="#475569" font-family="'Courier New', monospace" font-size="9">DATE: 2026-12-14 (08:30 DZ)</text>
+    <text x="950" y="94" fill="#475569" font-family="'Courier New', monospace" font-size="9">TOPIC: PASSIVE PHYSICS</text>
+    <text x="950" y="109" fill="#15803d" font-family="'Courier New', monospace" font-size="9" font-weight="bold">STATUS: PUBLISHED / PEER-INDEXED</text>
+  </g>
+
+  <!-- GROUND & TRAVERTINE PLINTH (y: 615 to 710) -->
+  <rect x="40" y="615" width="775" height="95" fill="#f5ede3"/>
+  <rect x="40" y="615" width="775" height="95" fill="url(#soilHatch)"/>
+  <line x1="40" y1="615" x2="815" y2="615" stroke="#3e2723" stroke-width="2.5"/>
+
+  <!-- Capillary Break Plinth & Honed Travertine Slab -->
+  <rect x="120" y="592" width="540" height="23" fill="#e7e5e4" stroke="#44403c" stroke-width="1.5"/>
+  <text x="390" y="607" fill="#44403c" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">HONED ROMAN TRAVERTINE FLOOR SLAB ON CAPILLARY-BREAK FOAMGLAS SUB-BASE</text>
+
+  <!-- NORTH WALL (LEFT: x=140 to 180) - 340mm Assembly -->
+  <!-- Exterior Render + Structural Core + Insulation + 40mm GeoBJT Lining -->
+  <rect x="140" y="210" width="22" height="382" fill="url(#coreHatch)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="162" y="210" width="12" height="382" fill="url(#insulHatch)" stroke="#059669" stroke-width="1"/>
+  <rect x="174" y="210" width="14" height="382" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.4"/>
+  <!-- North Clerestory Purge Louvers (y: 210 to 265) -->
+  <rect x="138" y="212" width="52" height="48" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="142" y1="224" x2="186" y2="218" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="142" y1="238" x2="186" y2="232" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="142" y1="252" x2="186" y2="246" stroke="#0f766e" stroke-width="1.4"/>
+  <text x="115" y="240" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="end">NORTH CLERESTORY</text>
+  <text x="115" y="252" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="end">PURGE (+4,800mm)</text>
+
+  <!-- SOUTH WALL (RIGHT: x=612 to 650) with Recessed Triple Glazing & 1,650mm Overhang -->
+  <rect x="626" y="455" width="24" height="137" fill="url(#coreHatch)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="614" y="455" width="12" height="137" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.3"/>
+  <!-- Triple Low-E Recessed Glazing (y: 285 to 455) -->
+  <rect x="624" y="285" width="12" height="170" fill="#bae6fd" fill-opacity="0.65" stroke="#0284c7" stroke-width="1.6"/>
+  <rect x="626" y="245" width="24" height="40" fill="url(#coreHatch)" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- ROOF SLAB & CLERESTORY SLOPE (x: 135 to 650, y: 190 to 255) -->
+  <path d="M 135 200 L 655 245 L 655 262 L 135 217 Z" fill="url(#coreHatch)" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Suspended 40mm GeoBJT Gyroid Hygroscopic & Acoustic Ceiling Baffles -->
+  <g id="ceiling-gyroid-tiles">
+    <rect x="200" y="240" width="58" height="16" rx="2" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="268" y="246" width="58" height="16" rx="2" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="336" y="252" width="58" height="16" rx="2" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="404" y="258" width="58" height="16" rx="2" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="472" y="264" width="58" height="16" rx="2" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="540" y="270" width="58" height="16" rx="2" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1.2"/>
+  </g>
+  <text x="400" y="298" fill="#92400e" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">3D-PRINTED GeoBJT GYROID CEILING BAFFLES (200×200×40mm · NRC = 0.60 · MBV &gt; 14 g/m²·%RH)</text>
+
+  <!-- 1,650mm CANTILEVERED BRONZE BRISE-SOLEIL OVERHANG -->
+  <rect x="650" y="245" width="115" height="11" fill="#78350f" stroke="#451a03" stroke-width="1.4"/>
+  <!-- Solar Cutoff Rays (74° Summer vs 28° Winter) -->
+  <line x1="785" y1="165" x2="730" y2="245" stroke="#d97706" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowSolar)"/>
+  <text x="772" y="195" fill="#b45309" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">74° SUMMER CUTOFF</text>
+  <line x1="795" y1="355" x2="555" y2="475" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrowSolar)"/>
+  <text x="720" y="388" fill="#d97706" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">28° WINTER GAIN</text>
+
+  <!-- INTERIOR READING GALLERY FURNITURE & ZOOM CALLOUT OF GYROID PORE MATRIX -->
+  <!-- Oiled Oak Reading Table -->
+  <rect x="330" y="542" width="150" height="8" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+  <line x1="348" y1="550" x2="348" y2="592" stroke="#78350f" stroke-width="3"/>
+  <line x1="462" y1="550" x2="462" y2="592" stroke="#78350f" stroke-width="3"/>
+  <text x="405" y="532" fill="#475569" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">High-Occupancy Reading Gallery (40–60% RH Target)</text>
+
+  <!-- Moisture Adsorption Vectors (Daytime Buffering into GeoBJT Wall & Ceiling) -->
+  <path d="M 380 495 C 330 430, 260 400, 194 395" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowMoisture)"/>
+  <path d="M 410 495 C 405 415, 405 340, 415 288" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowMoisture)"/>
+  <path d="M 455 495 C 510 495, 560 505, 608 510" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowMoisture)"/>
+  <text x="300" y="422" fill="#0369a1" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">DAYTIME MOISTURE ADSORPTION</text>
+  <text x="300" y="434" fill="#0369a1" font-family="'Courier New', monospace" font-size="8" >(PEAK OCCUPANCY LATENT SINK)</text>
+
+  <!-- Nocturnal Desorption & Cross-Purge Ventilation (4.8 ACH) -->
+  <path d="M 730 375 C 630 370, 480 350, 198 242" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrowPurge)"/>
+  <text x="485" y="348" fill="#0f766e" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">NOCTURNAL DESORPTION STACK PURGE (4.8 ACH)</text>
+
+  <!-- DETAIL INSET: 1:5 GYROID GEOPOLYMER PORE GEOMETRY (x: 205 to 360, y: 318 to 400) -->
+  <rect x="206" y="316" width="168" height="82" fill="#ffffff" fill-opacity="0.95" stroke="#b45309" stroke-width="1.3"/>
+  <rect x="214" y="324" width="44" height="44" fill="url(#gyroidHatch)" stroke="#92400e" stroke-width="1.4"/>
+  <text x="266" y="335" fill="#92400e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">GeoBJT 1:5 DETAIL</text>
+  <text x="266" y="348" fill="#334155" font-family="Arial, sans-serif" font-size="8">• 40mm Gyroid Lattice</text>
+  <text x="266" y="360" fill="#334155" font-family="Arial, sans-serif" font-size="8">• ~4× Surface Area</text>
+  <text x="266" y="372" fill="#334155" font-family="Arial, sans-serif" font-size="8">• -60% Mass Volume</text>
+  <text x="266" y="384" fill="#0369a1" font-family="Arial, sans-serif" font-size="8" font-weight="bold">• Marble Dust + K-Silicate</text>
+
+  <!-- MILLIMETER DIMENSION LINES -->
+  <!-- Total Gallery Height: 4,800 mm -->
+  <line x1="92" y1="200" x2="92" y2="592" stroke="#1e293b" stroke-width="1.2" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="82" y="405" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" transform="rotate(-90 82 405)">4,800 mm RIDGE HEIGHT</text>
+
+  <!-- South Glazing Height: 3,600 mm -->
+  <line x1="672" y1="262" x2="672" y2="592" stroke="#1e293b" stroke-width="1.1" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="684" y="435" fill="#0f172a" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" transform="rotate(-90 684 435)">3,600 mm CLEAR</text>
+
+  <!-- Overhang Projection: 1,650 mm -->
+  <line x1="650" y1="228" x2="765" y2="228" stroke="#78350f" stroke-width="1.1" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="708" y="220" fill="#78350f" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">1,650 mm</text>
+
+  <!-- Clear Structural Span: 7,200 mm -->
+  <line x1="188" y1="652" x2="614" y2="652" stroke="#1e293b" stroke-width="1.2" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <rect x="335" y="642" width="132" height="18" fill="#f5ede3"/>
+  <text x="401" y="655" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" text-anchor="middle">7,200 mm CLEAR SPAN</text>
+
+  <!-- Wall Assembly Callout: 340 mm -->
+  <line x1="140" y1="652" x2="188" y2="652" stroke="#b45309" stroke-width="1.1" marker-start="url(#dimTick)" marker-end="url(#dimTick)"/>
+  <text x="164" y="672" fill="#b45309" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">340 mm WALL</text>
+
+  <!-- RIGHT PANEL: HYGROTHERMAL, ACOUSTIC & CIRCULAR CARBON METRICS (x: 845 to 1158, y: 145 to 710) -->
+  <g id="hygrothermal-metrics-panel">
+    <rect x="845" y="145" width="313" height="565" fill="#ffffff" fill-opacity="0.97" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="845" y="145" width="313" height="32" fill="#0f172a"/>
+    <text x="1001" y="166" fill="#ffffff" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" text-anchor="middle">HYGROTHERMAL &amp; CIRCULAR METRICS</text>
+
+    <!-- Nordtest MBV Comparison -->
+    <rect x="862" y="190" width="279" height="158" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+    <text x="874" y="210" fill="#92400e" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">MOISTURE BUFFER VALUE (NORDTEST MBV)</text>
+
+    <text x="874" y="232" fill="#475569" font-family="Arial, sans-serif" font-size="9">Conventional Cement Plaster (~0.4 g/m²·%RH)</text>
+    <rect x="874" y="238" width="14" height="12" fill="#94a3b8"/>
+
+    <text x="874" y="268" fill="#475569" font-family="Arial, sans-serif" font-size="9">Flat Full-Volume Geopolymer (&gt; 6.0 g/m²·%RH)</text>
+    <rect x="874" y="274" width="108" height="12" fill="#f59e0b"/>
+
+    <text x="874" y="304" fill="#92400e" font-family="Arial, sans-serif" font-size="9" font-weight="bold">3D-Printed Gyroid GeoBJT (&gt; 14.0 g/m²·%RH)</text>
+    <rect x="874" y="310" width="248" height="14" fill="#b45309"/>
+    <text x="874" y="338" fill="#78350f" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold">~4× SURFACE AREA · -60% MATERIAL VOLUME</text>
+
+    <!-- Passive Dehumidification & Comfort -->
+    <rect x="862" y="362" width="279" height="134" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2"/>
+    <text x="874" y="382" fill="#0369a1" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">PASSIVE INDOOR CLIMATE BUFFERING</text>
+    <text x="874" y="402" fill="#334155" font-family="Arial, sans-serif" font-size="9.3">• Target Indoor RH Comfort: 40% – 60% RH</text>
+    <text x="874" y="420" fill="#0369a1" font-family="Arial, sans-serif" font-size="9.3" font-weight="bold">• Hygrothermal Discomfort Cut: Up to -85%</text>
+    <text x="874" y="438" fill="#334155" font-family="Arial, sans-serif" font-size="9.3">• Acoustic Absorption: NRC = 0.60 (500–4000 Hz)</text>
+    <text x="874" y="456" fill="#334155" font-family="Arial, sans-serif" font-size="9.3">• Wall U-Value: 0.19 W/(m²·K) · R_w = 48 dB</text>
+    <text x="874" y="478" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.3" font-weight="bold">ZERO VOC · ZERO ACTIVE DEHUMIDIFIERS</text>
+
+    <!-- Circular Quarry Waste & Embodied Carbon -->
+    <rect x="862" y="510" width="279" height="184" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+    <text x="874" y="530" fill="#166534" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">CIRCULAR QUARRY-WASTE CARBON (EN 15978)</text>
+    <text x="874" y="550" fill="#334155" font-family="Arial, sans-serif" font-size="9.2">• Waste Diverted: 40% Marble Quarry Dust</text>
+    <text x="874" y="568" fill="#334155" font-family="Arial, sans-serif" font-size="9.2">• Binder: Metakaolin + K-Silicate (Zero OPC)</text>
+    <text x="874" y="586" fill="#15803d" font-family="Arial, sans-serif" font-size="9.2" font-weight="bold">• Embodied CO₂ Reduction: -50% to -80%</text>
+    <text x="874" y="604" fill="#334155" font-family="Arial, sans-serif" font-size="9.2">• Module Size: 200 × 200 × 40 mm (GeoBJT)</text>
+    <line x1="874" y1="616" x2="1128" y2="616" stroke="#bbf7d0" stroke-width="1"/>
+    <text x="874" y="633" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">INSTITUTIONAL RESEARCH SOURCES:</text>
+    <text x="874" y="649" fill="#334155" font-family="Arial, sans-serif" font-size="8.7">· ETH Zurich (Sustainable Construction &amp; DBT)</text>
+    <text x="874" y="664" fill="#334155" font-family="Arial, sans-serif" font-size="8.7">· Nature Communications (Posani &amp; Habert)</text>
+    <text x="874" y="679" fill="#334155" font-family="Arial, sans-serif" font-size="8.7">· ArchDaily / DETAIL Circular Material Reviews</text>
+  </g>
+
+  <!-- FOOTER LEGEND BAR -->
+  <g id="legend-bar">
+    <rect x="36" y="732" width="1128" height="68" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="54" y="754" fill="#0f172a" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">LEGEND &amp; HYGROSCOPIC WALL ASSEMBLY SCHEDULE (MILLIMETERS):</text>
+
+    <rect x="54" y="766" width="18" height="12" fill="url(#gyroidHatch)" stroke="#b45309" stroke-width="1"/>
+    <text x="78" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">40mm 3D-Printed GeoBJT Gyroid</text>
+
+    <rect x="265" y="766" width="18" height="12" fill="url(#insulHatch)" stroke="#059669" stroke-width="1"/>
+    <text x="289" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">80mm Mineral Fiber Insulation</text>
+
+    <rect x="465" y="766" width="18" height="12" fill="url(#coreHatch)" stroke="#334155" stroke-width="1"/>
+    <text x="489" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">200mm CEM III/B Structural Core</text>
+
+    <line x1="680" y1="772" x2="708" y2="772" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="714" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">Moisture Buffering (&gt;14 MBV)</text>
+
+    <line x1="895" y1="772" x2="923" y2="772" stroke="#0f766e" stroke-width="2"/>
+    <text x="929" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="9">Nocturnal Purge (4.8 ACH)</text>
+  </g>
+</svg>
