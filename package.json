@@ -16,5 +16,8 @@
     "atelier-daoudi"
   ],
   "author": "Abdelkarim Daoudi",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^3.10.0"
+  }
 }

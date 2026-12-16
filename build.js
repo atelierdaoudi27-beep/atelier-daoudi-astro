@@ -21,6 +21,7 @@ const filesToCopy = [
   'style.css',
   'app.js',
   'journal.js',
+  'assistant.js',
   'journal.json',
   'favicon.svg',
   'robots.txt',

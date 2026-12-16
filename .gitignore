@@ -3,3 +3,7 @@ node_modules/
 kdp-export/
 .DS_Store
 *.log
+.env
+.env.*
+!.env.example
+.netlify/

@@ -421,3 +421,47 @@ input,select,textarea{background:#f8f7f2;border:1px solid #bfc4b5;padding:12px;w
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* ========================================================================= */
+/* AI ARCHITECTURAL CONSULTANT (NETLIFY FUNCTION + GEMINI)                   */
+/* ========================================================================= */
+.ai-fab{position:fixed;right:24px;bottom:24px;z-index:40;background:#232721;color:#eeece5;border:1px solid #6b7459;padding:12px 18px;font-family:'Courier New',monospace;font-size:11px;font-weight:bold;letter-spacing:1px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,0.18);transition:transform .2s,background .2s}
+.ai-fab:hover{background:#3b5249;transform:translateY(-2px)}
+
+#ai-consultant-dialog{max-width:820px;width:94vw;padding:24px 28px}
+.ai-dialog-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px}
+.ai-dialog-header h2{font-family:Georgia,serif;font-weight:400;font-size:30px;margin:0 0 6px}
+.ai-dialog-sub{font-size:12.5px;color:var(--muted);margin:0;line-height:1.5}
+
+.ai-prompts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.ai-prompt-chip{background:#f5f4ee;border:1px solid var(--line);padding:6px 12px;font-size:11px;color:var(--ink);transition:all .2s}
+.ai-prompt-chip:hover{border-color:var(--ink);background:#e5e4dc}
+
+.ai-messages{background:#f8f7f2;border:1px solid var(--line);padding:16px;height:320px;overflow-y:auto;display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+.ai-msg{padding:12px 14px;border:1px solid var(--line);max-width:92%}
+.ai-msg-user{align-self:flex-end;background:#292d27;color:#eeece5;border-color:#292d27}
+.ai-msg-assistant{align-self:flex-start;background:#ffffff;color:var(--ink);border-left:3px solid var(--dossier-tag)}
+.ai-msg-role{display:block;font-family:'Courier New',monospace;font-size:9px;letter-spacing:1px;opacity:0.75;margin-bottom:6px}
+.ai-msg-content p{margin:0 0 8px;font-size:13.5px;line-height:1.65}
+.ai-msg-content p:last-child{margin-bottom:0}
+.ai-msg-content ul{margin:6px 0;padding-inline-start:18px;font-size:13.5px;line-height:1.6}
+
+.ai-chat-form{display:flex;gap:10px;align-items:stretch}
+.ai-chat-form input{flex:1}
+.ai-chat-form .primary{white-space:nowrap;padding:12px 20px}
+.ai-chat-status{font-family:'Courier New',monospace;font-size:10px;color:var(--muted);margin:10px 0 0;min-height:14px}
+
+.brief-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.brief-ai-btn{background:transparent;color:var(--ink);border:1px solid var(--dossier-tag);padding:15px 18px;font-size:12px;font-weight:bold;transition:all .2s}
+.brief-ai-btn:hover{background:var(--dossier-tag);color:#fff}
+.brief-ai-output{margin-top:16px;padding:16px;background:#f3f1e9;border:1px solid var(--line);border-left:4px solid var(--dossier-tag)}
+.brief-ai-header{font-family:'Courier New',monospace;font-size:10px;font-weight:bold;letter-spacing:1px;color:var(--dossier-tag);margin-bottom:10px}
+.brief-ai-body p{font-size:13px;line-height:1.65;margin:0 0 8px}
+.brief-ai-body ul{margin:6px 0;padding-inline-start:18px;font-size:13px;line-height:1.6}
+.brief-ai-note{font-size:12.5px;color:var(--muted);margin:0}
+
+@media(max-width:600px){
+  .ai-fab{right:14px;bottom:14px;padding:10px 14px}
+  .ai-dialog-header{flex-direction:column}
+  .ai-chat-form{flex-direction:column}
+}

@@ -42,6 +42,7 @@
       <a href="#portfolio">Selected Work <sup>10</sup></a>
       <a href="#studio">The Studio</a>
       <a href="#expertise">Expertise</a>
+      <a href="#ai-consultant" id="ai-nav-open">AI Architect ✦</a>
     </nav>
     <a class="nav-contact" href="#contact">Let’s talk <span>↗</span></a>
   </header>
@@ -376,9 +377,52 @@
       <label>Tell us about your project
         <textarea name="details" rows="4" required placeholder="Approximate area, objectives, project stage and timeline…"></textarea>
       </label>
-      <button class="primary" type="submit">Download my brief ↓</button>
+      <div class="brief-actions">
+        <button class="primary" type="submit">Download my brief ↓</button>
+        <button class="brief-ai-btn" id="brief-ai-btn" type="button">AI Bioclimatic Pre-Study ✦</button>
+      </div>
       <p id="brief-status" role="status"></p>
+      <div id="brief-ai-output" class="brief-ai-output" hidden></div>
     </form>
+  </dialog>
+
+  <!-- Floating AI Consultant Trigger -->
+  <button id="ai-consultant-fab" class="ai-fab" type="button" aria-label="Open AI Architectural Consultant">
+    <span>AI Architect</span>
+    <span aria-hidden="true">✦</span>
+  </button>
+
+  <!-- Modal AI Architectural Consultant (Netlify Function + Gemini) -->
+  <dialog id="ai-consultant-dialog" aria-labelledby="ai-dialog-title">
+    <div class="modal-top">
+      <span>ATELIER DAOUDI · AI ARCHITECTURAL &amp; BIOCLIMATIC CONSULTANT</span>
+      <button class="close" aria-label="Close AI consultant">✕</button>
+    </div>
+    <div class="ai-dialog-header">
+      <div>
+        <h2 id="ai-dialog-title">Ask the Studio Research Archive.</h2>
+        <p class="ai-dialog-sub">Grounded in our 21 building-physics dossiers and 10 studio projects (Mostaganem, Oran, Relizane). Ask in Arabic, English, or French.</p>
+      </div>
+      <button id="ai-chat-reset" class="action-btn" type="button">New Chat ↺</button>
+    </div>
+    <div class="ai-prompts" aria-label="Suggested architectural questions">
+      <button type="button" class="ai-prompt-chip" data-question="Summarize the latest biochar concrete and passive cooling dossiers.">Biochar &amp; Passive Dossiers</button>
+      <button type="button" class="ai-prompt-chip" data-question="Which projects has Atelier Daoudi designed in Mostaganem?">Mostaganem Projects</button>
+      <button type="button" class="ai-prompt-chip" data-question="اقترح حلاً بيومناخياً لفيلا ساحلية في مستغانم اعتماداً على أبحاث المكتب.">فيلا ساحلية في مستغانم (AR)</button>
+    </div>
+    <div id="ai-messages" class="ai-messages" aria-live="polite">
+      <div class="ai-msg ai-msg-assistant" dir="auto">
+        <span class="ai-msg-role">ATELIER DAOUDI AI</span>
+        <div class="ai-msg-content">
+          <p>Welcome to Atelier Daoudi AI Architectural Consultant. Ask in Arabic, English, or French about our 21 building-physics dossiers or 10 portfolio projects.</p>
+        </div>
+      </div>
+    </div>
+    <form id="ai-chat-form" class="ai-chat-form">
+      <input id="ai-chat-input" type="text" maxlength="2000" required placeholder="Ask about U-values, bioclimatic envelopes, or studio projects…">
+      <button id="ai-chat-send" class="primary" type="submit">Ask ↗</button>
+    </form>
+    <p id="ai-chat-status" class="ai-chat-status" role="status"></p>
   </dialog>
 
   <!-- Modal Article Reader (ArchDaily Immersive Research Viewer) -->
@@ -393,5 +437,6 @@
   <!-- Scripts -->
   <script src="app.js"></script>
   <script src="journal.js?v=20261123"></script>
+  <script src="assistant.js"></script>
 </body>
 </html>
