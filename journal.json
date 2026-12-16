@@ -1,7 +1,88 @@
 {
   "updatedAt": "2026-12-16",
-  "dossier": "VOL. 14 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "dossier": "VOL. 15 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "biochar-concrete-lime-carbon-negative",
+      "title": "Biochar-Aggregate Concrete (C-LWA) & Breathable Biochar-Lime Envelopes: Atmospheric Carbon Mineralization (-290 kg CO₂/m³), Hygrothermal Buffering & Low-λ Tectonic Masonry",
+      "category": "Carbon-Negative Building Physics, Circular Concrete & Hygrothermal Envelopes",
+      "topic": "Carbon",
+      "summary": "Turning building envelopes into permanent carbon sinks by combining Empa's cold-bonded biochar lightweight aggregates (C-LWA) with breathable biochar-lime plasters: achieving carbon neutrality at 20% vol. in normal concrete and net-negative -290 kg CO₂/m³ at 45% vol. (~1,800 kg/m³), dropping plaster thermal conductivity λ by 10%–35%+ (to 0.10–0.40 W/m·K), adsorbing 1.25–1.72 mmol/g indoor CO₂, and validating net-zero A1–A3 performance at Venice Biennale 2025.",
+      "date": "2026-12-16",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 15 / CARBON-NEGATIVE BIOCHAR ENVELOPES",
+      "image": "assets/photo-biochar-concrete-hero.jpg",
+      "imageAlt": "Contemporary Mediterranean architectural pavilion constructed with cast-in-place charcoal-tinted carbon-negative biochar concrete walls, warm off-white breathable biochar-lime soffits, cantilevered dark bronze brise-soleil overhangs, recessed low-iron glazing, travertine plinth, and olive trees beside a shallow reflecting basin",
+      "imageCredit": "Architectural Photography · Carbon-Negative Mineral Tectonics & Circular Envelopes Collection",
+      "specs": {
+        "Structural & Envelope Typology": "Cold-Bonded Biochar Lightweight Aggregate Concrete (C-LWA) + Vapor-Open Biochar-Lime Plaster System",
+        "Wall Assembly Section (360mm)": "25mm Ext. Biochar-Lime Render + 200mm C-LWA Concrete Core + 110mm Wood-Fiber (λ=0.036) + 25mm Int. Biochar-Lime",
+        "Net Carbon Balance (Empa C-LWA)": "20% Vol. Normal-Weight (~2,000–2,600 kg/m³): ~0 kg CO₂/m³ · 45% Vol. LWA (~1,800 kg/m³): -290 kg CO₂/m³",
+        "Biochar Feedstock Carbon Sink": "2.5 – 3.0 t CO₂e / t Biochar (Up to 3 kg CO₂ Prevented per kg Biochar · -1 kg CO₂/kg C-LWA Pellets)",
+        "Thermal Conductivity & U-Value": "Wall U = 0.21 W/(m²·K) · Roof U = 0.16 W/(m²·K) · Biochar-Lime λ = 0.10–0.40 W/(m·K) (-10% to -35%+ vs Std)",
+        "Bulk Density & Mechanical Grade": "Plaster ρ = 400–1,000 kg/m³ · LWA C-LWA ρ ≈ 1,800 kg/m³ · Structural Mixes 15–27+ MPa (4.7 MPa LWA Fraction)",
+        "Indoor CO₂ & Moisture Buffering": "Lab CO₂ Uptake: 1.25–1.72 mmol/g (0.03–0.14 mmol/g @ 1,000 ppm) + Lime Carbonation & 40–60% RH Buffering",
+        "Section & Purge Geometry": "4,900mm Ridge · 4,300mm South Facade · 6,600mm Span · 1,500mm Overhang (73°/29°) · +4,900mm Purge (4.5 ACH)",
+        "2–3 wt% Matrix Synergy": "Fine Biochar Nucleation Sites Enhance Early Hydration Densification & Internal Curing Water Retention",
+        "Standards & Institutional Refs": "Empa (Mining the Atmosphere) / ELEMENTAL & Holcim (USB Venice Biennale 2025) / ArchDaily / DETAIL / EN 15978 (A1–A3)"
+      },
+      "drawings": [
+        {
+          "title": "Biochar-Aggregate Concrete (C-LWA) & 360mm Carbon-Sink Wall Section",
+          "type": "Thermodynamic & Carbon-Balance CAD Section (Scale 1:50 & 1:5 mm)",
+          "url": "assets/article-biochar-carbon-negative.svg",
+          "caption": "Orthographic section (4,900mm ridge height, 4,300mm south facade, 6,600mm clear span, 1,500mm bronze brise-soleil at 73° summer cutoff, +4,900mm north clerestory purge at 4.5 ACH, and 220mm C-LWA roof slab) paired with a 1:5 detail of the 360mm composite wall (200mm C-LWA core at -290 kg CO₂/m³ + 110mm wood-fiber + 25mm interior/exterior biochar-lime plasters achieving U = 0.21 W/m²·K)."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Exterior Elevation: Mediterranean Biochar-Concrete Research Pavilion & Reflecting Basin",
+          "url": "assets/photo-biochar-concrete-hero.jpg",
+          "caption": "Contemporary Mediterranean research pavilion with cast-in-place anthracite biochar-aggregate concrete walls, breathable biochar-lime soffits, cantilevered dark bronze louvers, travertine plinth, and shallow evaporative water basin."
+        },
+        {
+          "title": "Interior Gallery Studio: Breathable Biochar-Lime Plaster Wall, White Oak & Travertine",
+          "url": "assets/photo-biochar-concrete-interior.jpg",
+          "caption": "Sunlit studio gallery pairing a textured dark charcoal biochar-lime plaster accent wall (λ = 0.10–0.40 W/m·K, 1.25–1.72 mmol/g CO₂ uptake) with oiled white oak ceiling slats, honed Roman travertine flooring, and courtyard daylighting."
+        }
+      ],
+      "keyTakeaways": [
+        "Cold-bonded biochar lightweight aggregates (C-LWA) pioneered under Empa's 'Mining the Atmosphere' initiative avoid high-temperature sintering and turn concrete from an emissions source into a net carbon sink of up to -290 kg CO₂/m³ at 45% pellet volume (~1,800 kg/m³ density).",
+        "At the 2025 Venice Architecture Biennale, ELEMENTAL and Holcim demonstrated the world's first full-scale biochar-concrete architectural prototype (21 m² Basic Services Unit) using 100% recycled aggregates, achieving net-zero A1–A3 embodied carbon (up to 3 kg CO₂ prevented per kg of biochar).",
+        "Substituting sand with porous pyrolytic biochar (100–200 kg/m³ bulk density) in hydraulic lime plasters lowers dry plaster density to 400–1,000 kg/m³ and cuts thermal conductivity λ by 10% to 35%+ (0.10–0.40 W/m·K vs 0.70–0.90 W/m·K for conventional lime plaster).",
+        "Biochar-lime interior linings combine vapor-open hygrothermal buffering (40–60% RH) with active indoor CO₂ scrubbing (1.25–1.72 mmol/g capacity in lab isotherms; 0.03–0.14 mmol/g at 1,000 ppm ambient indoor air alongside ongoing lime carbonation).",
+        "At low dosages (2–3 wt%), fine pre-soaked biochar particles act as hydration nucleation sites and internal curing reservoirs, mitigating autogenous shrinkage while preserving structural compressive strength."
+      ],
+      "paragraphs": [
+        "Spearheaded by the Swiss Federal Laboratories for Materials Science and Technology (Empa) under the 'Mining the Atmosphere' initiative—led by Concrete & Asphalt Lab researchers Pietro Lura, Mateusz Wyrzykowski, and Nikolajs Toropovs—and brought to full architectural scale by Pritzker Prize-winning firm ELEMENTAL and Holcim at the 2025 Venice Architecture Biennale, biochar-enhanced masonry marks a structural paradigm shift. Rather than treating buildings solely as operational energy consumers, carbon-negative concrete and breathable biochar-lime envelopes convert walls, slabs, and foundations into permanent atmospheric carbon repositories.",
+        "Raw biochar dust traditionally compromises concrete workability because its micro-porous network absorbs mixing water rapidly. Empa overcame this obstacle by pelletizing biochar with a small hydraulic binder fraction into cold-bonded biochar lightweight aggregates (C-LWA), eliminating energy-intensive kiln sintering and yielding ~-1 kg CO₂ per kg of pellets. In normal-weight concrete (2,000–2,600 kg/m³), 20% volumetric pellet replacement achieves carbon neutrality, while lightweight structural formulations (~1,800 kg/m³) incorporating 45% vol. C-LWA lock in roughly -290 kg CO₂/m³. Similarly, ELEMENTAL and Holcim's 21 m² Basic Services Unit (USB) in Venice combined biochar concrete with 100% recycled aggregates to achieve net-zero cradle-to-gate (EN 15978 A1–A3) embodied carbon, locking away up to 3 kg of CO₂ per kilogram of biochar.",
+        "Extending this carbon-sink principle to the interior and exterior skin, replacing mineral sand with porous pyrolytic biochar in natural hydraulic lime plasters reduces dry bulk density from 1,200–1,800 kg/m³ down to 400–1,000 kg/m³ and drops thermal conductivity λ by 10% to 35%+ (reaching 0.10–0.40 W/(m·K)). When integrated into the 360mm composite wall detailed in this dossier—25mm interior biochar-lime plaster, 110mm wood-fiber insulation, 200mm C-LWA concrete core, and 25mm exterior biochar-lime render—the assembly achieves U = 0.21 W/(m²·K) while actively scrubbing indoor CO₂ (1.25–1.72 mmol/g capacity) and regulating indoor moisture without vapor lock.",
+        "Editorial perspective: Across Atelier Daoudi's Algerian and Mediterranean commissions—from coastal Mostaganem and Oran to arid inland hubs—regional olive-pomace, orchard pruning, and almond-shell biomass offer an abundant local feedstock for pyrolysis biochar. Coupled with a 1,500mm bronze brise-soleil overhang (73° summer cutoff), 4.5 ACH north clerestory night-purge louvers, and honed Roman travertine thermal mass, biochar concrete and lime plasters bridge regional circular agro-resources with net-negative building physics."
+      ],
+      "practiceImplications": "Pre-soak raw biochar or specify cold-bonded C-LWA pellets so porous carbon granules do not rob hydration water from the cement or lime matrix during mixing; use 2–3 wt% fine biochar in high-load structural members for internal curing and 20–45% vol. C-LWA pellets in infill walls, slabs, and precast panels. Strictly avoid acrylic, elastomeric, or silicone film-forming paints over biochar-lime plasters—finish exclusively with vapor-open mineral limewash or potassium-silicate coatings to preserve moisture buffering and CO₂ diffusion.",
+      "sources": [
+        {
+          "title": "Empa (Swiss Federal Laboratories) — Mining the Atmosphere: Cold-Bonded Biochar Concrete Aggregates (C-LWA)",
+          "url": "https://www.empa.ch/"
+        },
+        {
+          "title": "ELEMENTAL & Holcim — Basic Services Unit (USB) Biochar Concrete Prototype at La Biennale di Venezia 2025",
+          "url": "https://www.holcim.com/"
+        },
+        {
+          "title": "ArchDaily Editorial Reviews — Carbon-Negative Biochar Architecture & Venice Biennale 2025",
+          "url": "https://www.archdaily.com/"
+        },
+        {
+          "title": "DETAIL Magazine — Circular Mineral Envelopes, EN 15978 (A1–A3) & Hygrothermal Building Physics",
+          "url": "https://www.detail.de/"
+        },
+        {
+          "title": "Biochar Journal & ScienceDirect — Thermal Conductivity & CO₂ Adsorption in Biochar-Lime Plasters",
+          "url": "https://www.biochar-journal.org/"
+        }
+      ]
+    },
     {
       "id": "water-flow-glazing-fluidic-envelope",
       "title": "Water-Flow Glazing (WFG) & Fluidic Heat-Displacement Envelopes: Dynamic Solar Absorption (SHGC 0.59 → 0.22), U_dyn = 0.06–0.13 W/(m²·K) & 54–72% HVAC Energy Savings",
