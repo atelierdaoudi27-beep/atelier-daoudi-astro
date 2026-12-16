@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-14",
-  "dossier": "VOL. 13 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-12-16",
+  "dossier": "VOL. 14 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "water-flow-glazing-fluidic-envelope",
+      "title": "Water-Flow Glazing (WFG) & Fluidic Heat-Displacement Envelopes: Dynamic Solar Absorption (SHGC 0.59 → 0.22), U_dyn = 0.06–0.13 W/(m²·K) & 54–72% HVAC Energy Savings",
+      "category": "Fluidic Envelope Physics, Dynamic Glazing & Solar-Thermal Facades",
+      "topic": "Envelope",
+      "summary": "Replacing static gas cavities with a 12mm circulating water-glycol chamber inside a 46mm triple-pane curtain wall unit (6mm low-iron + 16mm argon + 6mm laminated + 12mm fluid + 6mm inner PVB low-E): intercepting near-infrared solar radiation dynamically (SHGC 0.50–0.59 → 0.22–0.24), cutting active U_dyn to 0.06–0.13 W/(m²·K), harvesting solar heat for north-zone displacement, stabilizing inner glass at 22.5°C, and delivering 54%–72% HVAC energy savings vs standard double glazing.",
+      "date": "2026-12-16",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 14 / WATER-FLOW GLAZING & FLUIDIC ENVELOPES",
+      "image": "assets/photo-water-flow-glazing-hero.jpg",
+      "imageAlt": "Contemporary Mediterranean architectural research center featuring a crystal-clear Water-Flow Glazing curtain wall with dark bronze mullions, cantilevered travertine and bronze brise-soleil overhangs, limestone plinth, and a shallow reflecting water basin framed by olive trees",
+      "imageCredit": "Architectural Photography · Fluidic Envelope Tectonics & Solar-Thermal Facades Collection",
+      "specs": {
+        "Envelope & Fluidic Typology": "Triple-Glazed Water-Flow Curtain Wall (WFG) + Closed-Loop Hydronic Buffer & Heat-Displacement Network",
+        "Total IGU Stratigraphy (46mm)": "6mm Low-Iron Tempered + 16mm Argon (90% + Low-E) + 6mm Laminated + 12mm Water-Glycol Chamber + 6mm Inner PVB Low-E",
+        "Dynamic Thermal Transmittance": "Static Mode (Flow OFF): U = 1.0–1.1 W/(m²·K) · Active Flow (ON): U_dyn = 0.06–0.13 W/(m²·K)",
+        "Dynamic Solar Factor (SHGC / g)": "Flow OFF (Winter Gain): g = 0.50–0.59 · Flow ON (Summer IR Capture): g = 0.22–0.24",
+        "Fluid Circulation Rate": "2.0 – 8.0 L/(min·m²) via Thermally Broken Aluminum Mullion Headers & Sill Return Manifolds (T_in = 18.0°C)",
+        "HVAC Energy Savings (Verified)": "-54% to -72% Total Heating/Cooling vs Standard Double Glazing · -34% to -61% vs Standard Triple Glazing",
+        "Radiant & Acoustic Comfort": "Inner Glass Surface Stabilized at 22.5°C (Zero Cold Draft / Radiant Asymmetry) · +15% Acoustic Damping (R_w ≈ 46 dB)",
+        "Section & Overhang Geometry": "4,800mm Ridge Height · 4,400mm Mullion Elevation · 1,400mm Cantilevered Bronze Canopy (72° Summer / 29° Winter) · 6,800mm Span",
+        "Heat-Displacement Architecture": "South/West Solar Heat Harvested & Routed via Heat Exchanger to North Zones or Domestic Thermal Storage",
+        "Standards & Institutional Refs": "EU Horizon 2020 InDeWaG / Fraunhofer ISE / Bollinger + Grohmann / Loughborough Univ. (Dr. M. Gutai) / ISO 52016-1 / EN 410 / EN 673"
+      },
+      "drawings": [
+        {
+          "title": "Water-Flow Glazing (WFG) Thermodynamic Section & 46mm Triple IGU Stratigraphy",
+          "type": "Fluidic Envelope CAD Section & Detail (Scale 1:50 & 1:2 mm)",
+          "url": "assets/article-water-flow-glazing.svg",
+          "caption": "Orthographic thermodynamic section (4,800mm ridge height, 4,400mm WFG mullion, 1,400mm bronze cantilever at 72° summer cutoff, 6,800mm clear span, and subterranean hydronic buffer tank) paired with a 1:2 detail of the 46mm 5-layer IGU (12mm circulating H₂O-glycol chamber achieving U_dyn = 0.06–0.13 W/m²·K, SHGC 0.59 → 0.22, and 54%–72% HVAC savings)."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Exterior Elevation: Mediterranean Research Pavilion with Water-Flow Glazing Curtain Wall",
+          "url": "assets/photo-water-flow-glazing-hero.jpg",
+          "caption": "Contemporary Mediterranean research pavilion framed by floor-to-ceiling crystal-clear Water-Flow Glazing in slender dark bronze mullions, cantilevered travertine and bronze louvers, and a shallow reflecting water basin surrounded by olive trees."
+        },
+        {
+          "title": "Interior Design Studio: Transparent Fluidic Glazing, Travertine & White Oak Slats",
+          "url": "assets/photo-water-flow-glazing-interior.jpg",
+          "caption": "Sunlit architectural design studio featuring honed Roman travertine flooring, acoustic white oak ceiling slats, an oiled oak worktable, soft aquatic light caustics, and full optical transparency overlooking a Mediterranean olive courtyard and sea horizon."
+        }
+      ],
+      "keyTakeaways": [
+        "Circulating a 12mm water-glycol fluid layer inside a 46mm triple-pane IGU transforms transparent glass facades from passive thermal barriers into active solar-thermal collectors and radiant climate regulators.",
+        "Active fluid circulation (2.0–8.0 L/min·m²) intercepts solar near-infrared radiation before it enters the room, reducing effective SHGC from 0.50–0.59 (Flow OFF) to 0.22–0.24 (Flow ON) without external blinds or tinting.",
+        "Dynamic thermal transmittance drops from U = 1.0–1.1 W/(m²·K) in static mode to U_dyn = 0.06–0.13 W/(m²·K) during active circulation, decoupling indoor comfort from exterior temperature extremes.",
+        "Multi-orientation closed-loop heat displacement routes harvested solar energy from sunlit south/west elevations via a hydronic buffer and heat exchanger to shaded north zones, yielding 54%–72% HVAC energy savings vs double glazing and 34%–61% vs triple glazing.",
+        "Maintaining inner glass surface temperature near 22.5°C eliminates cold drafts and radiant asymmetry while the liquid chamber adds ~15% superior acoustic attenuation (R_w ≈ 46 dB)."
+      ],
+      "paragraphs": [
+        "Pioneered through European Horizon 2020 research under the InDeWaG (Industrial Development of Water Flow Glazing Systems) consortium—bringing together Fraunhofer ISE, Bollinger + Grohmann, and the University of Bayreuth—and advanced in full-scale architectural prototypes by Dr. Mátyás Gutai at Loughborough University and La Biennale di Venezia, Water-Flow Glazing (WFG) redefines the physics of glass architecture. Rather than treating glazed envelopes as static barriers that must rely on heavy external louvers or electrochromic tinting to resist heat, fluidic glazing uses water's high specific heat capacity to capture, store, and redistribute solar energy at the skin itself.",
+        "The benchmark curtain wall detailed in this dossier utilizes a 46mm five-layer triple IGU assembly housed in thermally broken anodized bronze mullions: a 6mm outer low-iron tempered pane, a 16mm 90%-argon Low-E cavity, a 6mm laminated middle pane, a 12mm circulating water-glycol fluid chamber, and a 6mm inner PVB-laminated Low-E pane. When circulation is paused in winter (Flow OFF), the unit behaves as a high-transmission passive collector (U = 1.0–1.1 W/m²·K, SHGC = 0.50–0.59). When summer solar irradiance peaks (Flow ON at 2–8 L/min·m²), the circulating fluid intercepts near-infrared radiation inside the 12mm chamber, dropping effective SHGC to 0.22–0.24 and driving dynamic U_dyn down to 0.06–0.13 W/(m²·K).",
+        "Beyond local solar rejection, WFG unlocks whole-building hydronic heat displacement. Warmed fluid exiting the +4,400mm mullion header manifold flows through an insulated ceiling plenum loop to a subterranean hydronic buffer tank and heat exchanger, transferring harvested heat to cooler north-facing rooms or domestic hot water storage while chilled supply water (T_in = 18.0°C) returns to the sill manifold. Verified TRNSYS and prototype evaluations document 54%–72% heating and cooling energy savings against standard double glazing (and 34%–61% against triple glazing), while keeping the interior glass surface near 22.5°C and boosting acoustic isolation by ~15%.",
+        "Editorial perspective: Across Atelier Daoudi's Mediterranean and Algerian coastal projects—where expansive sea horizons face intense summer solar loads and strong maritime winds that punish exterior mechanical blinds—Water-Flow Glazing preserves uninterrupted architectural transparency without thermal penalty. Combined with a calibrated 1,400mm bronze-and-travertine brise-soleil overhang (72° summer cutoff), honed Roman travertine thermal mass, and acoustic white oak slats, fluidic glazing bridges coastal daylighting with rigorous building physics."
+      ],
+      "practiceImplications": "Integrate supply and return hydronic risers inside thermally broken aluminum mullion profiles with accessible isolation valves and air-bleed manifolds at the +150mm sill plinth. Specify deionized water-glycol fluid loops treated with food-grade corrosion and bio-fouling inhibitors, paired with micro-expansion vessels to accommodate diurnal thermal volume shifts. Connect south and west WFG facades to a central hydronic buffer tank and water-to-water heat pump so captured solar heat directly offsets north-zone heating or domestic hot water loads.",
+      "sources": [
+        {
+          "title": "EU Horizon 2020 InDeWaG Consortium — Industrial Development of Water Flow Glazing Systems",
+          "url": "https://www.indewag.eu/"
+        },
+        {
+          "title": "Fraunhofer Institute for Solar Energy Systems (ISE) — Fluid Flow Glazing Spectral & Thermal Characterization",
+          "url": "https://www.fraunhofer.de/"
+        },
+        {
+          "title": "Loughborough University (Dr. Mátyás Gutai) — Water-Filled Glass (WFG) & Heat-Displacement Envelopes",
+          "url": "https://www.lboro.ac.uk/"
+        },
+        {
+          "title": "La Biennale di Venezia & Bollinger + Grohmann — Fluidic Curtain Wall Prototypes & Facade Engineering",
+          "url": "https://www.bollinger-grohmann.com/"
+        },
+        {
+          "title": "DETAIL Magazine & ArchDaily — Climate-Adaptive Glazed Envelopes & ISO 52016 / EN 410 / EN 673 Standards",
+          "url": "https://www.detail.de/"
+        }
+      ]
+    },
     {
       "id": "superhygroscopic-geopolymer-quarry-waste",
       "title": "3D-Printed Superhygroscopic Geopolymer Envelopes from Marble Quarry Waste: Zero-Energy Passive Indoor Dehumidification (MBV > 14 g/m²·%RH) & Gyroid Micro-Pore Climate Buffering",
