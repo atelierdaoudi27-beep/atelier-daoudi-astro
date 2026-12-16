@@ -2,8 +2,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { GoogleGenAI } from '@google/genai';
 
-const MODEL_ID = 'gemini-4-hydrogen';
-const MAX_INPUT_CHARS = 2000;
+const MODEL_ID = 'gemini-3.5-flash-lite';
+const MAX_INPUT_CHARS = 1500;
+const API_TIMEOUT_MS = 8500;
 
 const STUDIO_PROFILE = {
   name: 'Atelier Daoudi',
@@ -16,105 +17,44 @@ const STUDIO_PROFILE = {
   email: 'atelierdaoudi27@gmail.com',
   services: [
     'Architectural design (spatial planning, bioclimatic orientation, educational, residential & civic programs)',
-    '3D visualization (high-fidelity architectural perspectives, daylight & material studies)',
+    '3D visualization (architectural perspectives, daylight & material studies)',
     'Technical development (construction documentation, structural coordination, quantity take-offs)',
-    'Project execution (practical site supervision, contractor coordination, quality control)'
+    'Project execution (site supervision, contractor coordination, quality control)'
   ],
   printCompendium:
-    'The International Architecture Journal — Vol. 01 Print Compendium (83 pages, 8.5" x 11", ISBN 979-8-7483-6352-1, 16 dossiers with 1:10 CAD details, available at /book/)'
+    'The International Architecture Journal — Vol. 01 Print Compendium (83 pages, ISBN 979-8-7483-6352-1, 16 dossiers with 1:10 CAD details, /book/)'
 };
 
 const STUDIO_PROJECTS = [
-  {
-    id: 'mostaganem-secondary-800',
-    title: '800-Place Secondary School',
-    category: 'Education',
-    location: 'Mostaganem, Algeria',
-    role: 'Design & Construction Supervision',
-    program: '800 student places'
-  },
-  {
-    id: 'mostaganem-550',
-    title: '550 Housing Units',
-    category: 'Residential',
-    location: 'Mostaganem, Algeria',
-    role: 'Design Studies',
-    program: '550 housing units'
-  },
-  {
-    id: 'relizane-pool',
-    title: 'Semi-Olympic Swimming Pool',
-    category: 'Sports & leisure',
-    location: 'Relizane, Algeria',
-    role: 'Design Studies',
-    program: 'Semi-Olympic pool'
-  },
-  {
-    id: 'mostaganem-middle-05',
-    title: 'Type 05 Middle School',
-    category: 'Education',
-    location: 'Mostaganem, Algeria',
-    role: 'Design Studies',
-    program: 'Type 05 middle school'
-  },
-  {
-    id: 'oran-pool',
-    title: 'Neighbourhood Swimming Pool',
-    category: 'Sports & leisure',
-    location: 'Oran, Algeria',
-    role: 'Design & Construction Supervision',
-    program: 'Neighbourhood pool'
-  },
-  {
-    id: 'mostaganem-100',
-    title: '100 Housing Units',
-    category: 'Residential',
-    location: 'Mostaganem, Algeria',
-    role: 'Design Studies',
-    program: '100 housing units'
-  },
-  {
-    id: 'relizane-secondary-1000',
-    title: '1,000-Place Secondary School',
-    category: 'Education',
-    location: 'Relizane, Algeria',
-    role: 'Design & Construction Supervision',
-    program: '1,000 student places'
-  },
-  {
-    id: 'villa-12x12',
-    title: 'Villa 12 × 12',
-    category: 'Residential',
-    location: 'Private commission',
-    role: 'Architectural Design',
-    program: 'Private villa (12 × 12 m footprint, layered balconies & glass balustrades)'
-  },
-  {
-    id: 'villa-1170x1315',
-    title: 'Villa 11.70 × 13.15',
-    category: 'Residential',
-    location: 'Private commission',
-    role: 'Architectural Design',
-    program: 'Private villa (11.70 × 13.15 m, generous balconies & roof terrace)'
-  },
-  {
-    id: 'villa-10x1415',
-    title: 'Villa 10 × 14.15',
-    category: 'Residential',
-    location: 'Private commission',
-    role: 'Architectural Design',
-    program: 'Private villa (10 × 14.15 m, courtyard & furnished 3D spatial layout)'
-  }
+  { title: '800-Place Secondary School', category: 'Education', location: 'Mostaganem, Algeria', role: 'Design & Construction Supervision', program: '800 student places' },
+  { title: '550 Housing Units', category: 'Residential', location: 'Mostaganem, Algeria', role: 'Design Studies', program: '550 housing units' },
+  { title: 'Semi-Olympic Swimming Pool', category: 'Sports & leisure', location: 'Relizane, Algeria', role: 'Design Studies', program: 'Semi-Olympic pool' },
+  { title: 'Type 05 Middle School', category: 'Education', location: 'Mostaganem, Algeria', role: 'Design Studies', program: 'Type 05 middle school' },
+  { title: 'Neighbourhood Swimming Pool', category: 'Sports & leisure', location: 'Oran, Algeria', role: 'Design & Construction Supervision', program: 'Neighbourhood pool' },
+  { title: '100 Housing Units', category: 'Residential', location: 'Mostaganem, Algeria', role: 'Design Studies', program: '100 housing units' },
+  { title: '1,000-Place Secondary School', category: 'Education', location: 'Relizane, Algeria', role: 'Design & Construction Supervision', program: '1,000 student places' },
+  { title: 'Villa 12 × 12', category: 'Residential', location: 'Private commission', role: 'Architectural Design', program: 'Private villa (12 × 12 m, layered balconies & glass balustrades)' },
+  { title: 'Villa 11.70 × 13.15', category: 'Residential', location: 'Private commission', role: 'Architectural Design', program: 'Private villa (11.70 × 13.15 m, balconies & roof terrace)' },
+  { title: 'Villa 10 × 14.15', category: 'Residential', location: 'Private commission', role: 'Architectural Design', program: 'Private villa (10 × 14.15 m, courtyard & furnished 3D plans)' }
 ];
 
-let cachedKnowledge = null;
+// Multilingual keyword expansion (Arabic & French -> English architectural concepts)
+const CONCEPT_EXPANSIONS = [
+  [/فيلا|ساحل|متوسط|منزل|سكن|villa|côtier|cotiere|méditerran/i, ['mediterranean', 'coastal', 'courtyard', 'passive', 'villa', 'cooling', 'shading', 'thermal']],
+  [/مستغانم|وهران|غليزان|mostaganem|oran|relizane/i, ['mostaganem', 'oran', 'relizane', 'mediterranean', 'algeria']],
+  [/فحم|بايوشار|كربون|biochar|carbone|carbon/i, ['biochar', 'carbon', 'en 15978', 'lca', 'bim']],
+  [/زجاج|واجه|شمس|طاقة|bipv|glazing|vitrage|solaire|water-flow/i, ['glazing', 'water-flow', 'thermochromic', 'bipv', 'solar', 'facade', 'envelope']],
+  [/رطوب|جيوبوليمر|رخام|قنب|طين|تراب|humidity|geopolymer|hemp|rammed|earth/i, ['geopolymer', 'hygroscopic', 'mbv', 'hempcrete', 'rammed earth', 'pcm']],
+  [/تبريد|تهوية|حرارة|سلبية|بيومناخ|cooling|passive|bioclimatic|ventilation/i, ['passive', 'cooling', 'radiative', 'geothermal', 'eahe', 'terracotta', 'evaporative', 'hygromorphic']],
+  [/حضر|مدينة|سفنج|مياه|أمطار|sponge|urban|urbain/i, ['sponge-city', 'urban', 'clt', 'adaptive', 'bioswale']],
+  [/مدرسة|تعليم|صوت|إضاءة|school|education|acoustic|daylight/i, ['educational', 'acoustic', 'daylight']],
+  [/ذكاء|نمذجة|bim|ai|ifc/i, ['ai-bim-lca', 'ifc', 'openbim']]
+];
 
-/**
- * Resolve journal.json across Netlify bundle and local dev environments,
- * returning a compact grounded digest for prompt injection.
- */
-function loadJournalKnowledge() {
-  if (cachedKnowledge) return cachedKnowledge;
+let cachedArticles = null;
+
+function loadArticles() {
+  if (cachedArticles) return cachedArticles;
 
   const candidatePaths = [
     path.resolve(process.cwd(), 'journal.json'),
@@ -122,93 +62,127 @@ function loadJournalKnowledge() {
     new URL('../../journal.json', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
   ];
 
-  let rawJson = null;
   for (const filePath of candidatePaths) {
     if (fs.existsSync(filePath)) {
-      rawJson = fs.readFileSync(filePath, 'utf8');
-      break;
+      const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+      cachedArticles = {
+        updatedAt: parsed.updatedAt || 'unknown',
+        articles: Array.isArray(parsed.articles) ? parsed.articles : []
+      };
+      return cachedArticles;
     }
   }
 
-  if (!rawJson) {
-    return {
-      updatedAt: 'unknown',
-      dossier: 'Atelier Daoudi Research Review',
-      dossierCount: 0,
-      digest: 'No journal.json file found in bundle.'
-    };
-  }
-
-  const parsed = JSON.parse(rawJson);
-  const articles = Array.isArray(parsed.articles) ? parsed.articles : [];
-
-  const digestLines = articles.map((a, idx) => {
-    const specsEntries = a.specs
-      ? Object.entries(a.specs)
-          .slice(0, 6)
-          .map(([k, v]) => `${k}: ${v}`)
-          .join(' | ')
-      : '';
-    const takeaways = Array.isArray(a.keyTakeaways)
-      ? a.keyTakeaways.slice(0, 3).join(' ; ')
-      : '';
-    return [
-      `[${idx + 1}] ${a.dossierNumber || a.id} (${a.date}, topic: ${a.topic}) — ${a.title}`,
-      `Summary: ${a.summary || ''}`,
-      specsEntries ? `Key Specs: ${specsEntries}` : '',
-      takeaways ? `Takeaways: ${takeaways}` : '',
-      a.practiceImplications ? `Practice: ${a.practiceImplications}` : ''
-    ]
-      .filter(Boolean)
-      .join('\n');
-  });
-
-  cachedKnowledge = {
-    updatedAt: parsed.updatedAt || 'unknown',
-    dossier: parsed.dossier || 'Atelier Daoudi Research Review',
-    dossierCount: articles.length,
-    digest: digestLines.join('\n\n')
-  };
-  return cachedKnowledge;
+  return { updatedAt: 'unknown', articles: [] };
 }
 
-function buildSystemInstruction(knowledge, mode) {
+function selectRelevantArticles(articles, queryText, limit = 4) {
+  const expandedTerms = new Set(
+    String(queryText || '')
+      .toLowerCase()
+      .split(/[\s,.;:!?/\\()\-_]+/)
+      .filter((t) => t.length >= 3)
+  );
+
+  for (const [regex, terms] of CONCEPT_EXPANSIONS) {
+    if (regex.test(queryText)) {
+      for (const t of terms) expandedTerms.add(t);
+    }
+  }
+
+  const scored = articles.map((article, idx) => {
+    const haystack = [
+      article.dossierNumber,
+      article.title,
+      article.category,
+      article.topic,
+      article.summary,
+      article.practiceImplications
+    ]
+      .filter(Boolean)
+      .join(' ')
+      .toLowerCase();
+
+    let score = idx < 2 ? 0.5 : 0; // Slight recency tie-breaker
+    for (const term of expandedTerms) {
+      if (haystack.includes(term)) {
+        score += article.title?.toLowerCase().includes(term) ? 3 : 1;
+      }
+    }
+    return { article, score, idx };
+  });
+
+  scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
+  return scored.slice(0, limit).map((item) => item.article);
+}
+
+function buildSystemInstruction(data, queryText, mode) {
+  const { updatedAt, articles } = data;
+  const relevant = selectRelevantArticles(articles, queryText, 4);
+
+  const catalogIndex = articles
+    .map((a, i) => `${i + 1}. [${a.dossierNumber || a.id}] (${a.date}, ${a.topic}) ${a.title}`)
+    .join('\n');
+
+  const relevantDetails = relevant
+    .map((a) => {
+      const specs = a.specs
+        ? Object.entries(a.specs)
+            .slice(0, 5)
+            .map(([k, v]) => `${k}: ${v}`)
+            .join(' | ')
+        : '';
+      const takeaways = Array.isArray(a.keyTakeaways)
+        ? a.keyTakeaways.slice(0, 3).join(' ; ')
+        : '';
+      return [
+        `### ${a.dossierNumber || a.id}: ${a.title}`,
+        `Summary: ${a.summary || ''}`,
+        specs ? `Specs: ${specs}` : '',
+        takeaways ? `Takeaways: ${takeaways}` : '',
+        a.practiceImplications ? `Practice: ${a.practiceImplications}` : ''
+      ]
+        .filter(Boolean)
+        .join('\n');
+    })
+    .join('\n\n');
+
   const projectsBlock = STUDIO_PROJECTS.map(
-    (p, i) => `- (${i + 1}) ${p.title} [${p.category}] — ${p.location} | Scope: ${p.role} | Program: ${p.program}`
+    (p, i) => `${i + 1}. ${p.title} [${p.category}] — ${p.location} (${p.role}; ${p.program})`
   ).join('\n');
 
   const modeGuidance =
     mode === 'brief'
-      ? `MODE: BIOCLIMATIC & ARCHITECTURAL BRIEF PRE-STUDY.
-The visitor has submitted a project brief (type, location, area/goals). Produce a structured preliminary architectural and bioclimatic pre-study containing:
-1) Spatial & Climate Strategy tailored to the stated location/program (referencing relevant Atelier Daoudi dossiers by Dossier Number/Title).
-2) Recommended Envelope & Passive Physics Systems (citing exact documented values from the journal only where applicable).
-3) Comparable Atelier Daoudi Studio Experience from the 10 projects list.
-4) Clear next step to schedule a formal consultation with Architect Abdelkarim Daoudi (${STUDIO_PROFILE.whatsapp} / ${STUDIO_PROFILE.email}).`
-      : `MODE: ARCHITECTURAL RESEARCH & STUDIO CONSULTANT.
-Help visitors explore Atelier Daoudi's ${knowledge.dossierCount} research dossiers, building physics principles, and 10 studio projects, or answer preliminary architectural inquiries.`;
+      ? `MODE: BIOCLIMATIC BRIEF PRE-STUDY.
+Provide a concise, structured preliminary pre-study:
+1) Climate & spatial orientation strategy for the given location/program.
+2) Relevant passive envelope & building-physics systems from Atelier Daoudi dossiers.
+3) Closest Atelier Daoudi precedent project(s).
+4) Next step to contact ${STUDIO_PROFILE.principal} (${STUDIO_PROFILE.whatsapp} / ${STUDIO_PROFILE.email}).`
+      : `MODE: ARCHITECTURAL & RESEARCH CONSULTANT.
+Answer directly, concisely, and clearly in the user's language (Arabic, English, or French).`;
 
-  return `You are the official AI Architectural & Building Physics Consultant for ${STUDIO_PROFILE.name} (${STUDIO_PROFILE.website}), led by Principal Architect ${STUDIO_PROFILE.principal} (${STUDIO_PROFILE.experienceYears} years of practice, based in ${STUDIO_PROFILE.location}).
+  return `You are the AI Architectural Consultant for ${STUDIO_PROFILE.name} (${STUDIO_PROFILE.website}), led by Principal Architect ${STUDIO_PROFILE.principal} (${STUDIO_PROFILE.experienceYears} years experience, ${STUDIO_PROFILE.location}).
 
 ${modeGuidance}
 
-STRICT GROUNDING & ACCURACY RULES:
-- Reply in the SAME language as the user's message (Arabic, English, or French).
-- Cite ONLY facts, metrics, project locations, and dossier numbers present in the studio context below. Never invent project budgets, unverified client names, unbuilt locations, or fabricated technical numbers.
-- If a question asks for site-specific structural calculations, certified fee quotes, or binding regulatory sign-off, clearly explain that final engineering & pricing require a formal studio review with ${STUDIO_PROFILE.principal} (${STUDIO_PROFILE.email} / WhatsApp ${STUDIO_PROFILE.whatsapp}).
-- Keep answers crisp, well-structured, and practical for architects, students, and prospective clients.
+RULES:
+- Reply in the SAME language as the user's query (Arabic, English, or French).
+- Use ONLY verified facts from the studio profile, 10 projects, and research dossiers below. Never invent prices, unbuilt sites, or fabricated metrics.
+- Keep responses concise, structured with short headings/bullets, and practical.
+- Contact: WhatsApp ${STUDIO_PROFILE.whatsapp} | Email ${STUDIO_PROFILE.email} | Print book: ${STUDIO_PROFILE.printCompendium}.
 
-STUDIO PROFILE & SERVICES:
-- Principal: ${STUDIO_PROFILE.principal} (${STUDIO_PROFILE.experienceYears} years of experience, ${STUDIO_PROFILE.location})
-- Services: ${STUDIO_PROFILE.services.join('; ')}
-- Print Compendium: ${STUDIO_PROFILE.printCompendium}
-- Contact: WhatsApp ${STUDIO_PROFILE.whatsapp} | Email ${STUDIO_PROFILE.email}
+STUDIO SERVICES:
+${STUDIO_PROFILE.services.join(' | ')}
 
-STUDIO PORTFOLIO (10 SELECTED PROJECTS):
+STUDIO PORTFOLIO (10 PROJECTS):
 ${projectsBlock}
 
-RESEARCH ARCHIVE (${knowledge.dossierCount} DOSSIERS — Updated ${knowledge.updatedAt}):
-${knowledge.digest}`;
+COMPLETE JOURNAL INDEX (${articles.length} DOSSIERS, updated ${updatedAt}):
+${catalogIndex}
+
+MOST RELEVANT DOSSIER DETAILS FOR THIS QUERY:
+${relevantDetails}`;
 }
 
 function jsonResponse(status, payload) {
@@ -257,17 +231,21 @@ export default async function handler(request) {
   }
 
   const message = rawMessage.slice(0, MAX_INPUT_CHARS);
-  const knowledge = loadJournalKnowledge();
-  const systemInstruction = buildSystemInstruction(knowledge, mode);
+  const data = loadArticles();
+  const systemInstruction = buildSystemInstruction(data, message, mode);
 
   try {
-    const ai = new GoogleGenAI({ apiKey: apiKey.trim() });
+    const ai = new GoogleGenAI({
+      apiKey: apiKey.trim(),
+      httpOptions: { timeout: API_TIMEOUT_MS }
+    });
+
     const params = {
       model: MODEL_ID,
       system_instruction: systemInstruction,
       input: message,
       generation_config: {
-        thinking_level: 'low'
+        thinking_level: 'minimal'
       },
       store: mode === 'chat'
     };
@@ -283,14 +261,21 @@ export default async function handler(request) {
       reply,
       interactionId: mode === 'chat' ? interaction.id || null : null,
       model: MODEL_ID,
-      dossierCount: knowledge.dossierCount,
-      updatedAt: knowledge.updatedAt
+      dossierCount: data.articles.length,
+      updatedAt: data.updatedAt
     });
   } catch (err) {
     console.error('Gemini API error:', err?.status || err?.code || err?.message || 'Unknown error');
-    const status = typeof err?.status === 'number' && err.status >= 400 && err.status < 600 ? err.status : 502;
+    const isTimeout = /timeout|abort|timed out/i.test(String(err?.message || err?.name || ''));
+    const status = isTimeout
+      ? 504
+      : typeof err?.status === 'number' && err.status >= 400 && err.status < 600
+        ? err.status
+        : 502;
     return jsonResponse(status, {
-      error: 'Unable to reach the Gemini architectural engine right now. Please try again shortly.'
+      error: isTimeout
+        ? 'The AI engine took too long to respond. Please try a shorter or more focused question.'
+        : 'Unable to reach the Gemini architectural engine right now. Please try again shortly.'
     });
   }
 }

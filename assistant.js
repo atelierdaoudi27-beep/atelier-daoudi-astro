@@ -96,7 +96,10 @@
 
     const data = await res.json().catch(() => ({}));
     if (!res.ok) {
-      throw new Error(data.error || `Server returned ${res.status}`);
+      if (res.status === 504 && !data.error) {
+        throw new Error('Server timeout (504). Please try again with a concise question.');
+      }
+      throw new Error(data.error || `Server error (${res.status}).`);
     }
     return data;
   }
@@ -121,10 +124,7 @@
       appendMessage('assistant', data.reply);
       setBusy(false, data.dossierCount ? `Grounded in ${data.dossierCount} research dossiers & 10 studio projects` : '');
     } catch (err) {
-      appendMessage(
-        'assistant',
-        `Unable to reach the AI Consultant endpoint (${err.message}). On Netlify, make sure GEMINI_API_KEY is configured in Site Environment Variables.`
-      );
+      appendMessage('assistant', err.message);
       setBusy(false, '');
     }
   }
