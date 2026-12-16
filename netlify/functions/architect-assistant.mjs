@@ -170,6 +170,7 @@ RULES:
 - Reply in the SAME language as the user's query (Arabic, English, or French).
 - Use ONLY verified facts from the studio profile, 10 projects, and research dossiers below. Never invent prices, unbuilt sites, or fabricated metrics.
 - Keep responses concise, structured with short headings/bullets, and practical.
+- Do NOT use LaTeX math ($...$, \\circ, \\text{}). Always write plain Unicode units like °C, m², CO₂, W/(m²·K).
 - Contact: WhatsApp ${STUDIO_PROFILE.whatsapp} | Email ${STUDIO_PROFILE.email} | Print book: ${STUDIO_PROFILE.printCompendium}.
 
 STUDIO SERVICES:

@@ -444,6 +444,9 @@ input,select,textarea{background:#f8f7f2;border:1px solid #bfc4b5;padding:12px;w
 .ai-msg-role{display:block;font-family:'Courier New',monospace;font-size:9px;letter-spacing:1px;opacity:0.75;margin-bottom:6px}
 .ai-msg-content p{margin:0 0 8px;font-size:13.5px;line-height:1.65}
 .ai-msg-content p:last-child{margin-bottom:0}
+.ai-msg-content h4{font-family:Georgia,serif;font-size:15px;font-weight:bold;margin:12px 0 6px;color:var(--dossier-tag)}
+.ai-msg-content hr{border:0;border-top:1px solid var(--line);margin:10px 0}
+.ai-msg-content a{color:var(--dossier-tag);text-decoration:underline}
 .ai-msg-content ul{margin:6px 0;padding-inline-start:18px;font-size:13.5px;line-height:1.6}
 
 .ai-chat-form{display:flex;gap:10px;align-items:stretch}

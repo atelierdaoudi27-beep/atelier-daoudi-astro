@@ -29,34 +29,66 @@
       "'": '&#39;'
     }[c]));
 
+  function normalizeMath(s) {
+    return String(s || '')
+      .replace(/\$([^$]+)\$/g, (_, inner) =>
+        inner
+          .replace(/\^?\\circ\s*\\text\{([CF])\}/g, '°$1')
+          .replace(/\\circ/g, '°')
+          .replace(/\\text\{([^}]*)\}/g, '$1')
+          .replace(/_2/g, '₂')
+          .replace(/\s+/g, ' ')
+          .trim()
+      );
+  }
+
+  function formatInline(escapedLine) {
+    return escapedLine
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(
+        /\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g,
+        '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
+      );
+  }
+
   function formatSafeReply(text) {
-    const escaped = esc(text);
+    const escaped = esc(normalizeMath(text));
     const lines = escaped.split(/\r?\n/);
     const html = [];
     let inList = false;
 
+    const closeList = () => {
+      if (inList) {
+        html.push('</ul>');
+        inList = false;
+      }
+    };
+
     for (const rawLine of lines) {
       const line = rawLine.trim();
+      const headingMatch = line.match(/^#{1,4}\s+(.*)$/);
       const bulletMatch = line.match(/^([-*]|\d+\.)\s+(.*)$/);
-      if (bulletMatch) {
+
+      if (/^-{3,}$/.test(line)) {
+        closeList();
+        html.push('<hr>');
+      } else if (headingMatch) {
+        closeList();
+        html.push(`<h4>${formatInline(headingMatch[1])}</h4>`);
+      } else if (bulletMatch) {
         if (!inList) {
           html.push('<ul>');
           inList = true;
         }
-        const item = bulletMatch[2].replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-        html.push(`<li>${item}</li>`);
+        html.push(`<li>${formatInline(bulletMatch[2])}</li>`);
       } else {
-        if (inList) {
-          html.push('</ul>');
-          inList = false;
-        }
+        closeList();
         if (line) {
-          const formatted = line.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-          html.push(`<p>${formatted}</p>`);
+          html.push(`<p>${formatInline(line)}</p>`);
         }
       }
     }
-    if (inList) html.push('</ul>');
+    closeList();
     return html.join('');
   }
 
