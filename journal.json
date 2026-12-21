@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-16",
-  "dossier": "VOL. 15 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
+  "updatedAt": "2026-12-21",
+  "dossier": "VOL. 16 — GLOBAL ARCHITECTURAL REVIEW & CASE STUDIES (ARCHDAILY FORMAT)",
   "articles": [
+    {
+      "id": "bipvt-morphocolor-aquatic-facade",
+      "title": "Hybrid BIPV/T & MorphoColor® Anti-Glare Solar Facades in Civic Aquatic Architecture: Combined 40–60% Solar Conversion, Cavity Heat Recovery (SAHP) & Zero-Glare Urban Integration",
+      "category": "Renewable Energy, Hybrid BIPV/T Physics & Civic Sports Architecture",
+      "topic": "Renewable",
+      "summary": "Transforming 3-storey municipal aquatic and sports facilities into zero-glare dual-energy plants by pairing Fraunhofer ISE's MorphoColor® photonic anti-glare BIPV glass (140–180 W/m² STC, only 10–15% color optical trade-off) with a 120mm active thermal-extraction BIPV/T cavity: achieving combined solar efficiency η_total = 40–60%+ (η_el = 8–15%, η_th = 20–50%+), boosting electrical yield by +5% to +15% via cell cooling, and supplying 30%–50% of continuous pool water heating (26–28°C) and AHU air pre-heating via Solar-Assisted Heat Pumps (SAHP).",
+      "date": "2026-12-21",
+      "readingTime": "12 min read",
+      "dossierNumber": "SPECIAL FEATURE 16 / HYBRID BIPV/T & MORPHOCOLOR SOLAR FACADES",
+      "image": "assets/photo-bipvt-aquatic-hero.jpg",
+      "imageAlt": "Contemporary three-storey municipal aquatic and sports complex on a granite civic plaza featuring a ventilated curtain wall of matte satin patina-green and slate-grey MorphoColor anti-glare BIPV solar glass panels with bronze-anodized vertical fins above a cantilevered acoustic timber soffit",
+      "imageCredit": "Architectural Photography · Renewable BIPV/T Tectonics & Civic Sports Architecture Collection",
+      "specs": {
+        "Civic & Structural Typology": "3-Storey Municipal Aquatic & Sports Center · Ventilated Hybrid BIPV/T Curtain Wall + 18,500mm Glulam Sawtooth Natatorium Roof",
+        "Wall Assembly Section (380mm)": "160mm RC / Acoustic Masonry Core + 80mm Vapor-Tight Mineral Insul. + 120mm BIPV/T Cavity + 20mm MorphoColor® Glass-Glass",
+        "Electrical Output (STC)": "140 – 180 W/m² (High-Efficiency IBC/PERC Cells · Only 10%–15% Color Loss vs Standard Black PV)",
+        "Hybrid Conversion Efficiency": "Electrical η_el = 8%–15% · Thermal η_th = 20%–50%+ · Combined Solar η_total = 40%–60%+",
+        "Cell Cooling & Yield Recovery": "+5% to +15% Electrical Yield Recovery vs Stagnant BIPV via 120mm Forced/Natural Cavity Sweeping",
+        "Aquatic Thermal Coupling (SAHP)": "Covers 30%–50% of Year-Round Pool Heating (26–28°C) & AHU Dehumidification Make-Up Air Pre-Heating",
+        "Directional Vertical Solar Yield": "South Facade: ~100 kWh/(m²·yr) · East/West Facades: ~65 kWh/(m²·yr) · North Facade: ~25 kWh/(m²·yr)",
+        "Thermal Transmittance (U-Value)": "BIPV Glass Skin U = 5.0–5.8 W/(m²·K) · Insulated BIPV/T Wall Assembly U_st = 0.15–0.30 W/(m²·K) (0.19 W/m²·K Design)",
+        "Glare Control & Pilot Benchmarks": "MorphoColor® Photonic Interference (RAL 6000, 180 m² ZHS Freiburg) · Chur Police Station (>2× Annual Net-Positive)",
+        "Standards & Institutional Refs": "Fraunhofer ISE / IEA PVPS Task 15 / COMAMALA ISMAIL (Minergie-A-Eco) / DETAIL 5.2026 / ArchDaily / IEC 61215"
+      },
+      "drawings": [
+        {
+          "title": "Hybrid BIPV/T Aquatic Natatorium Section & 380mm MorphoColor® Wall Stratigraphy",
+          "type": "Renewable Energy & Thermal-Fluid CAD Section (Scale 1:100 & 1:5 mm)",
+          "url": "assets/article-bipvt-morphocolor-aquatic.svg",
+          "caption": "Orthographic natatorium section (12,400mm hall height, 18,500mm long-span glulam roof trusses with sawtooth BIPV skylights, indoor 27.5°C lap pool, and sub-deck SAHP heat exchanger) paired with a 1:5 detail of the 380mm MorphoColor® BIPV/T facade (120mm heat-extraction cavity achieving η_tot = 40–60%+, U_st = 0.19 W/m²·K, and 30–50% pool thermal coverage)."
+        }
+      ],
+      "gallery": [
+        {
+          "title": "Civic Street Elevation: 3-Storey Municipal Aquatic Complex with MorphoColor® BIPV/T Curtain Wall",
+          "url": "assets/photo-bipvt-aquatic-hero.jpg",
+          "caption": "Three-storey municipal aquatic and sports center overlooking a granite urban plaza, clad in matte patina-green and slate-grey anti-glare MorphoColor® BIPV solar panels alternating with anodized bronze fins above a cantilevered acoustic timber soffit."
+        },
+        {
+          "title": "Interior Natatorium Hall: Long-Span Glulam Trusses, Sawtooth BIPV Skylights & Lap Pool",
+          "url": "assets/photo-bipvt-aquatic-interior.jpg",
+          "caption": "Sunlit indoor competition pool hall spanned by 18,500mm glulam timber trusses with translucent BIPV sawtooth skylights, warm grey basalt pool deck, acoustic slatted timber wall baffles, and spectator gallery."
+        }
+      ],
+      "keyTakeaways": [
+        "Hybrid BIPV/T facades convert stagnant solar wall heat from an electrical liability into a building resource, harvesting thermal energy across a 120mm rear cavity (η_th = 20–50%+) alongside electricity (η_el = 8–15%) for a combined solar efficiency of 40%–60%+.",
+        "Continuous air or hydronic heat extraction behind the outer PV glass keeps cell operating temperatures lower, recovering +5% to +15% in electrical yield compared to unventilated BIPV installations.",
+        "Fraunhofer ISE's MorphoColor® photonic interference coatings—validated across a 180 m² RAL 6000 patina-green pilot facade at the ZHS building in Freiburg—deliver glare-free matte architectural colors at 140–180 W/m² STC with only a 10%–15% relative optical trade-off versus black modules.",
+        "Municipal aquatic centers and sports complexes provide an ideal baseload match for BIPV/T: coupling facade heat recovery with Solar-Assisted Heat Pumps (SAHP) satisfies 30%–50% of continuous pool water heating (26–28°C) and AHU fresh-air pre-heating.",
+        "Vertical BIPV integration scales across all sunlit orientations (~100 kWh/m²·yr South, ~65 kWh/m²·yr East/West), enabling compact civic buildings such as COMAMALA ISMAIL's Minergie-A-Eco Traffic Police Station in Chur to generate more than twice their annual energy consumption."
+      ],
+      "paragraphs": [
+        "Contemporary civic architecture is moving past bolt-on rooftop solar arrays toward fully integrated, dual-harvesting envelopes. Highlighted in recent Fraunhofer ISE field evaluations, IEA PVPS Task 15 research, and DETAIL Magazine's climate-adaptive facade reviews, Hybrid Building-Integrated Photovoltaic/Thermal (BIPV/T) systems paired with anti-glare colored solar glass convert multi-storey facades and long-span roofs into active thermal-electric plants without compromising urban visual quality.",
+        "Standard dark BIPV facades frequently suffer from high cell operating temperatures that depress electrical conversion efficiency while radiating heat into the wall assembly. By engineering a 120mm ventilated or fluid-swept extraction cavity behind a 20mm glass-glass MorphoColor® outer skin—backed by 80mm of vapor-tight mineral insulation and a 160mm structural masonry core (achieving a static wall U_st = 0.19 W/m²·K)—the BIPV/T facade captures low-grade solar heat (η_th = 20%–50%+) while cooling the photovoltaic cells to recover +5% to +15% more electricity (η_el = 8%–15%; combined η_total = 40%–60%+).",
+        "Crucially for dense urban plazas and civic contexts, Fraunhofer ISE's MorphoColor® interference architecture (demonstrated on 180 m² of the ZHS building in Freiburg in RAL 6000 patina green using IBC cells) eliminates specular glare and conceals metallic cell busbars, delivering 140–180 W/m² STC with just a 10%–15% optical reduction relative to uncolored black panels. Similarly, COMAMALA ISMAIL's Minergie-A-Eco Traffic Police Station in Chur proves that pairing roof and facade BIPV with local compressed earth blocks (Terrabloc) allows compact public buildings to generate over 200% of their annual operational energy.",
+        "Editorial perspective: For Atelier Daoudi's sports and educational commissions—spanning municipal swimming pools, multi-sport halls, and university complexes across Oran, Mostaganem, and Relizane—aquatic centers represent the highest-return typology for BIPV/T. Year-round pool heating (26–28°C), shower hot water, and high-volume AHU dehumidification air loops absorb 100% of the recovered facade heat via Solar-Assisted Heat Pumps (covering 30%–50% of thermal demand), while high Algerian solar irradiance amplifies vertical South (~100+ kWh/m²·yr) and East/West (~65+ kWh/m²·yr) yields alongside natural daylighting from sawtooth BIPV natatorium skylights."
+      ],
+      "practiceImplications": "Separate the outer 20mm glass-glass BIPV skin from the inner conditioned natatorium shell using a continuous vapor-tight mineral or cellular insulation layer (target U_st = 0.15–0.30 W/m²·K) to prevent humid pool air from condensing inside the 120mm BIPV/T cavity. Incorporate accessible bottom intake grilles, top collection manifolds routed to the SAHP/AHU plant room, and string-level microinverters or optimizers to manage partial shading from vertical bronze fins and adjacent urban blocks.",
+      "sources": [
+        {
+          "title": "Fraunhofer ISE — MorphoColor® Anti-Glare Colored BIPV & ZHS Freiburg Pilot Facade (180 m²)",
+          "url": "https://www.fraunhofer.de/"
+        },
+        {
+          "title": "COMAMALA ISMAIL & Archello / DETAIL — Chur Cantonal Traffic Police Station (Minergie-A-Eco Net-Positive Civic BIPV)",
+          "url": "https://archello.com/"
+        },
+        {
+          "title": "IEA PVPS Task 15 & MDPI / HAL — Hybrid BIPV/T Facades Coupled with Solar-Assisted Heat Pumps for Aquatic Centers",
+          "url": "https://www.mdpi.com/"
+        },
+        {
+          "title": "DETAIL Magazine (Issue 5.2026) — Climate-Adaptive Facades & Active Solar Building Envelopes",
+          "url": "https://www.detail.de/"
+        },
+        {
+          "title": "ArchDaily Editorial Reviews — Civic Sports Centers, Daylit Natatoriums & Integrated Solar Architecture",
+          "url": "https://www.archdaily.com/"
+        }
+      ]
+    },
     {
       "id": "biochar-concrete-lime-carbon-negative",
       "title": "Biochar-Aggregate Concrete (C-LWA) & Breathable Biochar-Lime Envelopes: Atmospheric Carbon Mineralization (-290 kg CO₂/m³), Hygrothermal Buffering & Low-λ Tectonic Masonry",
