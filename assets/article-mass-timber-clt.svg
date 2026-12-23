@@ -42,7 +42,7 @@
     <line x1="520" y1="338" x2="980" y2="338"/>
     <line x1="520" y1="346" x2="980" y2="346"/>
   </g>
-  <text x="680" y="347" fill="#42331c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">5-PLY CLT FLOOR SLAB (200mm, CHAR RATE 0.65mm/min)</text>
+  <text x="680" y="347" fill="#42331c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">5-PLY CLT FLOOR SLAB (180mm, CHAR RATE 0.65mm/min)</text>
 
   <!-- Roof CLT Slab -->
   <rect x="520" y="180" width="460" height="24" fill="#cbb387" stroke="#292d27" stroke-width="2"/>
@@ -63,9 +63,9 @@
   <line x1="520" y1="204" x2="520" y2="530" stroke="#588b8b" stroke-width="4" opacity="0.8"/>
   <text x="470" y="270" fill="#2f5757" font-family="'Courier New', monospace" font-size="10" transform="rotate(-90 470,270)" font-weight="bold">TRIPLE GLAZED INNER ENVELOPE (U = 0.8 W/m²K)</text>
 
-  <!-- Buffer Zone / Greenhouse Loggia (Width: 900mm) -->
+  <!-- Buffer Zone / Greenhouse Loggia (Width: 1,200mm) -->
   <rect x="360" y="180" width="160" height="350" fill="#dce6e0" opacity="0.35"/>
-  <text x="410" y="380" fill="#24453b" font-family="'Courier New', monospace" font-size="11" transform="rotate(-90 410,380)" font-weight="bold">BIOCLIMATIC GREENHOUSE BUFFER (900mm)</text>
+  <text x="410" y="380" fill="#24453b" font-family="'Courier New', monospace" font-size="11" transform="rotate(-90 410,380)" font-weight="bold">BIOCLIMATIC GREENHOUSE BUFFER (1,200mm)</text>
 
   <!-- External Operable Double-Skin Glass -->
   <line x1="360" y1="180" x2="360" y2="530" stroke="#292d27" stroke-width="3"/>
@@ -92,7 +92,7 @@
   <line x1="360" y1="550" x2="520" y2="550" stroke="#6c7066" stroke-width="1.5"/>
   <line x1="360" y1="545" x2="360" y2="555" stroke="#6c7066" stroke-width="1.5"/>
   <line x1="520" y1="545" x2="520" y2="555" stroke="#6c7066" stroke-width="1.5"/>
-  <text x="420" y="565" fill="#6c7066" font-family="monospace" font-size="10">900mm</text>
+  <text x="420" y="565" fill="#6c7066" font-family="monospace" font-size="10">1,200mm</text>
 
   <!-- Bottom KPI Summary -->
   <rect x="65" y="615" width="1070" height="75" fill="#f8f7f2" stroke="#d5d8cc" stroke-width="1"/>

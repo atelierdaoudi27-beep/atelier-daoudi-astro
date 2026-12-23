@@ -18,7 +18,7 @@ const journal = JSON.parse(fs.readFileSync(journalPath, 'utf8'));
 const expansions = fs.existsSync(expansionsPath)
   ? JSON.parse(fs.readFileSync(expansionsPath, 'utf8'))
   : {};
-const articles = journal.articles || [];
+const articles = (journal.articles || []).filter(a => Boolean(expansions[a.id]));
 
 const esc = (s) =>
   String(s || '').replace(/[&<>"']/g, (c) => ({
@@ -48,7 +48,7 @@ const sanitizeSvgForKdp = (relPath) => {
   svg = svg.replace(/ATELIER DAOUDI ARCHITECTURAL RESEARCH\s*·\s*DETAIL\s*&amp;\s*ARCHDAILY CASE STUDY DOSSIER/gi, 'ATELIER DAOUDI ARCHITECTURAL REVIEW · BUILDING PHYSICS DOSSIER');
   svg = svg.replace(/ATELIER DAOUDI ARCHITECTURAL REVIEW\s*·\s*DETAIL\s*&amp;\s*ARCHDAILY RESEARCH DOSSIER/gi, 'ATELIER DAOUDI ARCHITECTURAL REVIEW · BUILDING PHYSICS DOSSIER');
   svg = svg.replace(/ARCHDAILY RESEARCH DOSSIER/gi, 'ATELIER DAOUDI RESEARCH DOSSIER');
-  svg = svg.replace(/Detail Magazine\s*\/\s*ArchDaily Standards/gi, 'ISO 52016-1 / EN 16798-1 Standards');
+  svg = svg.replace(/Detail Magazine\s*\/\s*ArchDaily Standards/gi, 'ISO 6946 / EN 16798-1 Reference Standards');
   svg = svg.replace(/ArchDaily\s*&amp;\s*DETAIL Bio-Envelope Cases/gi, 'Bioclimatic Envelope Case Studies');
   svg = svg.replace(/\s*\/\s*DETAIL GREEN/gi, '');
   svg = svg.replace(/DETAIL Green Porous Ceramic Standards/gi, 'Porous Ceramic Building Physics Standards');
@@ -106,6 +106,62 @@ const sanitizeSvgForKdp = (relPath) => {
     );
   }
 
+  // 5. v2 technical & standards corrections for KDP-sanitized CAD plates
+  svg = svg.replace(/ISO 52016-1/g, 'ISO 6946');
+  const svgBase = path.basename(relPath);
+  if (svgBase === 'article-aerogel-trombe-wall.svg') {
+    svg = svg.replace('λ = 0.017 W/m·K', 'λ = 0.016 W/m·K');
+  } else if (svgBase === 'article-geothermal-eahe.svg') {
+    svg = svg
+      .replace('T_soil = +18.2°C (STABLE YEAR-ROUND AT -3000 mm)', 'T_soil = +18.5°C (STABLE YEAR-ROUND AT -3200 mm)')
+      .replace('down to -3000 mm', 'down to -3200 mm')
+      .replace('Depth -3000 mm', 'Depth -3200 mm')
+      .replace('>+23.5°C<', '>+21.4°C<')
+      .replace('PRE-COOLED AIR (+23.5°C, ΔT = -16.0°C)', 'PRE-COOLED AIR (+21.4°C, ΔT = -18.1°C)')
+      .replace('SOLAR CHIMNEY EXHAUST (ACH = 7.4 h⁻¹)', 'SOLAR CHIMNEY EXHAUST (ACH = 4.8 h⁻¹)')
+      .replace('3 000 mm DEPTH', '3 200 mm DEPTH')
+      .replace('50 000 mm (Not to scale abbreviation)', '35 000 mm (Not to scale abbreviation)')
+      .replace('50 000 mm PIPE RUN (SLOPE 2% / 20 mm/m)', '35 000 mm PIPE RUN (SLOPE 2% / 20 mm/m)')
+      .replace('Ø 250 mm PP-R PIPE (SILVER-ION LINER)', 'Ø 250 mm HDPE PIPE (SILVER-ION LINER)')
+      .replace('8 500 mm CHIMNEY SHAFT', '6 200 mm CHIMNEY SHAFT')
+      .replace('ΔT = -16.0 K', 'ΔT = -18.1 K')
+      .replace('Buoyancy head across 8.5m cavity', 'Buoyancy head across 6.2m cavity')
+      .replace('7.4 h⁻¹ Natural ACH', '4.8 h⁻¹ Natural ACH')
+      .replace('η_EAHE = 75.1%', 'η_EAHE = 86.2%');
+  } else if (svgBase === 'article-hempcrete-thermochromic.svg') {
+    // Note: keep +4,900mm (v2 had a "+4,1,200mm" find-replace typo)
+    svg = svg.replace(/U = 0\.18 W\/m²·K/g, 'U = 0.21 W/m²·K');
+  } else if (svgBase === 'article-hygromorphic-wood-facade.svg') {
+    svg = svg.replace(/1\.15 L\/m²·night/g, '0.75 L/m²·night');
+  } else if (svgBase === 'article-kinetic-shading.svg') {
+    svg = svg.replace(/700mm CAVITY AIR BUFFER/g, '400mm CAVITY AIR BUFFER')
+             .replace(/The 700mm ventilated air gap/g, 'The 400mm ventilated air gap');
+  } else if (svgBase === 'article-mass-timber-clt.svg') {
+    svg = svg.replace('5-PLY CLT FLOOR SLAB (200mm,', '5-PLY CLT FLOOR SLAB (180mm,')
+             .replace('Width: 900mm', 'Width: 1,200mm')
+             .replace('BIOCLIMATIC GREENHOUSE BUFFER (900mm)', 'BIOCLIMATIC GREENHOUSE BUFFER (1,200mm)')
+             .replace('>900mm<', '>1,200mm<');
+  } else if (svgBase === 'article-radiative-cooling-vault.svg') {
+    svg = svg.replace('q_rad = -118 W/m²', 'q_rad = -92 W/m²')
+             .replace('q_net = 118 W/m²', 'q_net = 92 W/m²')
+             .replace('net q = -118 W/m²', 'net q = -92 W/m²')
+             .replace(/R_solar = 97\.2%/g, 'R_solar = 96.0%')
+             .replace('Reflected (991 W/m²)', 'Reflected (979 W/m²)')
+             .replace('R_sol = 0.972', 'R_sol = 0.960')
+             .replace('Vault t = 250 mm', 'Vault t = 120 mm');
+  } else if (svgBase === 'article-terracotta-evaporative-cooling.svg') {
+    svg = svg.replace(/Cantilever = 2,000 mm/g, 'Cantilever = 1,800 mm')
+             .replace(/OVERHANG CANTILEVER: 2,000 mm/g, 'OVERHANG CANTILEVER: 1,800 mm')
+             .replace('extracting 320 W/m²', 'extracting 286 W/m²');
+  } else if (svgBase === 'journal-facade-shading.svg') {
+    svg = svg.replace('RIGID INSULATION (100mm, λ = 0.034)', 'RIGID INSULATION (120mm, λ = 0.034)')
+             .replace('U = 0.28 W/m²K', 'U = 0.26 W/m²·K');
+  } else if (svgBase === 'journal-passive-physics.svg') {
+    svg = svg.replace('U = 0.22 W/m²K', 'U = 0.24 W/m²·K');
+  } else if (svgBase === 'journal-solar-performance.svg') {
+    svg = svg.replace('150mm AIRFLOW', '100mm AIRFLOW');
+  }
+
   const outPath = path.join(svgExportDir, path.basename(relPath));
   fs.writeFileSync(outPath, svg, 'utf8');
   return toFileUri(path.relative(__dirname, outPath));
@@ -152,7 +208,7 @@ const renderDetail1to10Svg = (exp, num) => {
 
     <!-- Header -->
     <rect x="12" y="12" width="736" height="32" fill="#232721"/>
-    <text x="22" y="32" fill="#eeece5" font-family="'Courier New', monospace" font-size="10" font-weight="bold">DETAIL 1:10 — CONSTRUCTION JUNCTION &amp; HYGROTHERMAL ASSEMBLY (DOSSIER ${num})</text>
+    <text x="22" y="32" fill="#eeece5" font-family="'Courier New', monospace" font-size="10" font-weight="bold">SCHEMATIC ENVELOPE ASSEMBLY &amp; JUNCTION DIAGRAM (DOSSIER ${num})</text>
     <text x="738" y="32" fill="#c49b4f" font-family="'Courier New', monospace" font-size="9" text-anchor="end">METRIC (mm) · ISO 6946</text>
 
     <!-- Exterior Zone -->
@@ -193,7 +249,7 @@ const renderDetail1to10Svg = (exp, num) => {
     <!-- Thermal Break Fastener Callout -->
     <line x1="${xStart + 20}" y1="190" x2="${xStart + 380}" y2="190" stroke="#334155" stroke-width="2.5" stroke-dasharray="6,2"/>
     <rect x="${xStart + 120}" y="185" width="12" height="10" fill="#1e293b"/>
-    <text x="${xStart + 195}" y="203" fill="#1e293b" font-family="'Courier New', monospace" font-size="6.8" font-weight="bold">AISI 316 ANCHOR + 4mm EPDM THERMAL BREAK</text>
+    <text x="${xStart + 195}" y="203" fill="#1e293b" font-family="'Courier New', monospace" font-size="7.2" font-weight="bold">THERMALLY BROKEN ENVELOPE JUNCTION · ISO 6946</text>
 
     <!-- Interior Zone -->
     <text x="684" y="85" fill="#3b5249" font-family="'Courier New', monospace" font-size="9" font-weight="bold" text-anchor="middle">INTERIOR</text>
@@ -203,7 +259,7 @@ const renderDetail1to10Svg = (exp, num) => {
     <text x="684" y="150" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.2" text-anchor="middle">RH 45–55% · PPD &lt; 5%</text>
 
     <!-- Footer Note -->
-    <text x="20" y="272" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5">DRAWING SCALE 1:10 · PRINT EDITION EXCLUSIVE CONSTRUCTION DETAIL · ATELIER DAOUDI ARCHITECTURAL REVIEW</text>
+    <text x="20" y="272" fill="#6c7066" font-family="'Courier New', monospace" font-size="7.5">SCHEMATIC LAYER DIAGRAM (NOT TO SCALE) · CALCULATED PER ISO 6946 · ATELIER DAOUDI ARCHITECTURAL REVIEW</text>
   </svg>
   `;
 };
@@ -297,7 +353,7 @@ const renderExclusiveEngineering = (id, num) => {
     ` : ''}
 
     <div class="visual-support-section">
-      <div class="sub-block-title">E. 1:10 SCALE CONSTRUCTION DETAIL &amp; COMPARABLE PRECEDENT CASE STUDY</div>
+      <div class="sub-block-title">E. SCHEMATIC ENVELOPE ASSEMBLY &amp; COMPARABLE PRECEDENT</div>
       <div class="detail-svg-wrap">
         ${renderDetail1to10Svg(exp, num)}
       </div>
@@ -305,15 +361,13 @@ const renderExclusiveEngineering = (id, num) => {
       ${exp.precedent ? `
       <div class="precedent-card ${exp.precedent.photo ? '' : 'precedent-no-photo'}">
         ${exp.precedent.photo ? `
-        <div class="precedent-photo">
-          <img src="${toFileUri(exp.precedent.photo)}" alt="${esc(exp.precedent.project)}" />
-        </div>
+        <!-- Precedent photo omitted per KDP policy against illustrative renders beside real building names -->
         ` : ''}
         <div class="precedent-info">
           <div class="precedent-badge">COMPARABLE INTERNATIONAL PRECEDENT</div>
-          <h4>${esc(exp.precedent.project)}</h4>
+          <h4>${esc(exp.precedent.name || exp.precedent.project)}</h4>
           <div class="precedent-meta"><strong>Architect / Body:</strong> ${esc(exp.precedent.architect)} · <strong>Location:</strong> ${esc(exp.precedent.location)}</div>
-          <p>${exp.precedent.comparison}</p>
+          <p>${esc(exp.precedent.summary || exp.precedent.comparison)}</p>
         </div>
       </div>
       ` : ''}
@@ -415,7 +469,7 @@ const renderArticle = (a, index) => {
             <img src="${toFileUri(g.url)}" alt="${esc(g.title || a.title)}" />
           </div>
           <figcaption>
-            <strong>PLATE ${num}.${gIdx + 2}: ${esc(g.title || 'Architectural Photography')}</strong><br>
+            <strong>PLATE ${num}.${gIdx + 2}: ${esc(g.title || 'Illustrative Architectural Visualization')}</strong><br>
             <span>${esc(g.caption || '')}</span>
           </figcaption>
         </figure>
@@ -425,7 +479,7 @@ const renderArticle = (a, index) => {
             <img src="${toFileUri((expansions[a.id] && expansions[a.id].heroOverride) || a.image)}" alt="${esc(a.imageAlt || a.title)}" />
           </div>
           <figcaption>
-            <strong>PLATE ${num}.2: ${esc(a.imageCredit || 'Project Photography')}</strong><br>
+            <strong>PLATE ${num}.2: ${esc(a.imageCredit || 'Illustrative Visualization')}</strong><br>
             <span>${esc(a.imageAlt || '')}</span>
           </figcaption>
         </figure>
@@ -1341,8 +1395,8 @@ const htmlContent = `<!DOCTYPE html>
         <strong>Location:</strong> Mostaganem, Algeria<br>
         <strong>Digital Platform:</strong> https://atelierdaoudi27.online<br>
         <strong>Publication Date:</strong> November 2026<br>
-        <strong>Edition:</strong> First Print Edition (Official KDP ISBN Assigned)<br>
-        <strong>Reference Standards:</strong> ISO 52016-1 · EN 16798-1 · ISO 6946 · DIN 4108-3 · Passivhaus Institut
+        <strong>Edition:</strong> First Print Edition · ISBN 979-8-14836-352-1<br>
+        <strong>Reference Standards:</strong> ISO 6946 · EN 16798-1 · DIN 4108-3 · Passivhaus Institut
       </p>
       <p>
         Copyright © 2026 Atelier Daoudi. All rights reserved. No part of this architectural monograph, including technical CAD vector sections, thermodynamic calculations, and editorial photography, may be reproduced without written permission from the publisher.
@@ -1350,8 +1404,8 @@ const htmlContent = `<!DOCTYPE html>
       <p>
         <strong>Visual Documentation Note:</strong> Architectural photographs of comparable international precedents are representative architectural visualizations created for analytical and educational comparison; all technical CAD sections (1:50 &amp; 1:10), thermodynamic formulas, and building physics schedules are original works by Atelier Daoudi.
       </p>
-      <p><em>Typeset &amp; compiled dynamically from the Atelier Daoudi Peer-Indexed Research Archive.</em><br>
-      <strong>Print Format:</strong> 8.5" × 11" (215.9 × 279.4 mm) Premium Color Archival Format.</p>
+      <p><em>Typeset &amp; compiled dynamically from the Atelier Daoudi Architecture &amp; Research Archive.</em><br>
+      <strong>Print Format:</strong> 8.5" × 11" (215.9 × 279.4 mm) Premium Color Paperback Edition.</p>
     </div>
   </div>
 
@@ -1360,7 +1414,7 @@ const htmlContent = `<!DOCTYPE html>
     <div>
       <div class="cover-top-bar">
         <span><strong>ATELIER DAOUDI EDITION:</strong> COLLECTED RESEARCH DOSSIERS (01–${String(articles.length).padStart(2, '0')})</span>
-        <span class="cover-top-badge">PEER-INDEXED RESEARCH</span>
+        <span class="cover-top-badge">BIOCLIMATIC RESEARCH</span>
         <span>FIRST PRINT EDITION · 2026</span>
       </div>
 
@@ -1385,7 +1439,7 @@ const htmlContent = `<!DOCTYPE html>
           <em>Global Case Studies, Plans &amp; Tectonics.</em>
         </h1>
         <p class="cover-masthead-desc">
-          <strong>Expanded Print Engineering Edition:</strong> Curated international case studies, real exterior &amp; interior decor photography, millimeter-precision CAD/SVG blueprints, plus <em>print-exclusive</em> thermodynamic governing equations, layer-by-layer envelope assemblies, and Mediterranean climate calibration matrices.
+          <strong>Expanded Print Engineering Edition:</strong> Curated international case studies, illustrative architectural visualizations, millimeter-precision CAD/SVG blueprints, plus <em>print-exclusive</em> thermodynamic governing equations, layer-by-layer envelope assemblies, and Mediterranean climate calibration matrices.
         </p>
       </div>
     </div>
@@ -1399,7 +1453,7 @@ const htmlContent = `<!DOCTYPE html>
         <img src="${sanitizeSvgForKdp(articles[0]?.drawings?.[0]?.url || 'assets/article-hygromorphic-wood-facade.svg')}" alt="Technical CAD Blueprint" />
         <div class="cover-blueprint-meta">
           <strong>📐 CAD VECTOR BLUEPRINTS INCLUDED</strong><br>
-          Scale 1:50 Metric (mm) · ISO 52016-1 / EN 16798-1
+          Schematic Architectural Diagram · ISO 6946 / EN 16798-1
         </div>
       </div>
     </div>
@@ -1421,10 +1475,10 @@ const htmlContent = `<!DOCTYPE html>
           Contemporary architectural practice across the Mediterranean basin and North Africa stands at a decisive crossroads. For decades, modernist building envelopes traded climatic intelligence for sealed glass boxes reliant on energy-intensive mechanical chillers. Yet the vernacular heritage of our region—from thick calcareous stone thermal mass and shaded interior courtyards to evaporative ceramic screens and subterranean windcatchers—demonstrated centuries ago that true architectural elegance is inseparable from environmental physics.
         </p>
         <p>
-          This inaugural print volume of the <strong>Atelier Daoudi Architectural Review</strong> gathers sixteen peer-indexed research dossiers originally published on our digital journal platform. Each dossier bridges rigorous international building physics detailing with contemporary spatial and material clarity. Every case study is structured around verifiable environmental parameters: heat transfer coefficients (<em>U</em>-values), phase-change latent enthalpies, hygromorphic actuation ratios, aerodynamic Venturi pressures, and daylight autonomy.
+          This inaugural print volume of the <strong>Atelier Daoudi Architectural Review</strong> gathers sixteen independent bioclimatic research dossiers originally published on our digital journal platform. Each dossier bridges rigorous international building physics detailing with contemporary spatial and material clarity. Every case study is structured around verifiable environmental parameters: heat transfer coefficients (<em>U</em>-values), phase-change latent enthalpies, hygromorphic actuation ratios, aerodynamic Venturi pressures, and daylight autonomy.
         </p>
         <p>
-          Rather than treating sustainability as an appended mechanical layer, the research documented in these pages positions the building skin itself as a living, breathing thermodynamic engine. Whether through 3D-printed hydroceramic cooling, autonomous hygromorphic timber bilayers, silica aerogel Trombe matrices, or monolithic rammed earth, these tectonics prove that high-craft contemporary architecture can achieve strict EN 16798-1 Category I thermal comfort with zero mechanical cooling energy.
+          Rather than treating sustainability as an appended mechanical layer, the research documented in these pages positions the building skin itself as a living, breathing thermodynamic engine. Whether through 3D-printed hydroceramic cooling, autonomous hygromorphic timber bilayers, silica aerogel Trombe matrices, or monolithic rammed earth, these tectonics prove that high-craft contemporary architecture can achieve strict EN 16798-1 Category I thermal comfort with passive-first strategies designed to minimize mechanical cooling loads.
         </p>
         <p>
           It is our hope that this compendium serves practicing architects, structural engineers, researchers, and students as both a technical reference manual and a source of spatial inspiration.
@@ -1467,7 +1521,7 @@ const htmlContent = `<!DOCTYPE html>
               <span class="toc-num">APP</span>
               <div>
                 <span class="toc-title">Technical Appendix: Mediterranean Solar Geometry &amp; Hygrothermal Constants</span>
-                <span class="toc-cat">Print-Exclusive Engineering Reference Tables · ISO 52016-1 / EN 16798-1</span>
+                <span class="toc-cat">Print-Exclusive Engineering Reference Tables · ISO 6946 / EN 16798-1</span>
               </div>
             </div>
             <div class="toc-right">

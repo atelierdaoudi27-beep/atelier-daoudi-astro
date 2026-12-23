@@ -126,7 +126,7 @@
   <rect x="262" y="505" width="265" height="68" fill="#ffffff" fill-opacity="0.94" stroke="#a68a64" stroke-width="1"/>
   <text x="272" y="522" fill="#78350f" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold">360mm HEMP-LIME BIO-ENVELOPE</text>
   <text x="272" y="536" fill="#334155" font-family="'Courier New', monospace" font-size="8.5">20mm NHL 3.5 + 320mm Hempcrete + 20mm Clay</text>
-  <text x="272" y="550" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">U = 0.18 W/m²·K · φ = 14.6h · MBV = 2.65</text>
+  <text x="272" y="550" fill="#0f766e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">U = 0.21 W/m²·K · φ = 14.6h · MBV = 2.65</text>
   <text x="272" y="564" fill="#15803d" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">Carbon: -48.5 kg CO₂e/m² (Net Negative)</text>
 
   <!-- Bidirectional Hygroscopic Vapor-Open Buffering Arrows across Hempcrete Wall -->
@@ -280,7 +280,7 @@
     <text x="50" y="718" fill="#0f766e" font-family="'Courier New', monospace" font-size="9" font-weight="bold">1. HEMP-LIME BIO-ENVELOPE</text>
     <text x="50" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Assembly: 360mm (NHL 3.5 + Hemp + Clay)</text>
     <text x="50" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Conductivity: λ = 0.068 W/m·K (330 kg/m³)</text>
-    <text x="50" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Wall U-Value: U = 0.18 W/m²·K</text>
+    <text x="50" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Wall U-Value: U = 0.21 W/m²·K</text>
     <text x="50" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Vapor Diffusion: μ = 5.2 (Breathable)</text>
 
     <!-- Column 2: Thermochromic Smart Glazing -->

@@ -9,7 +9,7 @@
       {
         "name": "Nocturnal Radiative Dew Condensation Flux",
         "formula": "q<sub>dew</sub> = ε<sub>sky</sub> · σ · (T<sub>surf</sub><sup>4</sup> − T<sub>sky</sub><sup>4</sup>) − h<sub>c</sub> · (T<sub>air</sub> − T<sub>surf</sub>)",
-        "variables": "ε<sub>sky</sub> = 0.94 (Nano-TiO<sub>2</sub> zinc tray), σ = 5.67×10<sup>−8</sup> W/m<sup>2</sup>·K<sup>4</sup>, yielding 1.15 L/m<sup>2</sup>·night when T<sub>surf</sub> &lt; T<sub>dew</sub>."
+        "variables": "εsky = 0.94 (Nano-TiO2 zinc tray), σ = 5.67×10⁻⁸ W/m²·K⁴, estimated yield 0.65–0.80 L/m²·night under clear coastal skies when Tsurf < Tdew."
       }
     ],
     "assembly": [
@@ -46,8 +46,8 @@
       {
         "zone": "Zone A — Coastal Mediterranean",
         "location": "Mostaganem / Algiers (36°N)",
-        "recommendation": "Calibrate beech acetylation to trigger opening at 72% RH nocturnal sea breeze; 1,600 mm south eave.",
-        "targetMetric": "6.2 ACH · 1.15 L/m² dew"
+        "recommendation": "Calibrate beech acetylation to trigger opening at 75% RH nocturnal sea breeze; 1,600 mm south eave.",
+        "targetMetric": "6.2 ACH · 0.75 L/m² dew"
       },
       {
         "zone": "Zone B — Semi-Arid Plateau",
@@ -70,11 +70,10 @@
       "Confirm triple-seal sliding frame air tightness meets EN 12207 Class 4 under coastal wind loads."
     ],
     "precedent": {
-      "project": "HygroSkin: Meteorosensitive Pavilion & Urbach Tower",
-      "architect": "ICD / ITKE University of Stuttgart (Achim Menges)",
-      "location": "Orléans, France / Remstal, Germany",
-      "comparison": "Validates zero-electricity anisotropic wood-bilayer actuation across 40%–85% RH cycles; Atelier Daoudi adapts the geometry for 36°N coastal Mediterranean solar exclusion and dew harvesting.",
-      "photo": "kdp-export/precedents/prec_hygroskin.jpg"
+      "name": "HygroSkin: Meteorosensitive Pavilion (2013) & Urbach Tower (2019)",
+      "architect": "ICD / ITKE Univ. of Stuttgart (A. Menges, J. Knippers, O.D. Krieg, S. Reichert, D. Wood), Empa/ETH & Blumer-Lehmann AG",
+      "location": "Orléans, France / Urbach (Remstal), Germany",
+      "summary": "Contrasts two moisture-driven anisotropic wood-bilayer mechanisms: reversible, zero-electricity humidity-actuated facade apertures (HygroSkin, ICD) versus one-time self-shaping curved CLT manufacturing for a 14.2 m load-bearing tower (Urbach Tower)."
     }
   },
   "porous-terracotta-hydroceramic-cooling": {
@@ -82,7 +81,7 @@
       {
         "name": "Adiabatic Wet-Bulb Evaporative Enthalpy Balance",
         "formula": "q<sub>evap</sub> = ṁ<sub>w</sub> · L<sub>v</sub> = ρ<sub>a</sub> · V̇<sub>a</sub> · c<sub>p,a</sub> · (T<sub>db,in</sub> − T<sub>db,out</sub>)",
-        "variables": "L<sub>v</sub> = 2,450 kJ/kg (latent heat of water), ṁ<sub>w</sub> = 0.42 L/m<sup>2</sup>·h, extracting up to 320 W/m<sup>2</sup> sensible heat flux."
+        "variables": "Lv = 2,450 kJ/kg (latent heat of water), ṁw = 0.42 L/m²·h, extracting up to ~286 W/m² sensible heat flux (calculated design estimate)."
       },
       {
         "name": "Venturi Windcatcher Throat Pressure Drop",
@@ -148,19 +147,18 @@
       "Verify Douglas fir overhang geometry enforces 74° summer solstice zenith shading."
     ],
     "precedent": {
-      "project": "IAAC Hydroceramic Prototype & Casa La Salle Evaporative Screen",
-      "architect": "IAAC Barcelona / Emerging Objects",
-      "location": "Barcelona, Spain",
-      "comparison": "Proves capillary ceramic-hydrogel ΔT = −6°C to −9°C wet-bulb depression; integrated here with a +5,200 mm Bernoulli Venturi windcatcher for 5.8 ACH passive airflow.",
-      "photo": "kdp-export/precedents/prec_iaac_hydroceramic.jpg"
+      "name": "Hydroceramic Prototype (2014) & Cool Brick (2015)",
+      "architect": "IAAC Barcelona (A. Markopoulou; Rathee, Mitrofanova, Santayano) / Emerging Objects (V. San Fratello & R. Rael)",
+      "location": "Barcelona, Spain / Oakland, California, USA",
+      "summary": "Passive evaporative ceramic prototypes: clay-fabric-hydrogel panels achieving ~5–6 °C interior temperature drops (IAAC Hydroceramic) and 3D-printed porous ceramic lattice masonry operating without hydrogel (Emerging Objects Cool Brick)."
     }
   },
   "aerogel-pcm-trombe-wall": {
     "equations": [
       {
         "name": "Composite Aerogel-PCM Thermal Transmittance",
-        "formula": "U<sub>wall</sub> = [R<sub>si</sub> + d<sub>aero</sub>/λ<sub>aero</sub> + d<sub>cav</sub>/R<sub>cav</sub> + d<sub>pcm</sub>/λ<sub>pcm</sub> + R<sub>se</sub>]<sup>−1</sup>",
-        "variables": "d<sub>aero</sub> = 40 mm (λ = 0.015 W/m·K), U<sub>glazing</sub> = 0.38 W/m<sup>2</sup>·K, reducing nocturnal reverse loss by 88%."
+        "formula": "U<sub>wall</sub> = [R<sub>si</sub> + d<sub>aero</sub>/λ<sub>aero</sub> + R<sub>cav</sub> + d<sub>pcm</sub>/λ<sub>pcm</sub> + R<sub>se</sub>]<sup>−1</sup>",
+        "variables": "daero = 40 mm (λ = 0.016 W/m·K, R = 2.50), Uglazing = 0.38 W/m²·K; closed composite wall U = 0.31 W/m²·K (ISO 6946)."
       },
       {
         "name": "Latent Heat Storage Capacity (Bio-PCM)",
@@ -173,8 +171,8 @@
         "layer": "01 Exterior Translucent Skin",
         "material": "Monolithic Silica Aerogel Double Glazing",
         "thicknessMm": "40",
-        "lambda": "0.015",
-        "rValue": "2.63"
+        "lambda": "0.016",
+        "rValue": "2.50"
       },
       {
         "layer": "02 Solar Air Channel",
@@ -226,11 +224,10 @@
       "Check structural mullion deflection limit L/300 under south wind pressure."
     ],
     "precedent": {
-      "project": "EMPA / ETH Nest HiLo & Fraunhofer Aerogel Translucent Facade",
-      "architect": "ETH Zurich Block Research Group / Fraunhofer IBP",
+      "name": "NEST HiLo (2021) & Empa Aerogel Envelope Research",
+      "architect": "ETH Zurich Block Research Group (P. Block) & Architecture and Building Systems (A. Schlueter) with Supermanoeuvre / Empa",
       "location": "Dübendorf, Switzerland",
-      "comparison": "Replaces heavy 400 mm concrete Trombe mass (920 kg/m²) with 40 mm silica aerogel (U = 0.38) + 80 mm Bio-PCM (145 kg/m²), cutting nocturnal reverse losses by 88%.",
-      "photo": "kdp-export/precedents/prec_nest_hilo.jpg"
+      "summary": "NEST HiLo demonstrates a flexibly formed thin-shell concrete roof, funicular lightweight floor slabs, and an Adaptive Solar Facade (ASF); separate Empa Materials research develops translucent silica aerogel renders and glass bricks for high-performance glazing."
     }
   },
   "rammed-earth-bio-pcm-thermodynamics": {
@@ -238,7 +235,7 @@
       {
         "name": "Thermal Diffusivity & Phase Shift (Decrement Factor)",
         "formula": "Φ = (d / 2) · √(T<sub>period</sub> / (π · α<sub>eff</sub>)) ,   α<sub>eff</sub> = λ / (ρ · c<sub>p,eff</sub>)",
-        "variables": "d = 450 mm wall, ρ = 2,100 kg/m<sup>3</sup>, Bio-PCM boosts c<sub>p,eff</sub> to achieve 14.5-hour thermal lag."
+        "variables": "d = 455 mm composite insulated rammed earth wall (ρ = 2,100 kg/m³) with 100 mm cork-PCM core: U = 0.33 W/m²·K (ISO 6946), ~14.5-hour thermal lag."
       },
       {
         "name": "Hygroscopic Moisture Buffering Value (MBV)",
@@ -287,7 +284,7 @@
         "zone": "Zone B — Semi-Arid Interior",
         "location": "Médéa / Mascara",
         "recommendation": "Incorporate 100 mm cork thermal break core to meet winter heating balance.",
-        "targetMetric": "U = 0.34 W/m²·K"
+        "targetMetric": "U = 0.33 W/m²·K"
       },
       {
         "zone": "Zone C — Saharan Vernacular",
@@ -304,11 +301,10 @@
       "Integrate horizontal lime-stabilized erosion check courses every 900 mm vertically."
     ],
     "precedent": {
-      "project": "Haus Rauch (Schlins) & Nk’Mip Desert Cultural Centre",
-      "architect": "Martin Rauch / Boltshauser Architekten",
-      "location": "Vorarlberg, Austria / BC, Canada",
-      "comparison": "Benchmark for load-bearing rammed earth thermal lag (14h) and erosion check courses; enhanced for Algeria with a 100 mm cork-PCM thermal break core.",
-      "photo": "kdp-export/precedents/prec_haus_rauch.jpg"
+      "name": "Haus Rauch (2008) & Nk'Mip Desert Cultural Centre (2006)",
+      "architect": "Boltshauser Architekten & Martin Rauch (Haus Rauch) / Hotson Bakker Boniface Haden, now DIALOG (Nk'Mip)",
+      "location": "Schlins, Vorarlberg, Austria / Osoyoos, BC, Canada",
+      "summary": "Contrasts 450 mm unstabilized site-excavated load-bearing rammed earth with 50 mm internal reed insulation (Haus Rauch) against an 80 m × 600 mm cement-stabilized insulated rammed earth wall rated at R-33 (Nk'Mip)."
     }
   },
   "passive-radiative-cooling-vault": {
@@ -316,7 +312,7 @@
       {
         "name": "Net Sub-Ambient Radiative Cooling Power",
         "formula": "P<sub>net</sub>(T<sub>s</sub>) = P<sub>rad</sub>(T<sub>s</sub>) − P<sub>atm</sub>(T<sub>amb</sub>) − P<sub>sun</sub> − P<sub>cond+conv</sub>",
-        "variables": "BaSO₄ / PTFE photonic coating: solar reflectance ρ<sub>sol</sub> = 0.96, atmospheric window (8–13 μm) emissivity ε<sub>LW</sub> = 0.95."
+        "variables": "BaSO₄ photonic coating: solar reflectance ρsol = 0.96, atmospheric window (8–13 μm) emissivity εLW = 0.95; daytime cooling flux ~92 W/m²."
       },
       {
         "name": "Capillary Vault Radiant Heat Absorption",
@@ -382,11 +378,10 @@
       "Route vault thrust into perimeter reinforced concrete ring beams."
     ],
     "precedent": {
-      "project": "Pines Calyx Rammed-Chalk Catalan Vaults & SkyCool Systems",
-      "architect": "Helionix Designs / Stanford Radiative Group",
-      "location": "Dover, UK / California, USA",
-      "comparison": "Combines thin-shell Catalan vault acoustics and thermal mass with photonic BaSO₄ sub-ambient sky radiation (ε = 0.95) for silent capillary ceiling cooling.",
-      "photo": "kdp-export/precedents/prec_pines_calyx.jpg"
+      "name": "The Pines Calyx (2006), SkyCool Systems (2014–2017) & Purdue BaSO₄ Paint (2021)",
+      "architect": "Helionix Designs & MIT Masonry Research Group (Ochsendorf, Ramage, Lau) / Stanford Univ. (Fan, Raman, Goldstein) / Purdue Univ. (X. Ruan)",
+      "location": "Dover, UK / Stanford, CA & West Lafayette, IN, USA",
+      "summary": "Combines rammed-chalk walls and 12 m thin-shell Catalan tile vaults (Pines Calyx) with two distinct radiative cooling benchmarks: Stanford's multilayer optical film (SkyCool, 3–5 °C sub-ambient) and Purdue's ultra-white BaSO₄ paint (98.1% reflectance, ε = 0.95)."
     }
   },
   "geothermal-eahe-solar-chimney": {
@@ -394,7 +389,7 @@
       {
         "name": "Earth-to-Air Heat Exchanger (EAHE) Exponential Attenuation",
         "formula": "T<sub>air</sub>(L) = T<sub>soil</sub> + (T<sub>in</sub> − T<sub>soil</sub>) · exp(−(U<sub>pipe</sub> · π · D · L) / (ṁ<sub>a</sub> · c<sub>p,a</sub>))",
-        "variables": "D = 250 mm antimicrobial HDPE, L = 35 m buried at 3.2 m depth (T<sub>soil</sub> = 18.5°C), attenuating +38°C intake to +21.4°C."
+        "variables": "D = 250 mm antimicrobial HDPE, L = 35 m buried at 3.2 m depth (T<sub>soil</sub> = 18.5°C), attenuating +39.5°C intake to +21.4°C."
       },
       {
         "name": "Solar Chimney Buoyancy Mass Flow Rate",
@@ -437,7 +432,7 @@
         "zone": "Zone A — Coastal Mediterranean",
         "location": "Mostaganem / Skikda",
         "recommendation": "Maintain 2% pipe slope to condensate sump pit because humid sea air condenses inside −3.2 m tubes.",
-        "targetMetric": "ΔT = −16.6 K intake"
+        "targetMetric": "ΔT = −18.1 K intake"
       },
       {
         "zone": "Zone B — High Plateau",
@@ -460,11 +455,10 @@
       "Insulate solar chimney rear wall with 100 mm rockwool to avoid heat transfer back into occupied rooms."
     ],
     "precedent": {
-      "project": "Torrent Research Centre & ZCB Zero Carbon Building",
-      "architect": "Abhikram / Ronald Lu & Partners",
-      "location": "Ahmedabad, India / Hong Kong",
-      "comparison": "Classic passive downdraught & earth-air labyrinth benchmarks; calibrated here at −3.2 m calcareous soil depth with antimicrobial HDPE conduits and solar chimney extraction.",
-      "photo": "kdp-export/precedents/prec_torrent_centre.jpg"
+      "name": "Torrent Research Centre (1997–2002) & CIC Zero Carbon Building (2012)",
+      "architect": "Abhikram Architects with Brian Ford & Associates / Ronald Lu & Partners with Arup (for CIC)",
+      "location": "Ahmedabad, India / Kowloon Bay, Hong Kong",
+      "summary": "Torrent Research Centre benchmarks Passive Downdraught Evaporative Cooling (PDEC) via evaporative inlet towers and exhaust stacks, while CIC Zero Carbon Building pairs cross-ventilation, roof wind catchers, an earth cooling tube, HVLS fans, PV, and biodiesel tri-generation."
     }
   },
   "mass-timber-clt-thermodynamics": {
@@ -472,12 +466,12 @@
       {
         "name": "Greenhouse Buffer Solar Gain & Night Purge",
         "formula": "Q<sub>buffer</sub> = I<sub>sol</sub> · A<sub>glass</sub> · g<sub>eff</sub> − U<sub>ext</sub> · A<sub>glass</sub> · (T<sub>buf</sub> − T<sub>ext</sub>) − Q<sub>vent</sub>",
-        "variables": "1,400 mm glazed buffer acts as winter solar pre-heater (+8°C above ambient) and summer vented shade."
+        "variables": "1,200 mm glazed buffer acts as winter solar pre-heater (+8°C above ambient) and summer vented shade."
       },
       {
         "name": "Biogenic Carbon Sequestration Balance",
         "formula": "C<sub>net</sub> = C<sub>embodied,A1-A3</sub> − C<sub>biogenic,CLT</sub>",
-        "variables": "5-ply CLT (180 mm) sequesters approx. −720 kgCO<sub>2</sub>e/m<sup>3</sup>, achieving net carbon-negative structure."
+        "variables": "5-ply CLT (180 mm) holds ~675–720 kgCO₂e/m³ temporary biogenic carbon (EN 16449 Module A1–A3); wall U = 0.19 W/m²·K (ISO 6946 §6.9.4)."
       }
     ],
     "assembly": [
@@ -538,11 +532,10 @@
       "Protect exposed interior CLT against UV yellowing with water-based silicate oil."
     ],
     "precedent": {
-      "project": "Tamedia Office Building & Dalston Works CLT Housing",
-      "architect": "Shigeru Ban / Waugh Thistleton Architects",
-      "location": "Zurich, Switzerland / London, UK",
-      "comparison": "Illustrates precision CNC mass-timber joinery and −720 kgCO₂e/m³ biogenic carbon storage, paired with a Mediterranean ventilated greenhouse buffer.",
-      "photo": "kdp-export/precedents/prec_tamedia_zurich.jpg"
+      "name": "Tamedia Office Building (2013) & Dalston Works (2017)",
+      "architect": "Shigeru Ban Architects with Creation Holz (H. Blumer) / Waugh Thistleton Architects with Ramboll",
+      "location": "Zurich, Switzerland / Hackney, London, UK",
+      "summary": "Tamedia showcases precision CNC-milled glulam post-and-beam framing with hardwood dowels, while Dalston Works is a 10-storey load-bearing CLT residential building using 3,852 m³ of CLT (~675 kgCO₂/m³ temporary biogenic carbon storage per EN 16449 Module A1–A3)."
     }
   },
   "kinetic-parametric-shading-physics": {
@@ -616,11 +609,10 @@
       "Include manual override switches per office bay for occupant agency."
     ],
     "precedent": {
-      "project": "Al Bahar Towers Dynamic Origami Mashrabiya",
-      "architect": "Aedas Architects",
-      "location": "Abu Dhabi, UAE",
-      "comparison": "Iconic precedent for solar-tracking dynamic facade shading cutting solar gain by &gt; 50%; scaled down here to low-maintenance modular architectural louvers.",
-      "photo": "kdp-export/precedents/prec_al_bahar.jpg"
+      "name": "Al Bahr Towers (2012–2013)",
+      "architect": "Aedas Architects (now AHR) with Arup (Facade Engineering) & Diar Consult",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "summary": "Two 25-storey towers clad in 2,098 automated sun-tracking PTFE mashrabiya units (1,049 per tower) that reduce facade solar gain by approximately 50% and operational carbon emissions by up to 40% (~1,750 tCO₂/yr)."
     }
   },
   "modern-courtyard-bioclimatic-physics": {
@@ -659,8 +651,8 @@
         "rValue": "0.12"
       },
       {
-        "layer": "04 Windcatcher Tower",
-        "material": "Insulated Masonry Malqaf Shaft",
+        "layer": "04 Ventilation Shaft",
+        "material": "Insulated Masonry Stack / Chebek Skylight Shaft",
         "thicknessMm": "250",
         "lambda": "0.600",
         "rValue": "0.42"
@@ -687,18 +679,17 @@
       }
     ],
     "designChecklist": [
-      "Orient windcatcher (Malqaf) scoop toward prevailing summer NW/NE cooling breeze.",
+      "Orient high-level skylight vents (chebek) and windward scoops toward prevailing summer NW/NE cooling breezes.",
       "Position operable low courtyard doors opposite high leeward clerestory vents for cross-purge.",
       "Specify high-albedo (ρ ≥ 0.72) lime wash on upper courtyard walls to bounce diffuse daylight downward.",
       "Recirculate basin water via 15 W solar DC pump to prevent stagnation and boost evaporation.",
       "Plant deciduous climbing vines or bitter-orange trees for summer shade and winter sun."
     ],
     "precedent": {
-      "project": "Ghardaïa M’zab Vernacular & House in Serra d’Almos",
-      "architect": "Studio Anne Holtrop / Ravetllat-Ribas / North African Vernacular",
-      "location": "M’zab Valley, Algeria / Catalonia, Spain",
-      "comparison": "Synthesizes Algerian courtyard aspect ratios (H/W = 1.4) and evaporative water basins with contemporary minimalist glazing and Malqaf windcatchers.",
-      "photo": "kdp-export/precedents/prec_ghardaia_mzab.jpg"
+      "name": "M'zab Valley Vernacular (Ghardaïa, UNESCO World Heritage)",
+      "architect": "Historic Mozabite Desert Vernacular Architecture",
+      "location": "Ghardaïa Province, Algerian Sahara",
+      "summary": "Compact two-storey earthen and stone dwellings along narrow shaded alleys (2–2.5 m), organized around an inward-looking central room (ouastadar) beneath a latticed skylight opening (chebek) for privacy, daylight, and stack ventilation."
     }
   },
   "solar-envelope-bipv-international": {
@@ -706,7 +697,7 @@
       {
         "name": "BIPV Temperature-Derated Power Output",
         "formula": "P<sub>pv</sub> = G<sub>inc</sub> · A<sub>pv</sub> · η<sub>stc</sub> · [1 − β<sub>T</sub> · (T<sub>cell</sub> − 25°C)]",
-        "variables": "β<sub>T</sub> = −0.34%/°C (N-type TOPCon/HJT); rear-ventilated 80 mm air gap lowers T<sub>cell</sub> by 14°C."
+        "variables": "βT = −0.34%/°C (N-type TOPCon/HJT); rear-ventilated 100 mm air gap lowers Tcell by up to 14°C; backing wall U = 0.20 W/m²·K (ISO 6946 §6.9.4)."
       },
       {
         "name": "Self-Consumption & Net-Zero Balance",
@@ -725,7 +716,7 @@
       {
         "layer": "02 Rear Cooling Gap",
         "material": "Open Chimney Ventilation Cavity",
-        "thicknessMm": "80",
+        "thicknessMm": "100",
         "lambda": "Convective",
         "rValue": "0.18"
       },
@@ -748,7 +739,7 @@
       {
         "zone": "Zone A — Coastal Mediterranean",
         "location": "Mostaganem / Algiers",
-        "recommendation": "Tilt rooftop BIPV at 30°–32° south for optimal annual yield (1,680 kWh/kWp·yr).",
+        "recommendation": "Tilt rooftop BIPV at 30°–32° south for optimal annual yield (~1,680 kWh/kWp·yr rooftop; vertical facades ~900–1,100 kWh/kWp·yr).",
         "targetMetric": "1,680 kWh/kWp"
       },
       {
@@ -772,11 +763,10 @@
       "Pair generation profile with daytime heat-pump/DHW thermal storage for &gt; 65% self-consumption."
     ],
     "precedent": {
-      "project": "Copenhagen International School & SwissTech Convention Center",
-      "architect": "C.F. Møller / Richter Dahl Rocha",
+      "name": "Copenhagen International School (2013–2017) & SwissTech Convention Center (2014)",
+      "architect": "C.F. Møller Architects (SolarLab / Kromatix) / Richter Dahl Rocha & Associés (Solaronix)",
       "location": "Copenhagen, Denmark / Lausanne, Switzerland",
-      "comparison": "Demonstrates colored/satin-textured BIPV facade integration without visual glare, achieving high architectural craft alongside 1,680+ kWh/kWp·yr generation.",
-      "photo": "kdp-export/precedents/prec_copenhagen_bipv.jpg"
+      "summary": "CIS Nordhavn integrates 12,000 angled bluish-green Kromatix BIPV panels (720 kWp, ~270–300 MWh/yr or ~372–417 kWh/kWp·yr); SwissTech integrates 250–300 m² of vertical west-facing Solaronix DSSC glazing (~1,000 kWh/kWp·yr)."
     }
   },
   "passive-envelope-thermodynamics": {
@@ -850,11 +840,10 @@
       "Calibrate south overhang depth for exact project latitude using solar path diagram."
     ],
     "precedent": {
-      "project": "2226 Lustenau (Zero-HVAC Building)",
+      "name": "2226 Lustenau (Zero-HVAC Office Building, 2013)",
       "architect": "Baumschlager Eberle Architekten",
       "location": "Lustenau, Austria",
-      "comparison": "Proves that high thermal inertia masonry + continuous exterior insulation + automated vent geometry maintains 22°C–26°C year-round without mechanical heating or chillers.",
-      "photo": "kdp-export/precedents/prec_2226_lustenau.jpg"
+      "summary": "Operates without mechanical heating, cooling, or ventilation using a 760 mm monolithic double-leaf hollow clay brick envelope (U ≈ 0.12 W/m²·K, without exterior insulation) and sensor-automated window vents maintaining 22 °C–26 °C year-round."
     }
   },
   "whole-life-carbon-circularity": {
@@ -866,8 +855,8 @@
       },
       {
         "name": "Design for Disassembly (DfD) Circularity Index",
-        "formula": "MCI = 1 − (0.9 / LFI)",
-        "variables": "Reversible dry bolted steel-timber connectors raise Material Circularity Indicator above 0.78."
+        "formula": "MCI = 1 − LFI × F(X) ,   F(X) = 0.9 / X",
+        "variables": "Where LFI is the Linear Flow Index and X is the product utility factor (Ellen MacArthur Foundation methodology); reversible dry-bolted connectors maximize reuse."
       }
     ],
     "assembly": [
@@ -928,11 +917,10 @@
       "Design adaptable 6.0 m × 6.0 m structural grid to support future programmatic conversion."
     ],
     "precedent": {
-      "project": "Circular Building Pavilion & Madaster Material Passport",
-      "architect": "Arup / 3XN GXN",
-      "location": "London, UK / Amsterdam, Netherlands",
-      "comparison": "Sets the benchmark for reversible bolted connections (Design for Disassembly) and Material Circularity Index (MCI &gt; 0.78).",
-      "photo": "kdp-export/precedents/prec_circular_building.jpg"
+      "name": "The Circular Building (2016), Madaster (2017) & Circle House",
+      "architect": "Arup, Built Environment Trust, Frener & Reifer & BAM / T. Rau & S. Oberhuber (Madaster) / 3XN GXN (Circle House)",
+      "location": "London, UK / Netherlands / Lisbjerg, Denmark",
+      "summary": "Benchmarks Design for Disassembly with reversible bolted connections and building material passports (Arup), digital material registries (Madaster), and Circle House social housing targeting 90% high-value material reuse (3XN/GXN)."
     }
   },
   "educational-morphology-acoustics": {
@@ -951,10 +939,10 @@
     "assembly": [
       {
         "layer": "01 Roof Clerestory",
-        "material": "North-Facing Sawtooth Glulam + Acoustic Deck",
-        "thicknessMm": "240",
+        "material": "Sawtooth Glulam Roof Deck + 160 mm Wood-Fiber Insulation",
+        "thicknessMm": "160 (insul.) / 240",
         "lambda": "0.038",
-        "rValue": "4.20"
+        "rValue": "4.21"
       },
       {
         "layer": "02 Ceiling Absorption",
@@ -965,10 +953,10 @@
       },
       {
         "layer": "03 Classroom Envelope",
-        "material": "Insulated Cavity Brick + Acoustic Wall Panels",
-        "thicknessMm": "320",
+        "material": "Insulated Cavity Brick + 120 mm Mineral Wool Core",
+        "thicknessMm": "120 (insul.) / 320",
         "lambda": "0.040",
-        "rValue": "2.80"
+        "rValue": "3.00"
       },
       {
         "layer": "04 Floor Finish",
@@ -1006,11 +994,10 @@
       "Provide automated CO₂-triggered high-level night-purge clerestory actuators."
     ],
     "precedent": {
-      "project": "Gando Primary School & Lycée Schorge",
-      "architect": "Diébédo Francis Kéré (Pritzker Laureate)",
+      "name": "Gando Primary School (2001) & Lycée Schorge (2014–2016)",
+      "architect": "Kéré Architecture — Diébédo Francis Kéré (2022 Pritzker Laureate)",
       "location": "Gando & Koudougou, Burkina Faso",
-      "comparison": "Masterclass in passive school cross-ventilation, overhanging double-roof thermal buffers, and diffuse glare-free classroom daylighting.",
-      "photo": "kdp-export/precedents/prec_gando_school.jpg"
+      "summary": "Passive schools built with local compressed clay and laterite masonry walls beneath elevated, overhanging corrugated metal double roofs that shade ceilings and drive natural stack ventilation and glare-free daylighting."
     }
   },
   "ventilated-facade-skins": {
@@ -1037,7 +1024,7 @@
       {
         "layer": "02 Chimney Air Gap",
         "material": "Continuous Ventilated Cavity",
-        "thicknessMm": "50",
+        "thicknessMm": "60",
         "lambda": "Convective",
         "rValue": "0.18"
       },
@@ -1067,7 +1054,7 @@
         "zone": "Zone B — High Winds / Highlands",
         "location": "Constantine / Tiaret",
         "recommendation": "Keep open joint widths ≤ 8 mm and verify wind-uplift bracket spacing per Eurocode 1.",
-        "targetMetric": "U = 0.25 W/m²·K"
+        "targetMetric": "U = 0.26 W/m²·K"
       },
       {
         "zone": "Zone C — Arid Sandstorm Zones",
@@ -1084,11 +1071,10 @@
       "Verify horizontal fire cavity barriers at every floor slab line per local fire codes."
     ],
     "precedent": {
-      "project": "Fondation Jérôme Seydoux-Pathé & Ceramic Rainscreen Studies",
-      "architect": "Renzo Piano Building Workshop",
-      "location": "Paris, France / Mediterranean Basin",
-      "comparison": "Demonstrates ventilated double-skin ceramic louver rainscreens that cut direct facade solar transmission by 48% via open-joint chimney convection.",
-      "photo": "kdp-export/precedents/prec_piano_terracotta.jpg"
+      "name": "Rue de Meaux Housing (1987–1991) & Potsdamer Platz (Berlin)",
+      "architect": "Renzo Piano Building Workshop (RPBW)",
+      "location": "Paris, France / Berlin, Germany",
+      "summary": "Double-skin ventilated rainscreen facades using fired terracotta tiles and ceramic cladding mounted on supporting subframes for solar shading, durability, and rear cavity convection."
     },
     "heroOverride": "kdp-export/precedents/PLATE_15_2_Terracotta_Rainscreen.jpg"
   },
@@ -1097,12 +1083,12 @@
       {
         "name": "Surface Urban Heat Island (SUHI) Radiative Balance",
         "formula": "T<sub>surf</sub> ∝ (1 − ρ<sub>albedo</sub>) · I<sub>sol</sub> − ε · σ · T<sub>surf</sub><sup>4</sup> − LE<sub>evap</sub>",
-        "variables": "Increasing urban paving albedo from ρ = 0.15 (asphalt) to ρ = 0.65 (limestone) drops surface T by 12°C–16°C."
+        "variables": "Increasing urban paving albedo from ρ = 0.15 (asphalt) to ρ = 0.62 (limestone) drops surface T by 12°C–16°C and peak air T by ~1.9°C–3.8°C."
       },
       {
         "name": "Physiological Equivalent Temperature (PET) Reduction",
         "formula": "ΔPET = f(ΔT<sub>mrt</sub>, Δv<sub>wind</sub>, ΔRH)",
-        "variables": "Combining permeable paving, tree canopy (LAI = 3.5), and street canyons cuts outdoor PET by 7.5°C."
+        "variables": "Combining permeable paving (ρ = 0.62), tree canopy (LAI = 3.5), and street canyons lowers shaded outdoor PET by up to 7.5°C."
       }
     ],
     "assembly": [
@@ -1163,11 +1149,10 @@
       "Specify native drought-tolerant flora (Olea europaea, Ceratonia siliqua, Lavandula) with zero turfgrass."
     ],
     "precedent": {
-      "project": "Barcelona Superilles (Superblocks) & Athens Cool Paving Initiative",
-      "architect": "BCN Ecologia / University of Athens",
+      "name": "Barcelona Superilles (Superblocks) & Flisvos Park Cool Paving (2012)",
+      "architect": "BCNecologia (Salvador Rueda) / M. Santamouris et al., University of Athens",
       "location": "Barcelona, Spain / Athens, Greece",
-      "comparison": "Empirical proof that high-albedo permeable limestone paving (ρ = 0.62) + tree canopy cuts outdoor Physiological Equivalent Temperature (PET) by 7.5°C.",
-      "photo": "kdp-export/precedents/prec_barcelona_superilles.jpg"
+      "summary": "Urban block greening and traffic calming paired with high-albedo reflective cool paving proven in Flisvos Park field measurements to reduce surface temperature by 12 K and peak ambient air temperature by 1.9 K (Building and Environment 53:128–136)."
     },
     "heroOverride": "kdp-export/precedents/PLATE_16_2_Urban_Morphology.jpg"
   },
@@ -1176,12 +1161,12 @@
       {
         "name": "Hemp-Lime Moisture Buffering & Carbon Sequestration",
         "formula": "MBV<sub>hemp</sub> = 2.45 g/(m<sup>2</sup>·%RH) ,   C<sub>net</sub> = −108 kgCO<sub>2</sub>e/m<sup>3</sup>",
-        "variables": "300 mm monolithic hempcrete (ρ = 330 kg/m³) acts as vapor-open hygroscopic buffer and carbon-negative wall core."
+        "variables": "320 mm monolithic hempcrete (ρ = 330 kg/m³) with embedded 140×60 mm Douglas fir studs (@ 600 mm c/c) gives U = 0.21 W/m²·K (calculated per ISO 6946)."
       },
       {
         "name": "Thermochromic Hydrogel Lower Critical Solution Temp (LCST)",
         "formula": "τ<sub>sol</sub>(T &lt; 28°C) = 0.72  →  τ<sub>sol</sub>(T &gt; 32°C) = 0.19",
-        "variables": "PNIPAM-hydrogel interlayer autonomously transitions from transparent to light-scattering milky state above LCST = 30.5°C."
+        "variables": "PNIPAm-hydrogel interlayer transitions from transparent below LCST = 28.0°C to light-scattering milky state above 32.0°C."
       }
     ],
     "assembly": [
@@ -1195,30 +1180,30 @@
       {
         "layer": "02 Carbon-Negative Core",
         "material": "Cast-in-Situ Monolithic Hempcrete (330 kg/m³)",
-        "thicknessMm": "300",
+        "thicknessMm": "320",
         "lambda": "0.068",
-        "rValue": "4.41"
+        "rValue": "4.71"
       },
       {
         "layer": "03 Timber Stud Frame",
         "material": "Kiln-Dried Douglas Fir Structural Grid",
         "thicknessMm": "140×60",
         "lambda": "0.130",
-        "rValue": "Thermal Bridge Free"
+        "rValue": "Thermally Broken Junction"
       },
       {
         "layer": "04 Interior Finish",
         "material": "Vapor-Open Clay-Lime Skim Plaster",
-        "thicknessMm": "15",
+        "thicknessMm": "20",
         "lambda": "0.650",
-        "rValue": "0.02"
+        "rValue": "0.03"
       }
     ],
     "climateCalibration": [
       {
         "zone": "Zone A — Coastal Mediterranean",
         "location": "Mostaganem / Algiers",
-        "recommendation": "Pair vapor-open hempcrete with 32°C LCST thermochromic glazing on West/South apertures.",
+        "recommendation": "Pair 320 mm vapor-open hempcrete with 28.0°C LCST thermochromic glazing on West/South apertures.",
         "targetMetric": "U = 0.21 W/m²·K"
       },
       {
@@ -1242,11 +1227,10 @@
       "Provide 20 mm breathable shadow-gap reveals around timber window bucks."
     ],
     "precedent": {
-      "project": "Marks & Spencer Cheshire Oaks + Adnams Distribution Bio-Envelope",
-      "architect": "Mole Architects / Architype",
-      "location": "United Kingdom (2012–2024 Benchmarks)",
-      "comparison": "Demonstrates full-scale monolithic hemp-lime moisture buffering (MBV &gt; 2.2) and net-negative wall carbon, upgraded here with autonomous thermochromic hydrogel glazing for Mediterranean solar peaks.",
-      "photo": "kdp-export/precedents/prec_hempcrete_uk.jpg"
+      "name": "Marks & Spencer Cheshire Oaks (2012) & Adnams Distribution Centre (2006)",
+      "architect": "Aukett Fitzroy Robinson (now Aukett Swanke)",
+      "location": "Ellesmere Port & Reydon (Southwold), United Kingdom",
+      "summary": "Cast-in-situ Tradical Hemcrete infill (Adnams, >150 t CO₂ sequestered) and prefabricated Hemclad hemp-lime panels (M&S, 2,600 m², ~340 t CO₂ saved), demonstrating carbon-negative bio-composite wall envelopes and strong hygrothermal buffering."
     }
   }
 }

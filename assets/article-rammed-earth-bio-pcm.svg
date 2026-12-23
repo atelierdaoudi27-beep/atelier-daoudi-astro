@@ -218,7 +218,7 @@
   <text x="390" y="462" fill="#01579b" font-family="'Courier New', monospace" font-size="11" font-weight="bold">STABILIZED INDOOR MICROCLIMATE METRICS</text>
   <text x="390" y="482" fill="#2c3e50" font-family="Arial, sans-serif" font-size="10.5">Operative Temperature: <tspan fill="#009432" font-weight="bold">T_op = 23.5°C ± 0.8°C (Constant Zero-Energy)</tspan></text>
   <text x="390" y="500" fill="#2c3e50" font-family="Arial, sans-serif" font-size="10.5">Relative Humidity Buffer: <tspan fill="#0288d1" font-weight="bold">48% – 52% RH (Hygroscopic MBV 2.4 g/m²·%RH)</tspan></text>
-  <text x="390" y="518" fill="#2c3e50" font-family="Arial, sans-serif" font-size="10.5">Thermal Comfort Compliance: <tspan font-weight="bold">ISO 52016-1 / EN 16798-1 Category I (PMV ±0.15)</tspan></text>
+  <text x="390" y="518" fill="#2c3e50" font-family="Arial, sans-serif" font-size="10.5">Thermal Comfort Compliance: <tspan font-weight="bold">ISO 6946 / EN 16798-1 Category I (PMV ±0.15)</tspan></text>
   <text x="390" y="536" fill="#2c3e50" font-family="Arial, sans-serif" font-size="10.5">Acoustic &amp; Draft Integrity: <tspan fill="#795548" font-weight="bold">Natural Draft DR &lt; 4% · Zero Mechanical Chiller Noise</tspan></text>
 
   <!-- CAD DIMENSION CALLOUTS (ISO Metric mm) -->
@@ -255,7 +255,7 @@
   <!-- FOOTER TECHNICAL SPECIFICATIONS & TECTONIC LEGEND -->
   <g id="footer-legend">
     <rect x="35" y="720" width="1130" height="65" fill="#ffffff" fill-opacity="0.94" stroke="#d5cfbe" stroke-width="1"/>
-    <text x="50" y="738" fill="#2c3e50" font-family="'Courier New', monospace" font-size="9" font-weight="bold">COMPONENT TECTONICS &amp; PHYSICAL PERFORMANCE SPECIFICATIONS (ISO 52016-1 / DIN 4108-2 / DETAIL GREEN):</text>
+    <text x="50" y="738" fill="#2c3e50" font-family="'Courier New', monospace" font-size="9" font-weight="bold">COMPONENT TECTONICS &amp; PHYSICAL PERFORMANCE SPECIFICATIONS (ISO 6946 / DIN 4108-2 / DETAIL GREEN):</text>
     <text x="50" y="753" fill="#57606f" font-family="Arial, sans-serif" font-size="8.5">① Monolithic Stabilized Rammed Earth (Pisé): 500mm hydraulic lime-stabilized earth (ρ = 2,150 kg/m³, λ = 0.85 W/m·K, C_v = 1,950 kJ/m³·K, φ = 14.2 h, f = 0.03)</text>
     <text x="50" y="768" fill="#57606f" font-family="Arial, sans-serif" font-size="8.5">② Micro-Encapsulated Bio-PCM Layer: 25mm extruded clay tiles with vegetable fatty-acid esters (T_m = 23.5°C, ΔH_f = 210 kJ/kg, isothermal latent heat sink)</text>
     <text x="50" y="780" fill="#795548" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">③ Hygroscopic Render: 20mm unbaked earth &amp; lime plaster (MBV = 2.4 g/m²·%RH) · ④ Shading: 1,800mm Douglas Fir Brise-Soleil (65° summer cutoff)</text>

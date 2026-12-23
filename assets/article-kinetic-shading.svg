@@ -47,7 +47,7 @@
     <line x1="380" y1="72" x2="280" y2="72" stroke="#4a5568" stroke-width="2"/>
     <line x1="380" y1="230" x2="280" y2="230" stroke="#4a5568" stroke-width="2"/>
     <line x1="280" y1="72" x2="280" y2="230" stroke="#4a5568" stroke-width="2"/>
-    <text x="240" y="150" fill="#4a5568" font-family="'Courier New', monospace" font-size="9" transform="rotate(-90 240 150)">700mm CAVITY AIR BUFFER</text>
+    <text x="240" y="150" fill="#4a5568" font-family="'Courier New', monospace" font-size="9" transform="rotate(-90 240 150)">400mm CAVITY AIR BUFFER</text>
 
     <!-- Kinetic Module Closed (Summer State: 72° cut-off) -->
     <!-- Louver 1 folded outward -->
@@ -69,7 +69,7 @@
     <!-- Micro-climate note -->
     <rect x="0" y="270" width="460" height="70" fill="#ffffff" fill-opacity="0.8" stroke="#dcd9cc" rx="4"/>
     <text x="15" y="292" fill="#1e242b" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Thermodynamic Surface Decoupling:</text>
-    <text x="15" y="310" fill="#4a5568" font-family="Arial, sans-serif" font-size="11">The 700mm ventilated air gap dissipates up to 65% of solar heat before it reaches</text>
+    <text x="15" y="310" fill="#4a5568" font-family="Arial, sans-serif" font-size="11">The 400mm ventilated air gap dissipates up to 65% of solar heat before it reaches</text>
     <text x="15" y="326" fill="#4a5568" font-family="Arial, sans-serif" font-size="11">the curtain wall glass, effectively neutralizing thermal bridging.</text>
   </g>
 

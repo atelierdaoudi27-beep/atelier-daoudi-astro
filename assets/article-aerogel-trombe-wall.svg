@@ -252,8 +252,8 @@
   <!-- FOOTER TECHNICAL SPECIFICATIONS & TECTONIC LEGEND -->
   <g id="footer-legend">
     <rect x="35" y="720" width="1130" height="65" fill="#ffffff" fill-opacity="0.94" stroke="#cbd5e1" stroke-width="1"/>
-    <text x="50" y="738" fill="#0f172a" font-family="'Courier New', monospace" font-size="9" font-weight="bold">COMPONENT TECTONICS &amp; PHYSICAL PERFORMANCE SPECIFICATIONS (ISO 52016-1 / DIN 4108-2 / DETAIL GREEN):</text>
-    <text x="50" y="753" fill="#475569" font-family="Arial, sans-serif" font-size="8.5">① Translucent Silica Aerogel Unit: 40mm granular aerogel (λ = 0.017 W/m·K, U = 0.38 W/m²·K, g = 0.58, T_v = 0.65 glare-free diffuse daylight)</text>
+    <text x="50" y="738" fill="#0f172a" font-family="'Courier New', monospace" font-size="9" font-weight="bold">COMPONENT TECTONICS &amp; PHYSICAL PERFORMANCE SPECIFICATIONS (ISO 6946 / DIN 4108-2 / DETAIL GREEN):</text>
+    <text x="50" y="753" fill="#475569" font-family="Arial, sans-serif" font-size="8.5">① Translucent Silica Aerogel Unit: 40mm granular aerogel (λ = 0.016 W/m·K, U = 0.38 W/m²·K, g = 0.58, T_v = 0.65 glare-free diffuse daylight)</text>
     <text x="50" y="768" fill="#475569" font-family="Arial, sans-serif" font-size="8.5">② Bio-PCM Latent Absorber: 80mm organic fatty-acid matrix (T_m = 22.5°C, ΔH_f = 220 kJ/kg, selective coat α = 0.94, ε = 0.05, 11.8h phase lag)</text>
     <text x="50" y="780" fill="#92400e" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold">③ Dual-Mode Fluid Dynamics: Winter thermosiphon (v = 0.45 m/s, T = 33.5°C) &amp; Summer solar chimney purge (ACH = 5.4 h⁻¹) · ④ Shading: 1,600mm Timber Overhang (75° cutoff)</text>
   </g>

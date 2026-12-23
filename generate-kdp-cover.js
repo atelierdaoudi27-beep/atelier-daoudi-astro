@@ -406,7 +406,7 @@ const htmlContent = `<!DOCTYPE html>
           </p>
 
           <div class="back-pillars">
-            <div><strong>01.</strong> 16 Peer-Indexed Bioclimatic Research Dossiers</div>
+            <div><strong>01.</strong> 16 Independent Bioclimatic Research Dossiers</div>
             <div><strong>02.</strong> 1:50 Sections &amp; Exclusive 1:10 Construction Details</div>
             <div><strong>03.</strong> Exclusive: Equations, Millimeter Assemblies &amp; Precedents</div>
             <div><strong>04.</strong> Exclusive: Mediterranean Climate Calibration &amp; Appendix</div>
@@ -432,7 +432,7 @@ const htmlContent = `<!DOCTYPE html>
       <div>
         <div class="front-top-bar">
           <span><strong>ATELIER DAOUDI:</strong> COMPENDIUM VOLUME 01</span>
-          <span class="front-top-badge">PEER-INDEXED RESEARCH</span>
+          <span class="front-top-badge">BIOCLIMATIC RESEARCH</span>
         </div>
 
         <div class="front-header">
@@ -453,7 +453,7 @@ const htmlContent = `<!DOCTYPE html>
             <em>Global Case Studies, Plans &amp; Tectonics.</em>
           </h1>
           <p class="front-subtitle">
-            Curated international case studies, exterior &amp; interior photography, empirical building physics, and millimeter-dimensioned CAD/SVG blueprints.
+            Curated international case studies, illustrative architectural visualizations, empirical building physics, and millimeter-dimensioned CAD/SVG blueprints.
           </p>
         </div>
       </div>
@@ -467,8 +467,8 @@ const htmlContent = `<!DOCTYPE html>
           <img src="${toFileUri('kdp-export/svgs/article-hygromorphic-wood-facade.svg')}" alt="Architectural CAD Blueprint" />
           <div class="front-cad-caption">
             <strong>TECHNICAL CAD SECTIONS</strong><br>
-            Scale 1:50 Metric (mm)<br>
-            ISO 52016-1 / EN 16798-1
+            Schematic CAD Sections &amp; ISO 6946 Details<br>
+            ISO 6946 / EN 16798-1
           </div>
         </div>
       </div>

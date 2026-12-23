@@ -104,7 +104,7 @@
   <!-- North Wall & Venturi Windcatcher: x: 160 to 240 (800mm composite) -->
   <!-- Interior Salon / Living Space: x: 240 to 860 (Span = 6,200 mm) -->
   <!-- South Facade (Porous Terracotta Hydroceramic Screen): x: 860 to 980 (Overall Depth = 400 mm) -->
-  <!-- Solar Cantilever Brise-Soleil Overhang: x: 860 to 1060 (Cantilever = 2,000 mm) -->
+  <!-- Solar Cantilever Brise-Soleil Overhang: x: 860 to 1060 (Cantilever = 1,800 mm) -->
 
   <!-- REINFORCED CONCRETE SLAB ON GRADE (y: 620 to 650) -->
   <rect x="180" y="620" width="800" height="30" fill="url(#concreteHatch)" stroke="#374151" stroke-width="1.5"/>
@@ -209,11 +209,11 @@
   <text x="1100" y="105" fill="#d97706" font-family="'Courier New', monospace" font-size="11" font-weight="bold">SUMMER SOLSTICE NOON SUN (74° ALTITUDE)</text>
   <text x="1100" y="120" fill="#b45309" font-family="'Courier New', monospace" font-size="9">100% Direct Beam Solar Interception</text>
 
-  <!-- Dimension String: Overhang Cantilever = 2,000 mm -->
+  <!-- Dimension String: Overhang Cantilever = 1,800 mm -->
   <line x1="860" y1="180" x2="1080" y2="180" stroke="#92400e" stroke-width="1"/>
   <line x1="860" y1="175" x2="860" y2="185" stroke="#92400e" stroke-width="1.5"/>
   <line x1="1080" y1="175" x2="1080" y2="185" stroke="#92400e" stroke-width="1.5"/>
-  <text x="970" y="172" fill="#92400e" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">OVERHANG CANTILEVER: 2,000 mm</text>
+  <text x="970" y="172" fill="#92400e" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">OVERHANG CANTILEVER: 1,800 mm</text>
 
   <!-- Dimension String: Terracotta Screen Depth = 280 mm -->
   <line x1="880" y1="625" x2="950" y2="625" stroke="#c2410c" stroke-width="1"/>
@@ -253,7 +253,7 @@
     <text x="15" y="18" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">POROUS CERAMIC TECTONICS &amp; EVAPORATIVE PHYSICS</text>
     <text x="15" y="34" fill="#334155" font-family="Arial, sans-serif" font-size="9">• 3D-Printed Terracotta Geometry: Algorithmic Voronoi-gyroid lattice with capillary porosity ε = 28.5%</text>
     <text x="15" y="48" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Hydrogel Composite: Polyacrylamide-alginate matrix retaining 350x dry weight in non-potable rainwater</text>
-    <text x="15" y="62" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Latent Heat of Vaporization: Lv = 2,450 kJ/kg, extracting 320 W/m² heat flux from passing airflow</text>
+    <text x="15" y="62" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Latent Heat of Vaporization: Lv = 2,450 kJ/kg, extracting 286 W/m² heat flux from passing airflow</text>
     <text x="15" y="76" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Operative Cooling Drop: ΔT = -9.2°C under peak sol-air (+38.5°C exterior → +24.2°C supply air)</text>
     <text x="15" y="88" fill="#047857" font-family="'Courier New', monospace" font-size="9" font-weight="bold">ZERO COMPRESSOR ENERGY · ZERO REFRIGERANTS · 100% RECYCLABLE INORGANIC MASS</text>
   </g>
@@ -262,7 +262,7 @@
   <g id="spec-box-2" transform="translate(45, 680)">
     <rect x="0" y="0" width="610" height="95" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
     <rect x="0" y="0" width="6" height="95" fill="#0284c7"/>
-    <text x="15" y="18" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">AERODYNAMIC VENTURI INDUCTION &amp; THERMAL COMFORT (ISO 52016-1 / EN 16798-1)</text>
+    <text x="15" y="18" fill="#0369a1" font-family="'Courier New', monospace" font-size="10" font-weight="bold">AERODYNAMIC VENTURI INDUCTION &amp; THERMAL COMFORT (ISO 6946 / EN 16798-1)</text>
     <text x="15" y="34" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Natural Ventilation Rate: ACH = 5.8 h⁻¹ induced continuously via aerodynamic Venturi throat constriction</text>
     <text x="15" y="48" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Water Consumption: 0.42 L/m²·h during daytime peak (supplied by subterranean 18.5 m³ rainwater cistern)</text>
     <text x="15" y="62" fill="#334155" font-family="Arial, sans-serif" font-size="9">• Thermal Comfort Index: PMV = +0.02, PPD &lt; 5% (EN 16798-1 Category I High-Aspiration Standard)</text>

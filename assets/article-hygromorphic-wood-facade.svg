@@ -175,7 +175,7 @@
   <text x="1035" y="210" fill="#0284c7" font-family="'Courier New', monospace" font-size="9" font-weight="bold">SUPERHYDROPHILIC DEW TRAY</text>
   <text x="1035" y="222" fill="#0369a1" font-family="'Courier New', monospace" font-size="8">Nano-TiO2 Coated Zinc (15° Tilt)</text>
   <text x="1035" y="234" fill="#0369a1" font-family="'Courier New', monospace" font-size="8">Radiation to Cold Sky (ε = 0.94)</text>
-  <text x="1035" y="246" fill="#0891b2" font-family="'Courier New', monospace" font-size="8" font-weight="bold">Yield: 1.15 L/m²·night</text>
+  <text x="1035" y="246" fill="#0891b2" font-family="'Courier New', monospace" font-size="8" font-weight="bold">Yield: 0.75 L/m²·night</text>
 
   <!-- SOUTH CANTILEVERED TIMBER OVERHANG (x: 860 to 1020, 1,600 mm Cantilever) -->
   <text x="890" y="180" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">1,600mm TIMBER OVERHANG</text>
@@ -296,7 +296,7 @@
   <text x="365" y="430" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Thermal Mass Buffer: Honed travertine floor slab &amp; rear limestone core</text>
   <text x="365" y="445" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Natural Buoyancy Cross-Ventilation: 6.2 ACH nocturnal displacement purge</text>
   <text x="365" y="460" fill="#475569" font-family="Arial, sans-serif" font-size="10">• Acoustic Attenuation: R_w + C_tr = 42 dB (Curved wood diffusion)</text>
-  <text x="365" y="480" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">PASSIVHAUS / ISO 52016-1 / EN 16798-1 CATEGORY I COMPLIANT</text>
+  <text x="365" y="480" fill="#c2410c" font-family="'Courier New', monospace" font-size="10" font-weight="bold">PASSIVHAUS / ISO 6946 / EN 16798-1 CATEGORY I COMPLIANT</text>
 
   <!-- Airflow Streamlines across the Salon (Night Mode Purge) -->
   <path d="M 880 540 Q 600 560 300 585" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowCoolAir)"/>
@@ -364,14 +364,14 @@
     <!-- Column 3: Bioclimatic Dew & Airflow -->
     <text x="630" y="718" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">3. ATMOSPHERIC DEW &amp; AERODYNAMICS</text>
     <text x="630" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">Condensation Collector: Nano-TiO2 Zinc (ε = 0.94)</text>
-    <text x="630" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Atmospheric Dew Harvest: 1.15 L/m²·night</text>
+    <text x="630" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">Atmospheric Dew Harvest: 0.75 L/m²·night</text>
     <text x="630" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">Natural Purge Airflow: 6.2 ACH (v = 0.55 m/s)</text>
     <text x="630" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Sub-grade Cistern Storage: 16.0 m³ Rain/Dew</text>
 
     <!-- Column 4: Standards Compliance -->
     <text x="920" y="718" fill="#c2410c" font-family="'Courier New', monospace" font-size="9" font-weight="bold">4. INSTITUTIONAL COMPLIANCE</text>
     <text x="920" y="732" fill="#334155" font-family="'Courier New', monospace" font-size="8">EN 16798-1 Category I (PPD &lt; 5%)</text>
-    <text x="920" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">ISO 52016-1 Dynamic Thermal Calc</text>
+    <text x="920" y="744" fill="#334155" font-family="'Courier New', monospace" font-size="8">ISO 6946 Dynamic Thermal Calc</text>
     <text x="920" y="756" fill="#334155" font-family="'Courier New', monospace" font-size="8">DIN 4108-3 Hygrothermal Validation</text>
     <text x="920" y="768" fill="#334155" font-family="'Courier New', monospace" font-size="8">Detail Magazine / ArchDaily Standards</text>
   </g>

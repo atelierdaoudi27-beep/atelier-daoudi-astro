@@ -79,7 +79,7 @@
   <!-- Rear Ventilation Air Cavity (Airflow Arrows) -->
   <path d="M 625,640 Q 640,550 635,475" fill="none" stroke="#75b5a0" stroke-width="3" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
   <path d="M 760,575 Q 775,485 770,410" fill="none" stroke="#75b5a0" stroke-width="3" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
-  <text x="660" y="665" fill="#24453b" font-family="'Courier New', monospace" font-size="11" font-weight="bold">CONVECTIVE COOLING CAVITY (150mm AIRFLOW)</text>
+  <text x="660" y="665" fill="#24453b" font-family="'Courier New', monospace" font-size="11" font-weight="bold">CONVECTIVE COOLING CAVITY (100mm AIRFLOW)</text>
 
   <!-- Technical Callouts & Dimensions -->
   <!-- Left Callout: Roof -->

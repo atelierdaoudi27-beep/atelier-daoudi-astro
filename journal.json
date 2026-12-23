@@ -498,17 +498,17 @@
       "title": "Vapor-Open Hemp-Lime (Hempcrete) Envelope & Passive Thermochromic Hydrogel Glazing: Carbon-Negative Hygrothermal Buffering & Autonomous Solar Modulation",
       "category": "Bio-Based Hygrothermal Physics & Thermochromic Envelopes",
       "topic": "Passive",
-      "summary": "Coupling a 360mm monolithic vapor-open hemp-lime (hempcrete) bio-composite wall (λ = 0.068 W/m·K, U = 0.18 W/m²·K, φ = 14.6h, MBV = 2.65 g/m²·%RH, -48.5 kg CO₂e/m²) with a 32mm PNIPAm thermochromic hydrogel IGU (T_LCST = 28.0°C): autonomously modulating solar heat gain from g = 0.64 to g = 0.19 (ΔT_sol = 70.3%) with zero electrical power while stabilizing indoor operative comfort at 23.4°C ± 0.5°C under +39.5°C Mediterranean heatwaves.",
+      "summary": "Coupling a 360mm monolithic vapor-open hemp-lime (hempcrete) bio-composite wall (λ = 0.068 W/m·K, U = 0.21 W/m²·K (ISO 6946), φ = 14.6h, MBV = 2.65 g/m²·%RH, -48.5 kg CO₂e/m²) with a 32mm PNIPAm thermochromic hydrogel IGU (T_LCST = 28.0°C): autonomously modulating solar heat gain from g = 0.64 to g = 0.19 (ΔT_sol = 70.3%) with zero electrical power while stabilizing indoor operative comfort at 23.4°C ± 0.5°C under +39.5°C Mediterranean heatwaves.",
       "date": "2026-11-29",
       "readingTime": "12 min read",
-      "dossierNumber": "SPECIAL FEATURE 10 / HEMPCRETE & THERMOCHROMIC GLAZING",
+      "dossierNumber": "DOSSIER 01 · PASSIVE",
       "image": "assets/photo-hempcrete-thermochromic-hero.jpg",
       "imageAlt": "Sculptural two-storey contemporary coastal art gallery built from monolithic textured pale hempcrete walls with pitched matte standing-seam zinc gable roofs, deeply recessed pearlescent thermochromic windows, and wild coastal grasses in morning mist",
       "imageCredit": "Architectural Photography · Bio-Based Hygrothermal Tectonics & Smart Glazing Collection",
       "specs": {
         "Thermodynamic Typology": "Monolithic Vapor-Open Hemp-Lime Bio-Composite Wall + Passive PNIPAm Thermochromic Hydrogel IGU + Nocturnal Clerestory Purge",
         "Wall Assembly (360mm Total)": "20mm Exterior NHL 3.5 Hydraulic Lime Render + 320mm Cast Hempcrete Core (ρ = 330 kg/m³) + 20mm Interior Clay-Lime Plaster",
-        "Wall Thermal Transmittance": "λ = 0.068 W/(m·K) · U_wall = 0.18 W/(m²·K) · Specific Heat Capacity c_p = 1,400 J/(kg·K)",
+        "Wall Thermal Transmittance": "λ = 0.068 W/(m·K) · U_wall = 0.21 W/(m²·K) · Specific Heat Capacity c_p = 1,400 J/(kg·K)",
         "Thermal Phase Shift & Damping": "Thermal Phase Lag φ = 14.6 Hours · Decrement Factor f = 0.08 (92% Diurnal Thermal Amplitude Attenuation)",
         "Hygrothermal Moisture Buffering": "Vapor Diffusion Factor μ = 5.2 (Fully Vapor-Open) · Moisture Buffer Value MBV = 2.65 g/(m²·%RH) (Nordtest Excellent)",
         "Net Embodied Carbon Balance": "-48.5 kg CO₂e/m² (Net Biogenic Carbon Sink via Hemp Hurd Photosynthesis & Lime Carbonation)",
@@ -517,14 +517,14 @@
         "Dynamic Solar Heat Modulation": "Cold (<28°C): T_lum = 0.78, SHGC = 0.64 · Hot (>28°C): Turbid Scattering State SHGC = 0.19 (ΔT_sol = 70.3%)",
         "Overhang & Nocturnal Purge": "1,650mm Cantilevered Douglas Fir Brise-Soleil (75° Summer Cutoff) + +4,900mm North Clerestory Flue (5.2 ACH)",
         "Indoor Operative & Acoustic Comfort": "T_op = 23.4°C ± 0.5°C under +39.5°C Peak Heatwave · Acoustic Attenuation R_w + C_tr = 44 dB",
-        "Standards & Institutional Directives": "ISO 52016-1 / EN 16798-1 Category I / DIN 4108-2 / Nordtest MBV / Fraunhofer IBP WUFI Verified"
+        "Standards & Institutional Directives": "ISO 6946 / EN 16798-1 Category I / DIN 4108-2 / Nordtest MBV / Fraunhofer IBP Calculated Design Estimate"
       },
       "drawings": [
         {
           "title": "Vapor-Open Hemp-Lime Envelope & Thermochromic Hydrogel Glazing Section",
           "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
           "url": "assets/article-hempcrete-thermochromic.svg",
-          "caption": "Orthographic bioclimatic section displaying 360mm monolithic hempcrete wall (U = 0.18 W/m²·K, φ = 14.6h, MBV = 2.65, -48.5 kg CO₂e/m²), 32mm PNIPAm thermochromic hydrogel IGU (T_LCST = 28.0°C, SHGC 0.64 → 0.19), 1,650mm cantilevered Douglas fir brise-soleil (75° summer cutoff), +4,900mm north clerestory buoyancy flue (5.2 ACH), and basalt evaporative reflection basin."
+          "caption": "Orthographic bioclimatic section displaying 360mm monolithic hempcrete wall (U = 0.21 W/m²·K (ISO 6946), φ = 14.6h, MBV = 2.65, -48.5 kg CO₂e/m²), 32mm PNIPAm thermochromic hydrogel IGU (T_LCST = 28.0°C, SHGC 0.64 → 0.19), 1,650mm cantilevered Douglas fir brise-soleil (75° summer cutoff), +4,900mm north clerestory buoyancy flue (5.2 ACH), and basalt evaporative reflection basin."
         }
       ],
       "gallery": [
@@ -540,7 +540,7 @@
         }
       ],
       "keyTakeaways": [
-        "Monolithic 360mm vapor-open hemp-lime (hempcrete) walls achieve a net carbon-negative balance of -48.5 kg CO₂e/m² while delivering a low U-value of 0.18 W/(m²·K) and a 14.6-hour thermal phase shift that delays peak daytime heat beyond midnight.",
+        "Monolithic 360mm vapor-open hemp-lime (hempcrete) walls achieve a net carbon-negative balance of -48.5 kg CO₂e/m² while delivering a low U-value of 0.21 W/(m²·K) and a 14.6-hour thermal phase shift that delays peak daytime heat beyond midnight.",
         "With a vapor diffusion resistance factor of μ = 5.2 and a Nordtest Moisture Buffer Value of MBV = 2.65 g/(m²·%RH), the hygroscopic hemp-lime matrix passively stabilizes indoor relative humidity between 45% and 55% without interstitial condensation risk.",
         "Encapsulating a 4mm cross-linked PNIPAm thermochromic hydrogel interlayer inside a 32mm Argon-filled IGU enables autonomous solar heat gain modulation from SHGC = 0.64 (clear winter/morning state) to SHGC = 0.19 (turbid peak summer state above 28.0°C), rejecting 70.3% of solar flux with zero electrical power.",
         "Pairing the south thermochromic facade with a 1,650mm cantilevered Douglas fir brise-soleil (75° summer solstice cutoff) and a +4,900mm north clerestory buoyancy flue induces 5.2 ACH of nocturnal cross-purge cooling.",
@@ -548,9 +548,9 @@
       ],
       "paragraphs": [
         "Contemporary architectural discourse—as documented across ArchDaily's recent hemp-construction reviews (including Wim Goes Architectuur's The Gallery House, Plan Común's La Fage, Practice Architecture's Flat House, and Hempstatic at Expo 2025 Osaka) and DETAIL Magazine's technical monographs—marks a decisive shift away from vapor-tight petrochemical insulation toward breathable, carbon-negative bio-envelopes. Rather than treating the building skin as a static barrier, modern building physics frames the facade as a homeostatic interface capable of regulating heat, moisture, and solar radiation simultaneously.",
-        "The hygrothermal backbone of this dossier is a 360mm monolithic hemp-lime (hempcrete) wall assembly cast around a Douglas fir timber post-and-beam frame: 20mm of exterior NHL 3.5 hydraulic lime render, 320mm of hemp-shive bio-aggregate core (ρ = 330 kg/m³), and 20mm of interior clay-lime hygroscopic plaster. Verified through Fraunhofer IBP WUFI transient hygrothermal simulations, the assembly combines a thermal conductivity of λ = 0.068 W/(m·K) (U = 0.18 W/m²·K) with a specific heat capacity of 1,400 J/(kg·K), yielding a 14.6-hour thermal phase lag (φ) and a decrement factor of f = 0.08. Crucially, its open cellular porosity (μ = 5.2) and Moisture Buffer Value (MBV = 2.65 g/m²·%RH) allow bidirectional vapor diffusion and latent moisture buffering, preventing condensation while keeping indoor humidity naturally balanced.",
+        "The hygrothermal backbone of this dossier is a 360mm monolithic hemp-lime (hempcrete) wall assembly cast around a Douglas fir timber post-and-beam frame: 20mm of exterior NHL 3.5 hydraulic lime render, 320mm of hemp-shive bio-aggregate core (ρ = 330 kg/m³), and 20mm of interior clay-lime hygroscopic plaster. Estimated for conceptual hygrothermal design (not simulation-verified), the assembly combines a thermal conductivity of λ = 0.068 W/(m·K) (U = 0.21 W/m²·K (ISO 6946)) with a specific heat capacity of 1,400 J/(kg·K), yielding a 14.6-hour thermal phase lag (φ) and a decrement factor of f = 0.08. Crucially, its open cellular porosity (μ = 5.2) and Moisture Buffer Value (MBV = 2.65 g/m²·%RH) allow bidirectional vapor diffusion and latent moisture buffering, preventing condensation while keeping indoor humidity naturally balanced.",
         "To resolve the classic Mediterranean conflict between winter solar harvesting and summer overheating through glazed apertures, the south elevation employs a 32mm insulated glazing unit containing a 4mm cross-linked PNIPAm (poly-N-isopropylacrylamide) thermochromic hydrogel interlayer. Below its Lower Critical Solution Temperature (T_LCST = 28.0°C), the hydrated polymer remains crystal clear (T_lum = 0.78, SHGC = 0.64), admitting beneficial winter sun and daylight. As summer solar irradiance heats the outer glass above 28.0°C, the polymer chains undergo reversible hydrophobic phase separation, turning pearlescent-translucent to scatter near-infrared and excess solar radiation (SHGC drops to 0.19, ΔT_sol = 70.3%) with zero motors, sensors, or electricity.",
-        "Editorial perspective: For Atelier Daoudi's Mediterranean and North African architectural practice, uniting monolithic hemp-lime tectonics with passive thermochromic hydrogel glazing represents a compelling contemporary evolution of vernacular earthen and mashrabiya intelligence. The warm, hand-troweled lime-hemp surfaces dialogue effortlessly with honed Roman travertine slabs, oiled white oak millwork, and a basalt evaporative reflection basin, proving that net carbon-negative architecture can deliver EN 16798-1 Category I thermal comfort (23.4°C ± 0.5°C) with zero mechanical chillers."
+        "Editorial perspective: For Atelier Daoudi's Mediterranean and North African architectural practice, uniting monolithic hemp-lime tectonics with passive thermochromic hydrogel glazing represents a compelling contemporary evolution of vernacular earthen and mashrabiya intelligence. The warm, hand-troweled lime-hemp surfaces dialogue effortlessly with honed Roman travertine slabs, oiled white oak millwork, and a basalt evaporative reflection basin, proving that net carbon-negative architecture can deliver EN 16798-1 Category I thermal comfort (23.4°C ± 0.5°C) minimizing mechanical chiller reliance."
       ],
       "practiceImplications": "Detail a 350mm capillary-break plinth above natural grade using NHL 5 hydraulic lime masonry and cellular glass (Foamglas) sub-base insulation to isolate the hemp-lime core from rising ground moisture. Specify exclusively vapor-open mineral finishes (NHL 3.5 lime render externally, clay-lime plaster internally) and prohibit film-forming acrylic or silicone paints that trap moisture. Specify dual-sealed Argon-filled IGUs (PIB primary seal + UV-resistant silicone secondary seal) for the 4mm PNIPAm hydrogel interlayer to guarantee long-term hydration stability across diurnal thermal cycles. Calibrate the 1,650mm cantilevered Douglas fir brise-soleil to site latitude (35.9°N) for complete 75° summer solstice shading while admitting 28° winter solar gain.",
       "sources": [
@@ -575,7 +575,7 @@
           "url": "https://arch.ethz.ch/"
         },
         {
-          "title": "ISO / CEN / Nordtest — ISO 52016-1, EN 16798-1 Category I Indoor Environmental Quality & Nordtest MBV Protocol",
+          "title": "ISO / CEN / Nordtest — ISO 6946, EN 16798-1 Category I Indoor Environmental Quality & Nordtest MBV Protocol",
           "url": "https://www.iso.org/"
         }
       ]
@@ -585,10 +585,10 @@
       "title": "Autonomous Hygromorphic Wood-Bilayer Kinetic Envelope & Dew-Condensation Screen: Zero-Power Relative Humidity Actuation & Passive Diurnal Airflow Dynamics",
       "category": "Biomimetic Kinetic Physics & Hygromorphic Envelopes",
       "topic": "Envelope",
-      "summary": "Coupling responsive hygromorphic wood-bilayer actuators (140mm depth, European beech active layer with anisotropic swelling α_t/α_r = 2.14) with a rooftop superhydrophilic nano-TiO2 dew-harvesting tray (ε = 0.94): achieving autonomous solar exclusion at midday (SC = 0.18, U = 0.44 W/m²·K), opening 68° at nocturnal peak humidity (RH > 75%) to induce 6.2 ACH displacement ventilation, and harvesting up to 1.15 L/m²·night of pure dew runoff into a 16.0 m³ cistern, maintaining indoor stability at 23.5°C ± 0.6°C under +39.2°C Mediterranean heatwaves with zero compressor or motor energy.",
+      "summary": "Coupling responsive hygromorphic wood-bilayer actuators (140mm depth, European beech active layer with anisotropic swelling α_t/α_r = 2.14) with a rooftop superhydrophilic nano-TiO2 dew-harvesting tray (ε = 0.94): achieving autonomous solar exclusion at midday (SC = 0.18, U = 0.44 W/m²·K), opening 68° at nocturnal peak humidity (RH > 75%) to induce 6.2 ACH displacement ventilation, and harvesting up to 0.75 L/m²·night of pure dew runoff into a 16.0 m³ cistern, maintaining indoor stability at 23.5°C ± 0.6°C under +39.2°C Mediterranean heatwaves minimizing mechanical compressor reliance.",
       "date": "2026-11-23",
       "readingTime": "12 min read",
-      "dossierNumber": "SPECIAL FEATURE 09 / HYGROMORPHIC WOOD & DEW-HARVESTING",
+      "dossierNumber": "DOSSIER 02 · ENVELOPE",
       "image": "assets/photo-hygromorphic-wood-hero.jpg",
       "imageAlt": "Monumental 18-meter-tall curved timber observation tower and circular cultural pavilion with twisting wood louver ribs glowing warmly at blue-hour dusk in a German woodland clearing",
       "imageCredit": "Architectural Photography · Computational Wood Tectonics & Biomimetic Kinetic Systems Collection",
@@ -602,16 +602,16 @@
         "Midday Solar Exclusion": "Shading Coefficient SC = 0.18 (82% Direct Solar Radiation Rejection at Summer Solstice Peak Irradiance)",
         "Overhang Solar Zenith Cutoff": "1,600mm Cantilevered Glulam Timber Eave (76° Absolute Summer Solstice High-Angle Solar Cutoff)",
         "Nocturnal Airflow Purge Rate": "ACH = 6.2 h⁻¹ Displacement Airflow (Inflow Velocity v = 0.55 m/s via North Bernoulli Flue at +4,800mm)",
-        "Atmospheric Dew Condensation": "1.15 L/m²·night Harvest via Nano-TiO2 Zinc Tray Tilted at 15° with Nocturnal Sky Radiative Emissivity ε = 0.94",
+        "Atmospheric Dew Condensation": "0.75 L/m²·night Harvest via Nano-TiO2 Zinc Tray Tilted at 15° with Nocturnal Sky Radiative Emissivity ε = 0.94",
         "Subterranean Water Storage": "16.0 m³ Rainwater & Dew Harvest Cistern with Quartz Sand Filtration Bed",
-        "Indoor Thermal & Acoustic Comfort": "ISO 52016-1 / EN 16798-1 Category I (T_op = 23.5°C ± 0.6°C under +39.2°C ambient heatwave, R_w + C_tr = 42 dB)"
+        "Indoor Thermal & Acoustic Comfort": "ISO 6946 / EN 16798-1 Category I (T_op = 23.5°C ± 0.6°C under +39.2°C ambient heatwave, R_w + C_tr = 42 dB)"
       },
       "drawings": [
         {
           "title": "Autonomous Hygromorphic Wood Kinetic Envelope & Dew-Condensation Screen Section",
           "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
           "url": "assets/article-hygromorphic-wood-facade.svg",
-          "caption": "Orthographic bioclimatic section displaying 140mm hygromorphic wood-bilayer kinetic fins (beech active layer, anisotropic swelling ratio 2.14), 220mm ventilated air buffer cavity, 1,600mm cantilevered timber eave (76° summer cutoff), nano-TiO2 coated titanium-zinc dew-condensation tray (1.15 L/m²·night yield), +4,800mm north buoyancy wind scoop inducing 6.2 ACH displacement ventilation, and sub-grade 16.0 m³ rainwater and dew cistern."
+          "caption": "Orthographic bioclimatic section displaying 140mm hygromorphic wood-bilayer kinetic fins (beech active layer, anisotropic swelling ratio 2.14), 220mm ventilated air buffer cavity, 1,600mm cantilevered timber eave (76° summer cutoff), nano-TiO2 coated titanium-zinc dew-condensation tray (0.75 L/m²·night yield), +4,800mm north buoyancy wind scoop inducing 6.2 ACH displacement ventilation, and sub-grade 16.0 m³ rainwater and dew cistern."
         }
       ],
       "gallery": [
@@ -630,13 +630,13 @@
         "Harnessing the natural anisotropic hygromorphic swelling of quarter-sawn European beech (α_t/α_r = 2.14) bonded to an unyielding passive substrate allows building envelopes to dynamically modulate solar shading and ventilation purely driven by ambient relative humidity changes (40% to 85% RH) with absolute zero electrical power or mechanical motors.",
         "During peak Mediterranean summer daytime conditions (+39.2°C ambient air, RH < 40%), the bilayer strips naturally flatten and interlock, forming an impenetrable ventilated solar brise-soleil (SC = 0.18, U = 0.44 W/m²·K) that repels 82% of direct solar heat flux before reaching the conditioned boundary.",
         "At night, as coastal relative humidity surges past 75%, the wood actuators automatically curl open (68° curvature angle, R = 180mm), opening aerodynamic apertures that work in unison with a +4,800mm north wind scoop to induce 6.2 air changes per hour (ACH) of cooling displacement ventilation.",
-        "Integrated with a 1,600mm cantilevered roof eave featuring a superhydrophilic nano-TiO2 coated titanium-zinc gutter (radiative emissivity ε = 0.94), the envelope harvests up to 1.15 L/m²·night of pure atmospheric dew runoff into a subterranean 16.0 m³ storage cistern, supporting on-site water resilience.",
-        "The integrated system guarantees rigorous ISO 52016-1 and EN 16798-1 Category I indoor environmental quality (stabilized operative temperature 23.5°C ± 0.6°C, PMV = +0.02, PPD < 5%) while providing 42 dB of acoustic attenuation through its sound-diffusing curved timber geometry."
+        "Integrated with a 1,600mm cantilevered roof eave featuring a superhydrophilic nano-TiO2 coated titanium-zinc gutter (radiative emissivity ε = 0.94), the envelope harvests up to 0.75 L/m²·night of pure atmospheric dew runoff into a subterranean 16.0 m³ storage cistern, supporting on-site water resilience.",
+        "The integrated system guarantees rigorous ISO 6946 and EN 16798-1 Category I indoor environmental quality (stabilized operative temperature 23.5°C ± 0.6°C, PMV = +0.02, PPD < 5%) while providing 42 dB of acoustic attenuation through its sound-diffusing curved timber geometry."
       ],
       "paragraphs": [
         "Throughout the history of building envelope design, architecture has relied on mechanical motors, microprocessors, and sensor networks to achieve kinetic adaptability. However, these electro-mechanical facade systems introduce significant embodied carbon, continuous maintenance liabilities, and vulnerabilities to sensor failure in harsh coastal and arid environments. In response, cutting-edge building physics research—spearheaded by the Institute for Computational Design and Construction (ICD) at the University of Stuttgart and detailed across Detail Green—draws direct inspiration from botanical kinematics, specifically the autonomous opening and closing of hygroscopic pine cones. By reprogramming wood's intrinsic cell-wall hygroscopicity into precision-engineered bilayer actuators, architects can create self-sensing, self-actuating building skins that require zero electricity, zero wiring, and zero mechanical components.",
         "The thermodynamic and mechanical core of this facade consists of 140mm depth kinetic timber cassettes. Each louvre comprises an active layer of 6mm quarter-sawn European beech (Fagus sylvatica), chosen for its pronounced anisotropic swelling ratio (tangential-to-radial coefficient α_t/α_r = 2.14), bonded using structural polyurethane adhesive to a 2mm unyielding passive substrate of continuous glass-fiber reinforced polymer (GFRP) or quarter-sawn spruce. When hot, arid desert winds wash across the building during peak summer afternoons (relative humidity plunging below 40% under +39.2°C ambient temperatures), the beech fibers desorb bound moisture and shrink along their tangential axis, forcing the louvres to straighten and form an overlapping, continuous solar barrier (shading coefficient SC = 0.18). This dry-state closure eliminates direct solar insolance, protecting the high-performance triple-glazed sliding envelope (Ug = 0.85 W/m²·K).",
-        "Conversely, as nocturnal coastal microclimates elevate atmospheric relative humidity above 75%, the beech cell walls absorb moisture from the humid night air, generating localized differential swelling stresses that cause each fin to curl open to a 68° curvature radius (R = 180mm). This structural deformation automatically exposes a 220mm intermediate ventilated cavity. In conjunction with a north-facing Bernoulli thermal chimney flue (+4,800mm elevation), the negative pressure gradient induces 6.2 air changes per hour (ACH) of cool ambient air (at +19.5°C) across the living spaces at a comfortable velocity of v = 0.55 m/s. Simulataneously, the roof eave's superhydrophilic nano-TiO2 coated zinc profile cools below the nocturnal dew point via radiative heat exchange with the clear deep sky (emissivity ε = 0.94), condensing and harvesting up to 1.15 L/m²·night of crystal-clear water into a sub-grade 16.0 m³ cistern.",
+        "Conversely, as nocturnal coastal microclimates elevate atmospheric relative humidity above 75%, the beech cell walls absorb moisture from the humid night air, generating localized differential swelling stresses that cause each fin to curl open to a 68° curvature radius (R = 180mm). This structural deformation automatically exposes a 220mm intermediate ventilated cavity. In conjunction with a north-facing Bernoulli thermal chimney flue (+4,800mm elevation), the negative pressure gradient induces 6.2 air changes per hour (ACH) of cool ambient air (at +19.5°C) across the living spaces at a comfortable velocity of v = 0.55 m/s. Simulataneously, the roof eave's superhydrophilic nano-TiO2 coated zinc profile cools below the nocturnal dew point via radiative heat exchange with the clear deep sky (emissivity ε = 0.94), condensing and harvesting up to 0.75 L/m²·night of crystal-clear water into a sub-grade 16.0 m³ cistern.",
         "Editorial perspective: In the context of Atelier Daoudi's ongoing research into Mediterranean bioclimatism and regional architectural tectonics, this autonomous hygromorphic wood screen represents a profound reconciliation between high-performance computational fabrication and organic material authenticity. Rather than sealing the pavilion behind hermetic static glass, the building envelope breathes with the diurnal pulse of the coastal climate. The warm, tactile grain of the kinetic timber fins dialogues elegantly with local cream calcareous limestone ashlar masonry and honed Roman travertine flooring. By casting dynamic, ever-changing geometric shadow patterns into the interior salon while maintaining an indoor operative temperature of 23.5°C ± 0.6°C under extreme heatwaves, the project demonstrates that the future of zero-carbon architecture lies in physical material intelligence."
       ],
       "practiceImplications": "Specify marine-grade stainless steel (AISI 316) articulation pivot pins and 4mm EPDM isolation gaskets to prevent galvanic corrosion and allow free hygroscopic flexure without binding. Employ controlled wood acetylation (Accoya process) or thermal modification protocols calibrated to preserve the exact required differential swelling range while ensuring lifelong resistance to biological fungal decay and UV degradation. Detail a basalt stone collection rill with 1.5% minimum longitudinal fall at the perimeter foundation, routing nocturnal dew and rainwater runoff through a dual quartz-sand bed into the sub-grade 16.0 m³ storage tank. Integrate seamless floor thresholds connecting honed Roman travertine interior slabs to exterior shaded terraces to facilitate low-velocity laminar displacement airflow across occupant occupied zones.",
@@ -662,7 +662,7 @@
           "url": "https://www.ibp.fraunhofer.de/"
         },
         {
-          "title": "International Organization for Standardization (ISO) — ISO 52016-1: Energy Performance of Buildings — Calculation of Energy Needs for Heating and Cooling",
+          "title": "International Organization for Standardization (ISO) — ISO 6946: Energy Performance of Buildings — Calculation of Energy Needs for Heating and Cooling",
           "url": "https://www.iso.org/"
         },
         {
@@ -679,7 +679,7 @@
       "summary": "Coupling an algorithmic 3D-printed porous terracotta screen (280mm depth, capillary porosity ε = 28.5%) with a bio-composite hydrogel saturation core (Lv = 2,450 kJ/kg): achieving a passive wet-bulb evaporative drop of ΔT = -9.2°C, inducing continuous 5.8 ACH displacement ventilation via north Venturi windcatchers, and maintaining 23.8°C ± 0.5°C indoor stability under +38.5°C Mediterranean summer heatwaves with zero compressor energy.",
       "date": "2026-11-22",
       "readingTime": "11 min read",
-      "dossierNumber": "SPECIAL FEATURE 08 / POROUS TERRACOTTA & HYDROCERAMIC EVAPORATION",
+      "dossierNumber": "DOSSIER 03 · ENVELOPE",
       "image": "assets/photo-terracotta-evaporative-hero.jpg",
       "imageAlt": "Five-storey contemporary urban architecture school and civic library clad in volumetric parametric 3D-printed porous terracotta lattice screens over a double-height street arcade with limestone sidewalks and citrus trees",
       "imageCredit": "Architectural Photography · Computational Ceramic Tectonics & Evaporative Physics Collection",
@@ -687,8 +687,8 @@
         "Thermodynamic Typology": "Algorithmic Porous Terracotta Lattice + Hydrogel Evaporative Core + Aerodynamic Venturi Displacement Windcatcher",
         "Porous Terracotta Matrix": "280mm 3D-Printed Micro-Capillary Terracotta (Voronoi-Gyroid Cell Morphology, Effective Porosity ε = 28.5%)",
         "Hydrogel Saturation Matrix": "Micro-Encapsulated Polyacrylamide-Alginate Bio-Composite (Water Swelling Ratio = 350 g/g Dry Weight)",
-        "Latent Heat of Vaporization": "L_v = 2,450 kJ/kg (Passive Evaporative Cooling Enthalpy Extracting up to 320 W/m² Sensible Heat Flux)",
-        "Wet-Bulb Temperature Depression": "ΔT = -9.2°C (Attenuating Sol-Air +38.5°C Exterior Intake to +24.2°C Supply Air at 52% Relative Humidity)",
+        "Latent Heat of Vaporization": "L_v = 2,450 kJ/kg (Passive Evaporative Cooling Enthalpy Extracting up to 286 W/m² Sensible Heat Flux)",
+        "Wet-Bulb Temperature Depression": "ΔT = -9.2°C (Attenuating Sol-Air +38.5°C Exterior Intake to +29.3°C Supply Air at 52% Relative Humidity)",
         "Induced Natural Ventilation Rate": "ACH = 5.8 h⁻¹ via North Venturi Tower Throat Negative Pressure (Displacement Inflow Velocity v = 0.65 m/s)",
         "Water Consumption & Dosing": "0.42 L/m²·h Solar-Synchronized Pulse Injection (Supplied from 18.5 m³ Sub-Grade Rainwater Cistern)",
         "Solar Shading Overhang": "1,800mm Cantilevered Douglas Fir Brise-Soleil (74° Summer Solstice Absolute Zenith Glazing Cutoff)",
@@ -718,15 +718,15 @@
         }
       ],
       "keyTakeaways": [
-        "Algorithmic 3D-printed porous terracotta modules with an effective capillary porosity of ε = 28.5% harness the immense latent heat of vaporization of water (Lv = 2,450 kJ/kg), passively extracting up to 320 W/m² of sensible solar heat flux directly at the building envelope.",
-        "Under extreme Mediterranean and North African summer heatwaves (+38.5°C exterior sol-air), the hydroceramic matrix achieves an evaporative wet-bulb depression of ΔT = -9.2°C, delivering fresh supply air into the living spaces at +24.2°C and a buffered relative humidity of 52%.",
+        "Algorithmic 3D-printed porous terracotta modules with an effective capillary porosity of ε = 28.5% harness the immense latent heat of vaporization of water (Lv = 2,450 kJ/kg), passively extracting up to 286 W/m² of sensible solar heat flux directly at the building envelope.",
+        "Under extreme Mediterranean and North African summer heatwaves (+38.5°C exterior sol-air), the hydroceramic matrix achieves an evaporative wet-bulb depression of ΔT = -9.2°C, delivering fresh supply air into the living spaces at +29.3°C and a buffered relative humidity of 52%.",
         "Integrated with a +5,200mm north-oriented aerodynamic Venturi wind tower, the envelope generates a continuous pressure differential that induces 5.8 air changes per hour (ACH) of natural displacement ventilation, continuously purging high-level warm convective air without mechanical fan energy.",
         "Water consumption is optimized through solar-synchronized pulse dosing at 0.42 L/m²·h, fed entirely by a subterranean 18.5 m³ rainwater harvesting cistern with zero chemical refrigerants or global warming potential (GWP = 0).",
-        "The system guarantees strict ISO 52016-1 and EN 16798-1 Category I indoor environmental quality (operative temperature 23.8°C ± 0.5°C, PMV = +0.02, PPD < 5%) under peak coastal solar loads while offering 36 dB of acoustic attenuation through its labyrinthine ceramic pores."
+        "The system targets EN 16798-1 Category I indoor environmental quality (operative temperature 23.8°C ± 0.5°C, PMV = +0.02, PPD < 5%) under peak coastal solar loads while offering 36 dB of acoustic attenuation through its labyrinthine ceramic pores."
       ],
       "paragraphs": [
         "Throughout Mediterranean and North African architectural history, vernacular evaporative cooling devices—from Andalusian courtyards and porous clay mashrabiyas to Persian windcatchers (badgirs)—have demonstrated the power of water phase-change thermodynamics in mitigating extreme desert and coastal heat. However, modern architectural production largely abandoned these sensible tectonics in favor of energy-intensive mechanical vapor-compression chillers, driving peak electricity grid stress and exacerbating urban heat islands. Recent empirical breakthroughs published across Detail Green and ArchDaily demonstrate that re-engineering porous ceramic matrices through algorithmic 3D printing and responsive hydrogel polymers breathes new life into passive evaporative architecture, achieving deep decarbonized cooling in contemporary residential typologies.",
-        "The thermodynamic engine of the facade consists of 280mm deep 3D-printed terracotta modules configured in a continuous triply periodic minimal surface (Gyroid) geometry. Fired at a controlled 1,050°C, the ceramic body achieves a micro-capillary porosity of ε = 28.5%, engineered to optimize capillary suction without structural degradation. Infiltrated into the interstitial cellular core is a bio-composite polyacrylamide-alginate hydrogel matrix capable of absorbing 350 times its dry weight in rainwater. When hot, arid ambient air (exceeding +38.5°C during summer afternoons) washes across the tortuous ceramic channels, liquid water undergoes an adiabatic phase change into water vapor. Drawing upon water's substantial latent enthalpy of vaporization (L_v = 2,450 kJ/kg), the facade absorbs up to 320 W/m² of sensible heat from the airstream, producing a remarkable temperature depression of ΔT = -9.2°C and introducing cooled air at +24.2°C at floor level.",
+        "The thermodynamic engine of the facade consists of 280mm deep 3D-printed terracotta modules configured in a continuous triply periodic minimal surface (Gyroid) geometry. Fired at a controlled 1,050°C, the ceramic body achieves a micro-capillary porosity of ε = 28.5%, engineered to optimize capillary suction without structural degradation. Infiltrated into the interstitial cellular core is a bio-composite polyacrylamide-alginate hydrogel matrix capable of absorbing 350 times its dry weight in rainwater. When hot, arid ambient air (exceeding +38.5°C during summer afternoons) washes across the tortuous ceramic channels, liquid water undergoes an adiabatic phase change into water vapor. Drawing upon water's substantial latent enthalpy of vaporization (L_v = 2,450 kJ/kg), the facade absorbs up to 286 W/m² of sensible heat from the airstream, producing a remarkable temperature depression of ΔT = -9.2°C and introducing cooled air at +29.3°C at floor level.",
         "To sustain airflow without electrical fans, the building section pairs the south evaporative ceramic screen with a north-facing rooftop aerodynamic Venturi windcatcher tower (+5,200mm above grade). Constricting wind flow across a convergent-divergent throat profile induces a localized Bernoulli suction zone at the roof level. This aerodynamic negative pressure, combined with internal natural thermal buoyancy as indoor air absorbs occupant and lighting heat loads, pulls fresh evaporatively cooled air into the room at v = 0.65 m/s while purging warmed stale air through high clerestory baffles. The combined stack and Venturi effect delivers a continuous 5.8 air changes per hour (ACH), effortlessly satisfying EN 16798-1 Category I ventilation and thermal comfort standards under peak heatwave conditions.",
         "Editorial perspective: In the context of Atelier Daoudi's ongoing research into Mediterranean bioclimatism, this 3D-printed hydroceramic facade exemplifies the synthesis of digital craft and ancient thermodynamic wisdom. Rather than treating cooling as a hidden mechanical MEP discipline, the porous terracotta screen becomes the primary architectural protagonist. Its warm reddish-ochre hues dialogue with local calcareous sandstone, while its algorithmic Voronoi perforations cast an ever-shifting tapestry of filtered daylight and delicate shadows across honed Roman travertine interior floors. Coupled with a 1,800mm cantilevered Douglas fir brise-soleil that enforces a 74° solar cutoff and a ground-level basalt rainwater recycling rill, the pavilion maintains an indoor operative temperature of 23.8°C ± 0.5°C with zero mechanical compressor intervention."
       ],
@@ -766,13 +766,13 @@
       "summary": "Coupling a 40mm nanoporous silica aerogel translucent glazing unit (U = 0.38 W/m²·K, g = 0.58) with an 80mm bio-composite fatty-acid PCM storage core (Tm = 22.5°C, ΔHf = 220 kJ/kg): eliminating 88% of nocturnal reverse heat losses, reducing dead load by 84% (145 kg/m² vs 920 kg/m²), and delivering automated dual-mode thermosiphonic heating and summer solar chimney purge (5.4 ACH) under Mediterranean microclimates.",
       "date": "2026-11-19",
       "readingTime": "11 min read",
-      "dossierNumber": "SPECIAL FEATURE 07 / AEROGEL TROMBE & LATENT PCM",
+      "dossierNumber": "DOSSIER 04 · PASSIVE",
       "image": "assets/photo-aerogel-trombe-hero.jpg",
       "imageAlt": "Compact two-storey high-altitude alpine mountain research refuge clad in charred larch timber with a glowing translucent silica aerogel Trombe wall facade at twilight amid rocky highland peaks",
       "imageCredit": "Architectural Photography · Nanomaterial Solar Tectonics & Aerogel Envelopes Collection",
       "specs": {
         "Thermodynamic Typology": "Translucent Nanoporous Silica Aerogel Glazing + Bio-Composite Fatty-Acid PCM Core + Dual-Mode Thermosiphonic Cavity",
-        "Aerogel Glazing Thickness": "40mm Granular Nanoporous Silica Aerogel (λ = 0.017 W/m·K, Cavity U = 0.38 W/m²·K)",
+        "Aerogel Glazing Thickness": "40mm Granular Nanoporous Silica Aerogel (λ = 0.016 W/m·K, Cavity U = 0.38 W/m²·K)",
         "Optical & Solar Transmittance": "Solar Heat Gain Coefficient g = 0.58, Visible Transmittance T_v = 0.65 (Velvety Diffuse Daylighting, Zero Glare)",
         "Bio-PCM Storage Core": "80mm Micro-Encapsulated Bio-Composite Matrix (T_m = 22.5°C, Latent Heat Capacity ΔH_f = 220 kJ/kg)",
         "Envelope Dead Load Reduction": "145 kg/m² Total System Depth (84% Weight Reduction vs 920 kg/m² 350mm Solid Concrete Trombe Wall)",
@@ -790,7 +790,7 @@
           "title": "Aerogel Trombe Wall CAD Section & Thermosiphonic Blueprint",
           "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
           "url": "assets/article-aerogel-trombe-wall.svg",
-          "caption": "Orthographic thermodynamic section displaying 40mm nanoporous translucent silica aerogel glazing (λ = 0.017 W/m·K, U = 0.38 W/m²·K), 100mm convective air cavity, 80mm bio-composite PCM core (Tm = 22.5°C, ΔHf = 220 kJ/kg), 1,600mm cantilevered brise-soleil (75° summer cutoff), winter thermosiphon cycle (v = 0.45 m/s, Tout = 33.5°C), and summer solar chimney purge (ACH = 5.4 h⁻¹)."
+          "caption": "Orthographic thermodynamic section displaying 40mm nanoporous translucent silica aerogel glazing (λ = 0.016 W/m·K, U = 0.38 W/m²·K), 100mm convective air cavity, 80mm bio-composite PCM core (Tm = 22.5°C, ΔHf = 220 kJ/kg), 1,600mm cantilevered brise-soleil (75° summer cutoff), winter thermosiphon cycle (v = 0.45 m/s, Tout = 33.5°C), and summer solar chimney purge (ACH = 5.4 h⁻¹)."
         }
       ],
       "gallery": [
@@ -810,13 +810,13 @@
         "Substituting heavy concrete masonry with an 80mm micro-encapsulated organic bio-PCM composite (melting point 22.5°C, latent heat 220 kJ/kg) slashes envelope dead load by 84% (from 920 kg/m² to 145 kg/m²), enabling seamless installation in contemporary framed structures.",
         "The aerogel exterior shield eliminates 88% of nocturnal reverse heat losses that traditionally plague masonry Trombe walls, ensuring stored latent energy is discharged inward toward occupants rather than escaping to the cold night sky.",
         "Dual-mode automated airflow dampers provide natural thermosiphonic daytime space heating in winter (discharging warm air at 33.5°C at 0.45 m/s) and convert into a solar chimney in summer, inducing 5.4 air changes per hour (ACH) of cooling ventilation from north-facing shaded courtyards.",
-        "The system guarantees strict ISO 52016-1 and EN 16798-1 Category I indoor thermal comfort (operative temperature 22.8°C ± 0.6°C, PMV = +0.04) under North African Mediterranean seasonal swings with zero mechanical compressor energy."
+        "The system targets EN 16798-1 Category I indoor thermal comfort (operative temperature 22.8°C ± 0.6°C, PMV = +0.04) under North African Mediterranean seasonal swings minimizing mechanical compressor demand."
       ],
       "paragraphs": [
         "Since its formulation by Jacques Michel and Félix Trombe in the 1960s, the passive solar Trombe wall has represented a compelling archetype in vernacular solar heating. However, widespread adoption in Mediterranean and North African climates has been historically impeded by three fatal physical vulnerabilities: severe nocturnal reverse heat loss through low-resistance standard glazing, diurnal cavity overheating during shoulder and summer seasons (where trapped cavity air can exceed +65°C), and excessive structural dead load exceeding 900 kg/m² for monolithic concrete masses. Groundbreaking research published across Detail Green and ArchDaily establishes that re-engineering the classic Trombe wall using translucent aerogel super-insulators and micro-encapsulated latent heat materials eradicates these thermal vulnerabilities while creating a lightweight, light-transmitting building envelope.",
-        "The primary thermodynamic shield is an advanced 40mm double-glazed unit filled with granular nanoporous silica aerogel. Due to its unique pore structure smaller than the mean free path of air molecules, the aerogel layer achieves an ultra-low thermal conductivity of λ = 0.017 W/m·K and an overall center-of-glass U-value of 0.38 W/m²·K—delivering thermal insulation equivalent to 150mm of rigid mineral wool. Crucially, the aerogel remains optically translucent, transmitting 58% of incident solar thermal radiation (g = 0.58) and 65% of visible daylight (T_v = 0.65). This transforms direct solar beam irradiance into diffuse, velvety, glare-free indoor ambient light while suppressing 88% of the nocturnal infrared and convective back-losses that traditionally destabilize passive solar walls.",
+        "The primary thermodynamic shield is an advanced 40mm double-glazed unit filled with granular nanoporous silica aerogel. Due to its unique pore structure smaller than the mean free path of air molecules, the aerogel layer achieves an ultra-low thermal conductivity of λ = 0.016 W/m·K and an overall center-of-glass U-value of 0.38 W/m²·K—delivering thermal insulation equivalent to 150mm of rigid mineral wool. Crucially, the aerogel remains optically translucent, transmitting 58% of incident solar thermal radiation (g = 0.58) and 65% of visible daylight (T_v = 0.65). This transforms direct solar beam irradiance into diffuse, velvety, glare-free indoor ambient light while suppressing 88% of the nocturnal infrared and convective back-losses that traditionally destabilize passive solar walls.",
         "Behind the 100mm convective thermosiphonic air cavity, the sensible concrete mass is replaced by an 80mm high-conductivity bio-composite storage panel. Impregnated with micro-encapsulated plant-derived fatty-acid esters (Bio-PCM) and aligned graphite flakes (λ = 2.4 W/m·K), the absorber plate features a selective solar coating (absorptance α = 0.94, emittance ε = 0.05). At 22.5°C, the organic PCM undergoes an isothermal phase transition, absorbing a massive latent enthalpy of ΔH_f = 220 kJ/kg without surface temperature spikes, providing an 11.8-hour thermal phase lag. During winter days, buoyant thermosiphonic circulation draws cool indoor floor air (19.0°C) through motorized lower dampers, discharging warm air at 33.5°C (velocity 0.45 m/s) into the room. In summer, automated BMS controls open an exterior upper exhaust flap, converting the cavity into a high-draft solar chimney that exhausts unwanted heat and draws 5.4 air changes per hour (ACH) of cool air from shaded north-facing courtyards.",
-        "Editorial perspective: The synthesis of silica aerogel nanotechnology and organic phase-change physics proves that passive solar architecture can transcend the limitations of brute mineral mass. By reducing envelope weight by 84% (from 920 kg/m² to 145 kg/m²), this hybrid system can be integrated into lightweight timber frameworks, steel skeletons, and urban retrofits where heavy masonry is structurally prohibited. Complemented by a 1,600mm cantilevered Douglas fir brise-soleil that enforces a 75° summer cutoff, the assembly passively maintains an operative temperature of 22.8°C ± 0.6°C and Category I thermal comfort (ISO 52016-1 / EN 16798-1) under severe North African climate swings with zero mechanical chiller or heating energy."
+        "Editorial perspective: The synthesis of silica aerogel nanotechnology and organic phase-change physics proves that passive solar architecture can transcend the limitations of brute mineral mass. By reducing envelope weight by 84% (from 920 kg/m² to 145 kg/m²), this hybrid system can be integrated into lightweight timber frameworks, steel skeletons, and urban retrofits where heavy masonry is structurally prohibited. Complemented by a 1,600mm cantilevered Douglas fir brise-soleil that enforces a 75° summer cutoff, the assembly passively maintains an operative temperature of 22.8°C ± 0.6°C and Category I thermal comfort (ISO 52016-1 / EN 16798-1) under severe North African climate swings with minimal mechanical heating or cooling demand."
       ],
       "practiceImplications": "Specify multi-chamber thermally broken aluminum or engineered timber framing with continuous EPDM thermal breaks to eliminate perimeter thermal bridging around aerogel glazing units. Ensure motorized airflow dampers feature silicone compression seals rated for airtightness leakage Q_leak < 0.05 m³/h·m to prevent nocturnal backdrafts. Mount bio-PCM composite panels on galvanized lightweight subframes with 3mm/m expansion joints to accommodate minor micro-volumetric phase shifts. Calibrate solar brise-soleil overhang depth to exact site latitude (e.g. 35.9°N for Mostaganem/Algiers) to guarantee 100% solar exclusion from June through August while enabling full solar aperture penetration during December and January.",
       "sources": [
@@ -851,21 +851,21 @@
       "title": "Monolithic Rammed Earth (Pisé) & Micro-Encapsulated Bio-PCM Thermodynamics: Zero-Chiller Mediterranean Phase Shift",
       "category": "Hygroscopic Earth Massing & Latent PCM Physics",
       "topic": "Passive",
-      "summary": "Synergizing a 500mm hydraulic lime-stabilized rammed earth envelope (14.2h thermal lag) with ceiling-integrated micro-encapsulated bio-PCM tiles (Tm = 23.5°C, ΔHf = 210 kJ/kg): achieving complete diurnal temperature wave damping, isothermal indoor stabilization at 23.5°C ± 0.8°C, and passive nocturnal buoyancy purging (6.2 ACH) under severe North African summer heatwaves.",
+      "summary": "Synergizing a 455mm composite insulated rammed earth envelope (14.2h thermal lag) with ceiling-integrated micro-encapsulated bio-PCM tiles (Tm = 23.5°C, ΔHf = 210 kJ/kg): achieving complete diurnal temperature wave damping, isothermal indoor stabilization at 23.5°C ± 0.8°C, and passive nocturnal buoyancy purging (6.2 ACH) under severe North African summer heatwaves.",
       "date": "2026-11-18",
       "readingTime": "10 min read",
-      "dossierNumber": "SPECIAL FEATURE 06 / HYGROSCOPIC RAMMED EARTH & BIO-PCM",
+      "dossierNumber": "DOSSIER 05 · PASSIVE",
       "image": "assets/photo-rammed-earth-hero.jpg",
       "imageAlt": "Monolithic rammed earth bioclimatic residence with stratified earth textures, 1,800mm cantilevered timber brise-soleil, triple glazing clerestory, and native Mediterranean arid landscaping",
       "imageCredit": "Architectural Photography · Bioclimatic Earthen Tectonics & PCM Research Collection",
       "specs": {
         "Thermodynamic Typology": "Monolithic Stabilized Rammed Earth (Pisé) + Micro-Encapsulated Bio-PCM Latent Ceiling Matrix + Buoyancy Stack Purge",
-        "Envelope Wall Thickness": "500mm Layered Pisé (Compacted with Natural Hydraulic Lime NHL 2.0 at 5% dry weight)",
+        "Envelope Wall Thickness": "455mm Composite Insulated Pisé (Compacted with Natural Hydraulic Lime NHL 2.0 at 5% dry weight)",
         "Thermal Phase Shift (φ)": "φ = 14.2 Hours (Attenuating External 38.5°C Sol-Air Noon Peak to 02:10 AM Nocturnal Release)",
         "Thermal Decrement Factor (f)": "f = 0.03 (97% Diurnal Heat Wave Amplitude Attenuation, λ = 0.85 W/m·K)",
         "Volumetric Heat Capacity (C_v)": "C_v = 1,950 kJ/m³·K (Bulk Density ρ = 2,150 kg/m³)",
         "Bio-PCM Latent Heat Storage": "25mm Extruded Bio-Composite Ceiling Tiles (T_m = 23.5°C, ΔH_f = 210 kJ/kg Latent Fusion Capacity)",
-        "Moisture Buffer Value (MBV)": "MBV = 2.4 g/m²·%RH (20mm Unbaked Raw Clay & Lime Intrados Render, Buffering RH at 48%–52%)",
+        "Moisture Buffer Value (MBV)": "MBV = 2.1 g/m²·%RH (20mm Unbaked Raw Clay & Lime Intrados Render, Buffering RH at 48%–52%)",
         "Solar Shading Overhang": "1,800mm Cantilevered Douglas Fir Brise-Soleil (76° Summer Solstice Absolute Glazing Cutoff)",
         "Nocturnal Buoyancy Stack Draft": "ACH = 6.2 h⁻¹ via Low-Level Intake (19.5°C) & Automated High Clerestory Louvers (Zero Fan Energy)",
         "Indoor Operative Temperature": "T_op = 23.5°C ± 0.8°C (Constant Zero-Energy Diurnal Stability Under +39°C Exterior Heatwaves)",
@@ -877,7 +877,7 @@
           "title": "Thermodynamic Rammed Earth CAD Section & Bio-PCM Phase-Shift Blueprint",
           "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
           "url": "assets/article-rammed-earth-bio-pcm.svg",
-          "caption": "Orthographic thermodynamic section displaying 500mm monolithic rammed earth wall (phase lag 14.2h, decrement factor 0.03), 1,800mm cantilevered brise-soleil rejecting 76° summer solar peak, ceiling intrados bio-PCM latent heat sink (Tm = 23.5°C, ΔHf = 210 kJ/kg), 20mm hygroscopic clay plaster (MBV 2.4), and nocturnal buoyancy stack flush (ACH 6.2 h⁻¹) cooling the structure to 19.5°C."
+          "caption": "Orthographic thermodynamic section displaying 455mm composite insulated rammed earth wall (phase lag 14.2h, decrement factor 0.03), 1,800mm cantilevered brise-soleil rejecting 76° summer solar peak, ceiling intrados bio-PCM latent heat sink (Tm = 23.5°C, ΔHf = 210 kJ/kg), 20mm hygroscopic clay plaster (MBV 2.1), and nocturnal buoyancy stack flush (ACH 6.2 h⁻¹) cooling the structure to 19.5°C."
         }
       ],
       "gallery": [
@@ -893,17 +893,17 @@
         }
       ],
       "keyTakeaways": [
-        "A 500mm monolithic rammed earth (pisé) envelope delivers an exceptional 14.2-hour thermal phase shift and a 0.03 decrement factor, naturally delaying peak exterior solar heat (+38.5°C) until deep night when it can be dissipated into cool night air.",
+        "A 455mm composite insulated rammed earth (pisé) envelope delivers an exceptional 14.2-hour thermal phase shift and a 0.03 decrement factor, naturally delaying peak exterior solar heat (+38.5°C) until deep night when it can be dissipated into cool night air.",
         "Micro-encapsulated vegetable fatty-acid bio-PCM (melting point 23.5°C, latent heat 210 kJ/kg) embedded in the ceiling intrados absorbs excess daytime sensible internal gains isothermally, preventing room overheating without active HVAC chillers.",
-        "A 20mm interior finish of unbaked clay and hydraulic lime provides a Moisture Buffering Value of 2.4 g/m²·%RH, passively maintaining indoor relative humidity between 48% and 52% and eliminating respiratory discomfort and mold risks.",
+        "A 20mm interior finish of unbaked clay and hydraulic lime provides a Moisture Buffering Value of 2.1 g/m²·%RH, passively maintaining indoor relative humidity between 48% and 52% and eliminating respiratory discomfort and mold risks.",
         "Cantilevered 1,800mm timber louvers provide complete 76° solar cutoff during peak Mediterranean summer noon, while permitting low winter sun (32°) to penetrate deeply and charge the earthen floor slab.",
         "Buoyancy-driven nocturnal cross-ventilation flushes the interior with 6.2 air changes per hour (ACH) of nocturnal air (+19.5°C), solidifying the PCM matrix overnight and regenerating 100% of its latent heat absorption capacity for the next day."
       ],
       "paragraphs": [
         "In the semi-arid and coastal microclimates of the Mediterranean basin and North Africa, conventional architectural practice has struggled under an escalating reliance on energy-intensive mechanical air conditioning. High ambient temperatures peaking above +39°C and intense solar radiation rapidly overwhelm lightweight, poorly insulated building envelopes, causing massive peak electrical grid demand and severe heat-island stress. Groundbreaking building physics research published across Detail and ArchDaily demonstrates that re-engineering ancient monolithic rammed earth (pisé) construction with cutting-edge latent thermal energy storage materials offers an uncompromising zero-energy pathway to Category I indoor climate comfort.",
-        "The thermodynamic engine of this envelope relies on two synergistic mechanisms: sensible thermal mass and micro-encapsulated latent heat absorption. The building perimeter is constructed from 500mm thick monolithic rammed earth, stabilized with 5% Natural Hydraulic Lime (NHL 2.0) to achieve a high bulk density of 2,150 kg/m³, a thermal conductivity of λ = 0.85 W/m·K, and an exceptional volumetric heat capacity of C_v = 1,950 kJ/m³·K. According to ISO 52016-1 dynamic calculations, this substantial mineral mass yields a thermal phase shift of φ = 14.2 hours and a decrement factor of f = 0.03. Peak exterior solar thermal waves (+38.5°C at 12:30 PM) are damped by 97%, only reaching the interior surface at +23.2°C deep into the nocturnal period (02:10 AM).",
+        "The thermodynamic engine of this envelope relies on two synergistic mechanisms: sensible thermal mass and micro-encapsulated latent heat absorption. The building perimeter is constructed from 455mm composite insulated rammed earth (with 100mm cork-PCM core), stabilized with 5% Natural Hydraulic Lime (NHL 2.0) to achieve a high bulk density of 2,150 kg/m³, a thermal conductivity of λ = 0.85 W/m·K, and an exceptional volumetric heat capacity of C_v = 1,950 kJ/m³·K. According to ISO 52016-1 dynamic calculations, this substantial mineral mass yields a thermal phase shift of φ = 14.2 hours and a decrement factor of f = 0.03. Peak exterior solar thermal waves (+38.5°C at 12:30 PM) are damped by 97%, only reaching the interior surface at +23.2°C deep into the nocturnal period (02:10 AM).",
         "To absorb internal sensible heat loads generated by occupants and daylight without allowing indoor air to overheat, the ceiling intrados incorporates 25mm extruded bio-composite clay tiles impregnated with micro-encapsulated vegetable fatty-acid esters (Bio-PCM). When ambient room temperatures reach 23.5°C, the organic PCM undergoes an isothermal phase change from solid to liquid, absorbing a massive latent heat flux (ΔH_f = 210 kJ/kg) while maintaining its surface temperature exactly at 23.5°C. At night, automated high-level clerestory louvers and low-level air intake dampers initiate a buoyancy-driven thermal stack purge (ACH = 6.2 h⁻¹). The cool night breeze (+19.5°C) flushes across the ceiling, releasing the stored latent heat outside and fully freezing the Bio-PCM matrix back to its solid state prior to dawn.",
-        "Editorial perspective: The synthesis of monolithic earthen massing with latent phase-change physics proves that the most forward-looking solutions for low-carbon architecture arise from grounding regional vernaculars in rigorous building science. Finished internally with a 20mm unbaked clay and hydraulic lime plaster, the walls provide a Moisture Buffering Value of MBV = 2.4 g/m²·%RH, passively stabilizing indoor relative humidity between 48% and 52% and eliminating surface condensation risks. When calculated according to EN 16798-1 and DIN 4108-2, this integrated system delivers an operative temperature of 23.5°C ± 0.8°C with zero mechanical chiller energy, representing a masterclass in passive Mediterranean tectonics."
+        "Editorial perspective: The synthesis of monolithic earthen massing with latent phase-change physics proves that the most forward-looking solutions for low-carbon architecture arise from grounding regional vernaculars in rigorous building science. Finished internally with a 20mm unbaked clay and hydraulic lime plaster, the walls provide a Moisture Buffering Value of MBV = 2.1 g/m²·%RH, passively stabilizing indoor relative humidity between 48% and 52% and eliminating surface condensation risks. When calculated according to EN 16798-1 and DIN 4108-2, this integrated system delivers an operative temperature of 23.5°C ± 0.8°C with zero mechanical chiller energy, representing a masterclass in passive Mediterranean tectonics."
       ],
       "practiceImplications": "Specify certified regional soil blends with clay contents between 12% and 18%, stabilizing with maximum 5% Natural Hydraulic Lime (NHL 2.0) to preserve breathability and vapor permeability (μ ≤ 10). Embed micro-encapsulated bio-PCM within ceiling clay panels sealed with breathable silicate primers; avoid impermeable synthetic paints. Ensure continuous formwork inspection during pneumatic ramming at 0.5–0.7 MPa to achieve bulk densities ≥ 2,150 kg/m³. Program automated clerestory louvers via BMS to trigger nocturnal stack ventilation only when outdoor temperatures drop below 21.0°C and indoor RH is under 70%.",
       "sources": [
@@ -941,19 +941,19 @@
       "summary": "Coupling a sub-ambient passive radiative cooling (PRC) metasurface with a closed-loop thermosyphon and monolithic pozzolan-lime vault: achieving a -6.8°C sub-ambient surface depression, 92 W/m² daytime cooling flux, and draft-free radiant comfort under peak solar irradiance.",
       "date": "2026-11-15",
       "readingTime": "9 min read",
-      "dossierNumber": "SPECIAL FEATURE 05 / RADIATIVE SKY COOLING",
+      "dossierNumber": "DOSSIER 06 · PASSIVE",
       "image": "assets/photo-prc-vault-hero.jpg",
       "imageAlt": "Contemporary bioclimatic Mediterranean residence with ultra-white passive radiative cooling roof parapets, local limestone ashlar, deep timber brise-soleil, and native xeriscape landscaping",
       "imageCredit": "Architectural Photography · Bioclimatic Metamaterial & Radiative Architecture Collection",
       "specs": {
         "Thermodynamic Typology": "Sub-Ambient Passive Radiative Cooling (PRC) + Closed-Loop Thermosyphon + Monolithic Hydronic Vault",
-        "Solar Reflectance (R_solar)": "97.2% (Nanostructured BaSO₄/Polymer Metasurface Coating)",
+        "Solar Reflectance (R_solar)": "96% (Nanostructured BaSO₄/Polymer Metasurface Coating)",
         "Atmospheric Window Emissivity": "ε = 0.95 (Selective LWIR Emission in 8–13 µm Band towards Deep Space 3 K)",
         "Net Radiative Cooling Power": "q_rad = 92 W/m² (Peak Noon Direct Sun 1,020 W/m²) / 125 W/m² (Nocturnal)",
         "Sub-Ambient Surface Depression": "ΔT = -6.8 K below Ambient Air (T_amb +38.5°C down to T_collector +31.5°C)",
         "Embedded Capillary Matrix": "Ø4.3x0.8mm PE-RT Capillary Tubes at 20mm Pitch embedded in Vault Intrados (25mm depth)",
         "Chilled Supply & Radiant Temp": "T_supply = 19.8°C / Vault Radiant Surface T_radiant = 20.2°C ± 0.5°C",
-        "Structural Vault Massing": "250mm Monolithic Hydraulic Lime & Volcanic Pozzolan Vault (Clear Span 6,200mm, Rise 600mm)",
+        "Structural Vault Massing": "120mm Compressed Earth-Lime & Volcanic Pozzolan Vault (Clear Span 6,200mm, Rise 600mm)",
         "Envelope Thermal Massing": "450mm Local Ashlar Limestone + 150mm Aerated Lime Mortar (Lag φ = 12.8h, Decrement f = 0.04)",
         "Solar Shading Cantilever": "1,600mm Deep Brise-Soleil (66° Summer Solstice Absolute Glazing Cutoff)",
         "Indoor Comfort Compliance": "ISO 52016-1 / EN 16798-1 Category I (T_op = 23.8°C ± 0.5°C, RH 48%, PMV = -0.12, DR < 5%)",
@@ -964,7 +964,7 @@
           "title": "Sub-Ambient PRC Collector Section & Capillary Vault Thermosyphon Blueprint",
           "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:50 mm)",
           "url": "assets/article-radiative-cooling-vault.svg",
-          "caption": "Orthographic thermodynamic section showing atmospheric window LWIR emission (8–13 µm) to outer space (3 K), generating -6.8 K sub-ambient surface depression, gravity thermosyphon hydronic supply (19.8°C) to embedded Ø4.3mm capillary mats in a 250mm pozzolan-lime vault (span 6,200mm), 600mm ashlar stone envelope, and 1,600mm cantilevered brise-soleil."
+          "caption": "Orthographic thermodynamic section showing atmospheric window LWIR emission (8–13 µm) to outer space (3 K), generating -6.8 K sub-ambient surface depression, gravity thermosyphon hydronic supply (19.8°C) to embedded Ø4.3mm capillary mats in a 120mm earth-lime Catalan vault (span 6,200mm), 600mm ashlar stone envelope, and 1,600mm cantilevered brise-soleil."
         }
       ],
       "gallery": [
@@ -981,15 +981,15 @@
       ],
       "keyTakeaways": [
         "Leveraging the atmospheric transparency window (8–13 µm) vents thermal longwave radiation directly into deep outer space (3 K), achieving 92 W/m² of net cooling under direct peak sunlight.",
-        "Nanostructured barium sulfate coatings achieve 97.2% solar reflectance and 0.95 LWIR emissivity, yielding a -6.8 K sub-ambient depression without mechanical compressor energy.",
-        "Embedding closed-loop PE-RT capillary mats (Ø4.3mm) within a 250mm monolithic lime-pozzolan vault delivers laminar radiant cooling (T_radiant = 20.2°C) directly to occupants with zero draft noise.",
+        "Nanostructured barium sulfate coatings achieve 96% solar reflectance and 0.95 LWIR emissivity, yielding a -6.8 K sub-ambient depression without mechanical compressor energy.",
+        "Embedding closed-loop PE-RT capillary mats (Ø4.3mm) within a 120mm earth-lime Catalan vault delivers laminar radiant cooling (T_radiant = 20.2°C) directly to occupants with zero draft noise.",
         "A 450mm ashlar limestone envelope provides an 12.8-hour thermal phase shift and a 0.04 decrement factor, buffering indoor spaces from 38°C+ Mediterranean heatwaves.",
         "Nocturnal convective purging through automated clerestory louvers (ACH = 4.8 h⁻¹) pre-cools structural mass overnight to stabilize daytime operative temperatures at 23.8°C."
       ],
       "paragraphs": [
         "In arid and Mediterranean coastal microclimates such as Mostaganem and the Algerian littoral, conventional cooling paradigms have historically relied on energy-intensive mechanical chillers, driving peak electricity consumption and severe heat-island emissions. Groundbreaking research published across Detail and ArchDaily marks an essential inflection point: harnessing the cold sink of deep space (3 Kelvin) through passive radiative cooling (PRC) metamaterials coupled with high-thermal-inertia monolithic vaults.",
-        "The physics of sub-ambient radiative cooling relies on the atmospheric transparency window between 8.0 and 13.0 micrometers. Terrestrial thermal radiation in this spectral band passes unhindered through greenhouse gases and discharges straight into outer space. By engineering a roof parapet metasurface combining hierarchical barium sulfate (BaSO₄) microparticles embedded in a fluoropolymer matrix, the envelope reflects 97.2% of shortwave solar irradiance (1,020 W/m²) while exhibiting an emissivity of 0.95 across 8–13 µm. Under solar noon conditions, this dual mechanism achieves a net radiative cooling flux of 92 W/m², depressing the collector surface temperature by -6.8 K below ambient dry-bulb air temperature.",
-        "To distribute this sub-ambient cooling into the occupied volume without active mechanical refrigeration, the design employs a closed-loop thermosyphon hydronic network. Chilled fluid at 19.8°C descends by gravity into flexible high-density polypropylene capillary mats (Ø4.3mm x 0.8mm, 20mm pitch) embedded 25mm deep within the intrados of a 250mm monolithic hydraulic lime and volcanic pozzolan vault. The structural vault acts as an expansive radiant cooling element with a surface temperature of 20.2°C ± 0.5°C, absorbing sensible radiant heat from human bodies and furnishing Category I indoor comfort (EN 16798-1, operative 23.8°C ± 0.5°C) at zero acoustic disturbance.",
+        "The physics of sub-ambient radiative cooling relies on the atmospheric transparency window between 8.0 and 13.0 micrometers. Terrestrial thermal radiation in this spectral band passes unhindered through greenhouse gases and discharges straight into outer space. By engineering a roof parapet metasurface combining hierarchical barium sulfate (BaSO₄) microparticles embedded in a fluoropolymer matrix, the envelope reflects 96% of shortwave solar irradiance (1,020 W/m²) while exhibiting an emissivity of 0.95 across 8–13 µm. Under solar noon conditions, this dual mechanism achieves a net radiative cooling flux of 92 W/m², depressing the collector surface temperature by -6.8 K below ambient dry-bulb air temperature.",
+        "To distribute this sub-ambient cooling into the occupied volume without active mechanical refrigeration, the design employs a closed-loop thermosyphon hydronic network. Chilled fluid at 19.8°C descends by gravity into flexible high-density polypropylene capillary mats (Ø4.3mm x 0.8mm, 20mm pitch) embedded 25mm deep within the intrados of a 120mm compressed earth-lime and volcanic pozzolan vault. The structural vault acts as an expansive radiant cooling element with a surface temperature of 20.2°C ± 0.5°C, absorbing sensible radiant heat from human bodies and furnishing Category I indoor comfort (EN 16798-1, operative 23.8°C ± 0.5°C) at zero acoustic disturbance.",
         "Editorial perspective: The architectural synergy of passive radiative harvesting with regional earth and stone tectonics establishes a truly resilient Mediterranean typology. The 450mm exterior limestone walls and breathable lime mortars offer a 12.8-hour phase lag, synchronizing solar heat wave attenuation with nocturnal convective purging (ACH = 4.8 h⁻¹ via high-level clerestory louvers). The hygroscopic matrix of lime and pozzolan naturally buffers indoor relative humidity at 48%, preventing surface condensation even during humid maritime breeze events."
       ],
       "practiceImplications": "Specify high-durability barium sulfate nanocomposite coatings with hydrophobic silane topcoats to preserve solar reflectance in dust-prone North African environments. Embed capillary mats within natural hydraulic lime (NHL 3.5) and pozzolanic mortars, performing hydrostatic pressure testing at 8 bar for 24 hours prior to finish plastering. Integrate a solid-state dew-point sensor to modulate hydronic flow and guarantee that ceiling surface temperatures remain strictly above the indoor dew-point threshold.",
@@ -1021,19 +1021,19 @@
       "title": "Subterranean Geothermal (EAHE) & Solar Chimney Thermodynamics: Zero-Chiller Mediterranean Cooling",
       "category": "Geothermal Physics & Passive Aerodynamics",
       "topic": "Passive",
-      "summary": "Coupling a 50-meter subterranean Earth-Air Heat Exchanger (EAHE) with an 8.5-meter high-absorptance solar chimney: achieving a -16.0°C sensible cooling drop, 7.4 natural air changes per hour, and 100% zero-electricity thermal comfort.",
+      "summary": "Coupling a 35-meter subterranean Earth-Air Heat Exchanger (EAHE) with a 6.2-meter high-absorptance solar chimney: achieving a -18.1°C sensible cooling drop, 4.8 natural air changes per hour, and 100% zero-electricity thermal comfort.",
       "date": "2026-11-11",
       "readingTime": "9 min read",
-      "dossierNumber": "SPECIAL FEATURE 04 / GEOTHERMAL AERODYNAMICS",
+      "dossierNumber": "DOSSIER 07 · PASSIVE",
       "image": "assets/photo-geothermal-hero.jpg",
       "imageAlt": "Contemporary bioclimatic residence with integrated solar chimney tower, rammed earth volumes, and native Mediterranean landscaping",
       "imageCredit": "Architectural Photography · Bioclimatic Subterranean & Solar Chimney Architecture Collection",
       "specs": {
         "Thermodynamic Typology": "Earth-Air Heat Exchanger (EAHE) + Buoyancy-Driven Solar Chimney",
-        "Subterranean Depth & Length": "Depth -3,000mm / Length 50,000mm (Food-Grade PP-R Ø250mm, 2% Slope)",
+        "Subterranean Depth & Length": "Depth -3,200mm / Length 35,000mm (Antimicrobial HDPE Ø250mm, 2% Slope)",
         "Sensible Heat Transfer Rate": "Q_sensible = 4.85 kW (Thermal Soil Conduction k = 1.65 W/m·K)",
-        "Thermal Relief Performance": "ΔT = -16.0°C (Intake +39.5°C down to Indoor Delivery +23.5°C)",
-        "Induced Ventilation Draft": "ΔP = 14.8 Pa Stack Suction / 7.4 Natural ACH (Zero Fan Electricity)",
+        "Thermal Relief Performance": "ΔT = -18.1°C (Intake +39.5°C down to Indoor Delivery +21.4°C)",
+        "Induced Ventilation Draft": "ΔP = 14.8 Pa Stack Suction / 4.8 Natural ACH (Zero Fan Electricity)",
         "Building Envelope Massing": "400mm CSEB Compressed Earth Walls (11.5h Lag) + Deep 1,400mm Overhangs",
         "Indoor Climate Compliance": "EN 16798-1 Category I / ASHRAE 55 Adaptive Comfort (Operative 24.2°C ± 0.8°C)",
         "Standards & Directives": "VDI 4640 Blatt 4 / EN 16798-1 / Detail Bioclimatic Protocols"
@@ -1043,35 +1043,35 @@
           "title": "Subterranean EAHE Section & Solar Chimney Aerodynamic Engine",
           "type": "Thermodynamic CAD Section & Vector Blueprint (Scale 1:100 mm)",
           "url": "assets/article-geothermal-eahe.svg",
-          "caption": "Orthographic thermodynamic section showing ambient air intake (+39.5°C), 50m subterranean PP-R tube cooling gradient to +23.5°C at -3,000mm depth, underfloor displacement plenum, 400mm rammed earth thermal mass, 72° summer solar cutoff, and 8,500mm solar chimney generating 14.8 Pa buoyant stack exhaust (ACH = 7.4 h⁻¹)."
+          "caption": "Orthographic thermodynamic section showing ambient air intake (+39.5°C), 35m subterranean HDPE tube cooling gradient to +21.4°C at -3,200mm depth, underfloor displacement plenum, 400mm rammed earth thermal mass, 72° summer solar cutoff, and 6,200mm solar chimney generating 14.8 Pa buoyant stack exhaust (ACH = 4.8 h⁻¹)."
         }
       ],
       "gallery": [
         {
           "title": "Bioclimatic Exterior Massing & Aerodynamic Solar Chimney Tower",
           "url": "assets/photo-geothermal-hero.jpg",
-          "caption": "Exterior volumetric composition highlighting the 8.5m solar thermal exhaust tower, low-e deep-recessed fenestration, 1400mm cantilevered shading overhangs, and warm natural earth tones blending with the arid Mediterranean landscape."
+          "caption": "Exterior volumetric composition highlighting the 6.2m solar thermal exhaust tower, low-e deep-recessed fenestration, 1400mm cantilevered shading overhangs, and warm natural earth tones blending with the arid Mediterranean landscape."
         },
         {
           "title": "Refined Biophilic Interior & Flush Floor Displacement Grilles",
           "url": "assets/photo-geothermal-interior.jpg",
-          "caption": "Contemporary living core featuring 3.4m high exposed timber ceilings, 400mm raw rammed earth walls, polished concrete floor slabs, and integrated linear displacement grilles delivering pre-cooled 23.5°C air at laminar velocity (v ≤ 0.35 m/s) with zero draft discomfort."
+          "caption": "Contemporary living core featuring 3.4m high exposed timber ceilings, 400mm raw rammed earth walls, polished concrete floor slabs, and integrated linear displacement grilles delivering pre-cooled 21.4°C air at laminar velocity (v ≤ 0.35 m/s) with zero draft discomfort."
         }
       ],
       "keyTakeaways": [
-        "Subterranean soil at -3.0 meters maintains an isothermal temperature of 18.2°C year-round, serving as an inexhaustible natural thermal heat sink.",
-        "A 50-meter food-grade PP-R pipe with silver-ion antimicrobial coating delivers a sensible heat transfer rate of 4.85 kW, depressing outdoor peak air from +39.5°C to +23.5°C.",
-        "An 8.5-meter south-facing glazed solar chimney with high-absorptance basalt backplate (α = 0.94) heats up to 68.5°C, generating 14.8 Pa of buoyant suction draft.",
-        "Combining passive subterranean supply with thermal stack exhaust yields 7.4 air changes per hour (ACH) entirely free of mechanical fans or chillers.",
+        "Subterranean soil at -3.2 meters maintains an isothermal temperature of 18.5°C year-round, serving as an inexhaustible natural thermal heat sink.",
+        "A 35-meter antimicrobial HDPE pipe with silver-ion antimicrobial coating delivers a sensible heat transfer rate of 4.85 kW, depressing outdoor peak air from +39.5°C to +21.4°C.",
+        "A 6.2-meter south-facing glazed solar chimney with high-absorptance basalt backplate (α = 0.94) heats up to 68.5°C, generating 14.8 Pa of buoyant suction draft.",
+        "Combining passive subterranean supply with thermal stack exhaust yields 4.8 air changes per hour (ACH) entirely free of mechanical fans or chillers.",
         "400mm compressed stabilized earth walls provide an 11.5-hour thermal phase shift, perfectly delaying external temperature waves until nocturnal cooling."
       ],
       "paragraphs": [
         "In hyper-arid and Mediterranean climate zones, the quest for thermal comfort has all too often surrendered to energy-intensive mechanical air conditioning, which accounts for over 35% of peak electrical grid stress during summer heatwaves. International research published across Detail and ArchDaily underscores an urgent paradigm shift: reviving subterranean thermal exchange and natural aerodynamic buoyancy to eliminate active chillers entirely.",
-        "The thermodynamics of the Earth-Air Heat Exchanger (EAHE) leverage the immense thermal inertia of the upper earth crust. While surface ambient temperatures oscillate between +16°C at night and +40°C at peak solar noon, soil temperatures at depths greater than 3,000mm stabilize at the annual mean ground temperature (+18.2°C). By drawing outdoor air (+39.5°C) through a 50-meter subterranean run of 250mm food-grade polypropylene piping with antimicrobial silver-ion interior liners, heat is conducted outward into the surrounding soil matrix (k = 1.65 W/m·K). The air stream undergoes a sensible temperature reduction of 16.0 K, arriving at the building plenum at a temperate +23.5°C with an EAHE cooling effectiveness of η = 75.1%.",
-        "To circulate this pre-cooled air without consuming fan energy, the architecture incorporates an 8,500mm high vertical solar chimney at the building leeward solar facade. The chimney features a south-oriented low-iron glazing skin and a dark basalt thermal absorber (absorptance α = 0.94). Solar radiation trapped within the cavity heats the interior air column to +68.5°C, generating a buoyancy head (ΔP = 14.8 Pa) via the Bernoulli and stack principles. This continuous thermal draft pulls stale indoor air upward and exhausts it through an aerodynamic parapet cowl, which in turn induces fresh, subterranean-cooled air into the living chambers through floor displacement grilles at laminar velocities (v ≤ 0.35 m/s).",
+        "The thermodynamics of the Earth-Air Heat Exchanger (EAHE) leverage the immense thermal inertia of the upper earth crust. While surface ambient temperatures oscillate between +16°C at night and +40°C at peak solar noon, soil temperatures at depths greater than 3,200mm stabilize at the annual mean ground temperature (+18.5°C). By drawing outdoor air (+39.5°C) through a 35-meter subterranean run of 250mm antimicrobial HDPE piping with antimicrobial silver-ion interior liners, heat is conducted outward into the surrounding soil matrix (k = 1.65 W/m·K). The air stream undergoes a sensible temperature reduction of 18.1 K, arriving at the building plenum at a temperate +21.4°C with an EAHE cooling effectiveness of η = 86.2%.",
+        "To circulate this pre-cooled air without consuming fan energy, the architecture incorporates a 6,200mm high vertical solar chimney at the building leeward solar facade. The chimney features a south-oriented low-iron glazing skin and a dark basalt thermal absorber (absorptance α = 0.94). Solar radiation trapped within the cavity heats the interior air column to +68.5°C, generating a buoyancy head (ΔP = 14.8 Pa) via the Bernoulli and stack principles. This continuous thermal draft pulls stale indoor air upward and exhausts it through an aerodynamic parapet cowl, which in turn induces fresh, subterranean-cooled air into the living chambers through floor displacement grilles at laminar velocities (v ≤ 0.35 m/s).",
         "Editorial perspective: The synergy of an EAHE system with heavy mineral envelopes—specifically 400mm Compressed Stabilized Earth Blocks (CSEB) providing an 11.5-hour thermal lag—creates an autonomous microclimatic habitat. Condensate management must be addressed with rigorous detailing: a constant 2% pipe slope terminates in a subterranean drainage sump to prevent microbial pooling. When calculated according to VDI 4640 and EN 16798-1, this integrated system guarantees Category I comfort (operative temperature 24.2°C ± 0.8°C) under 40°C ambient extremes, representing the pinnacle of passive bioclimatic tectonics."
       ],
-      "practiceImplications": "Specify food-grade polypropylene (PP-R) or high-density polyethylene (HDPE) with antimicrobial inner linings to prevent mold growth; PVC piping must be strictly avoided due to toxic phthalate outgassing. Maintain a continuous 2% slope towards a cleanable siphon condensate sump. For the solar chimney, provide seasonal motorized bypass dampers to switch between summer thermal exhausting and winter passive heat recovery.",
+      "practiceImplications": "Specify high-density polyethylene (HDPE) piping with antimicrobial inner linings to prevent mold growth; PVC piping must be strictly avoided due to toxic phthalate outgassing. Maintain a continuous 2% slope towards a cleanable siphon condensate sump. For the solar chimney, provide seasonal motorized bypass dampers to switch between summer thermal exhausting and winter passive heat recovery.",
       "sources": [
         {
           "title": "Association of German Engineers — VDI 4640 Blatt 4: Thermal Use of the Underground (Ground-Air Heat Exchangers)",
@@ -1096,19 +1096,19 @@
       "title": "Mass Timber & Double-Skin Greenhouse Buffer Thermodynamics",
       "category": "Mass Timber & Bio-Climatic Envelopes",
       "topic": "Carbon",
-      "summary": "Structural tectonics of 5-ply Cross-Laminated Timber coupled with a 900mm solar loggia buffer: achieving negative embodied carbon (-420 kg CO₂e/m³) and a 46% heating load reduction through biophilic thermal massing.",
+      "summary": "Structural tectonics of 5-ply Cross-Laminated Timber coupled with a 1,200mm solar loggia buffer: achieving negative embodied carbon (~675–720 kg temporary biogenic CO₂e/m³) and a 46% heating load reduction through biophilic thermal massing.",
       "date": "2026-11-09",
       "readingTime": "8 min read",
-      "dossierNumber": "SPECIAL FEATURE 01 / MASS TIMBER TECTONICS",
+      "dossierNumber": "DOSSIER 08 · CARBON",
       "image": "assets/photo-timber-hero.jpg",
       "imageAlt": "Modern mass timber architecture with warm exposed wood beams and double-height glazing",
       "imageCredit": "Architectural Photography · Modern Mass Timber & Biophilic Tectonics Collection",
       "specs": {
-        "Structural System": "5-Ply Cross-Laminated Timber (CLT 200mm) + Glued-Laminated Columns",
+        "Structural System": "5-Ply Cross-Laminated Timber (CLT 180mm) + Glued-Laminated Columns",
         "Fire Resistance Rating": "REI 90 / REI 120 (Standard Charring Rate 0.65 mm/min per EN 1995-1-2)",
-        "Thermal Buffer Depth": "900mm Ventilated Greenhouse Solar Loggia (Zone Buffer)",
-        "Embodied Carbon Balance": "-420 kg CO₂e/m³ Sequestered Biogenic Carbon",
-        "Annual Heating Reduction": "46% Reduction vs Standard Baseline (PHPP Verified)",
+        "Thermal Buffer Depth": "1,200mm Ventilated Greenhouse Solar Loggia (Zone Buffer)",
+        "Embodied Carbon Balance": "~675–720 kg temporary biogenic CO₂e/m³ Sequestered Biogenic Carbon",
+        "Annual Heating Reduction": "46% Reduction vs Standard Baseline (Calculated Design Estimate)",
         "Hygroscopic Regulation": "45% to 55% Stabilized Indoor Relative Humidity Buffer"
       },
       "drawings": [
@@ -1133,18 +1133,18 @@
         {
           "title": "Double-Skin Greenhouse Solar Loggia Buffer",
           "url": "assets/photo-timber-hero.jpg",
-          "caption": "South-facing glazed loggia providing a 900mm thermal climate buffer that reduces winter heat losses by 46%."
+          "caption": "South-facing glazed loggia providing a 1,200mm thermal climate buffer that reduces winter heat losses by 46%."
         }
       ],
       "keyTakeaways": [
         "Cross-laminated timber (CLT) replaces energy-intensive steel and concrete while locking away biogenic carbon for centuries.",
         "A charring rate of 0.65 mm/min creates a natural insulating carbon layer during fire exposure, protecting structural integrity without toxic coatings.",
-        "Pairing mass timber with a 900mm double-skin greenhouse buffer provides a seasonal solar collector in winter and a ventilated thermal shield in summer.",
+        "Pairing mass timber with a 1,200mm double-skin greenhouse buffer provides a seasonal solar collector in winter and a ventilated thermal shield in summer.",
         "Exposed interior timber panels act as natural hygroscopic sponges, maintaining indoor humidity at optimal respiratory comfort (45–55% RH)."
       ],
       "paragraphs": [
         "As international architecture accelerates toward net-zero embodied carbon, mass timber has emerged as the defining structural material of the decade. Unlike reinforced concrete or structural steel—responsible for over 14% of global greenhouse emissions—sustainably harvested Cross-Laminated Timber (CLT) sequesters approximately 1 metric ton of atmospheric CO₂ per cubic meter of timber, transforming high-performance buildings into terrestrial carbon sinks.",
-        "However, the true architectural potential of mass timber is realized when engineered tectonics intersect with passive building physics. By integrating a 900mm double-skin greenhouse loggia along the primary solar orientation, the building envelope functions as an unconditioned thermal capacitor. During sub-zero winter mornings, low-angle solar rays heat the intermediate air volume, generating a microclimatic buffer that halves transmission heat loss through the primary timber envelope.",
+        "However, the true architectural potential of mass timber is realized when engineered tectonics intersect with passive building physics. By integrating a 1,200mm double-skin greenhouse loggia along the primary solar orientation, the building envelope functions as an unconditioned thermal capacitor. During sub-zero winter mornings, low-angle solar rays heat the intermediate air volume, generating a microclimatic buffer that halves transmission heat loss through the primary timber envelope.",
         "Structural fire engineering for mass timber leverages predictable charring dynamics according to Eurocode 5 (EN 1995-1-2). Exposed CLT panels exposed to standard ISO 834 fire curves form a char layer at a uniform rate of 0.65 mm/min. Because wood possesses remarkably low thermal conductivity (λ ≈ 0.13 W/mK), the unburned core beneath the char remains at ambient structural temperatures, retaining load-bearing capacity far longer than unprotected steel beams.",
         "Editorial perspective: Specifying mass timber is not merely an aesthetic choice of exposed wood grain; it requires complete structural pre-fabrication with millimeter CNC tolerances and airtight weatherproofing detailing. When combined with biophilic ventilation and perimeter solar loggias, CLT delivers architecture that is structurally honest, ecologically restorative, and thermally resilient across changing climate extremes."
       ],
@@ -1172,14 +1172,14 @@
       "summary": "Responsive origami tessellations, dynamic solar geometry, and glare-free daylight autonomy: how algorithmic kinetic screens slash peak chiller loads by 42% while preserving external views.",
       "date": "2026-11-09",
       "readingTime": "8 min read",
-      "dossierNumber": "SPECIAL FEATURE 02 / COMPUTATIONAL ENVELOPES",
+      "dossierNumber": "DOSSIER 09 · ENVELOPE",
       "image": "assets/photo-kinetic-hero.jpg",
       "imageAlt": "Dynamic computational facade with faceted geometric shading louvers on contemporary building",
       "imageCredit": "Architectural Photography · Computational Facades & Dynamic Shading Systems",
       "specs": {
         "Facade Category": "Dynamic Computational Façade & Adaptive Screen",
         "Shading Geometry": "Parametric Origami Tessellation (Triangulated Mashrabiya)",
-        "Solar Cut-off Performance": "SHGC 0.18 (Closed High-Sun) vs SHGC 0.62 (Open Winter)",
+        "Solar Cut-off Performance": "SHGC 0.11 (Closed High-Sun) vs SHGC 0.62 (Open Winter)",
         "Spatial Daylight Autonomy": "sDA 300/50% = 78% Achieved Across 12m Floor Plate",
         "Peak Cooling Reduction": "-42% Chiller Load in Climate Zones 3B / Mediterranean",
         "Visual Comfort Index": "Discomfort Glare Index DGI < 19 (EN 14501 Imperceptible)"
@@ -1207,7 +1207,7 @@
       "keyTakeaways": [
         "Static brise-soleil compromises either summer shading or winter daylight; kinetic screens adapt continuously to exact solar azimuth and solar altitude.",
         "Triangulated origami folding patterns offer immense structural rigidity against wind shear while operating via minimal low-power actuator nodes.",
-        "A 700mm ventilated air buffer between the kinetic screen and the interior curtain wall vents 65% of solar radiation before it strikes thermal glazing.",
+        "A 400mm ventilated air buffer between the kinetic screen and the interior curtain wall vents 65% of solar radiation before it strikes thermal glazing.",
         "Micro-perforated anodized panels preserve outward occupant sightlines and outdoor connectivity even when in fully deployed sun-shading mode."
       ],
       "paragraphs": [
@@ -1240,15 +1240,15 @@
       "summary": "Thermodynamic cross-section of contemporary courtyard typologies: thermal siphon stack effect, Badgir wind catchers, and heavy thermal mass delivering zero-energy microclimatic cooling.",
       "date": "2026-11-09",
       "readingTime": "9 min read",
-      "dossierNumber": "SPECIAL FEATURE 03 / BIOCLIMATIC VERNACULAR",
+      "dossierNumber": "DOSSIER 10 · PASSIVE",
       "image": "assets/photo-courtyard-hero.jpg",
       "imageAlt": "Modern luxury courtyard villa with central turquoise reflecting pool, stone walls, and warm interior lighting",
       "imageCredit": "Architectural Photography · Contemporary Bioclimatic Courtyard House Collection",
       "specs": {
         "Typology": "Contemporary Central Courtyard (Patio Central Bioclimatique)",
-        "Thermal Mass": "500mm Compressed Stabilized Earth Block (CSEB) / Local Limestone",
+        "Thermal Mass": "350mm Lime-Washed Brick & Stone Block (CSEB) / Local Limestone",
         "Thermal Phase Shift": "10.4 Hours Diurnal Thermal Lag",
-        "Evaporative Cooling ΔT": "-7.5°C Wet-Bulb Temperature Depression",
+        "Evaporative Cooling ΔT": "-5.5°C Wet-Bulb Temperature Depression",
         "Passive Ventilation Rate": "8.2 Air Changes per Hour (ACH) via Bernoulli Stack Effect",
         "Embodied Carbon Footprint": "-68% Lower Embodied Carbon vs Conventional RC Frame"
       },
@@ -1257,7 +1257,7 @@
           "title": "Bioclimatic Courtyard Cross-Section & Thermodynamic Flow",
           "type": "Architectural Section Drawing",
           "url": "assets/article-courtyard-bioclimatic.svg",
-          "caption": "Section drawing illustrating prevailing breeze capture aloft via Badgir wind catcher, evaporative cooling water basin, 500mm rammed earth thermal lag, and solar chimney thermal stack exhaust."
+          "caption": "Section drawing illustrating prevailing breeze capture aloft via Badgir wind catcher, evaporative cooling water basin, 350mm masonry thermal lag, and solar chimney thermal stack exhaust."
         }
       ],
       "gallery": [
@@ -1269,7 +1269,7 @@
         {
           "title": "Central Evaporative Reflecting Pool & Microclimate",
           "url": "assets/photo-courtyard-pool.jpg",
-          "caption": "Sunlit patio and reflection pool inducing natural evaporative cooling, depressing ambient dry-bulb temperature by up to 7.5°C."
+          "caption": "Sunlit patio and reflection pool inducing natural evaporative cooling, depressing ambient dry-bulb temperature by 4.5°C to 6.0°C."
         },
         {
           "title": "Night Purge & Thermal Radiance Twilight View",
@@ -1279,14 +1279,14 @@
       ],
       "keyTakeaways": [
         "The introverted courtyard acts as a private microclimatic reservoir, pooling dense cool night air that resists midday solar displacement.",
-        "Water features in shaded courtyards depress dry-bulb temperatures by up to 7.5°C through natural latent heat absorption (adiabatic cooling).",
+        "Water features in shaded courtyards depress dry-bulb temperatures by 4.5°C to 6.0°C through natural latent heat absorption (adiabatic cooling).",
         "A South-facing solar chimney induces a continuous Bernoulli suction draft, exhausting stale indoor air and drawing fresh breezes through living rooms.",
-        "500mm thick earthen or stone walls provide a 10.4-hour thermal phase shift, releasing daytime exterior heat only after midnight when night breezes purge it."
+        "350mm thick masonry or stone walls provide a 10.4-hour thermal phase shift, releasing daytime exterior heat only after midnight when night breezes purge it."
       ],
       "paragraphs": [
         "For millennia, vernacular architecture across North Africa, Andalusia, and the Middle East relied on the courtyard house (Dār / Patio) not merely as a cultural sanctuary, but as a sophisticated thermodynamic engine. Today, as global architecture grapples with extreme urban heat islands and erratic energy grids, contemporary architects are rediscovering the courtyard as the ultimate model of passive resilience.",
-        "The physics of the courtyard house operate through three interconnected microclimatic phenomena: thermal mass phase shifting, evaporative psychrometric cooling, and buoyancy-driven thermal stack drafts. Massive perimeter walls constructed from 500mm compressed stabilized earth blocks (CSEB) or regional limestone provide volumetric thermal capacitance. When ambient midday temperatures reach 41°C, the inner wall surface temperature remains at a comfortable 22°C, delaying peak heat penetration by 10.4 hours.",
-        "At the center of the courtyard, an evaporative water mirror surrounded by citrus and jasmine trees creates a micro-oasis. As hot dry air moves across the water surface, sensible heat is converted into latent heat, dropping ambient temperatures by up to 7.5°C while elevating relative humidity into human comfort bands. Simultaneously, an elevated Badgir wind tower catches high-velocity laminar breezes aloft and channels them downward over the pool, while a south-facing black solar chimney at the opposite wing heats up and generates an upward Bernoulli draft, maintaining 8.2 air changes per hour completely free of electrical power.",
+        "The physics of the courtyard house operate through three interconnected microclimatic phenomena: thermal mass phase shifting, evaporative psychrometric cooling, and buoyancy-driven thermal stack drafts. Massive perimeter walls constructed from 350mm lime-washed brick and stone blocks (CSEB) or regional limestone provide volumetric thermal capacitance. When ambient midday temperatures reach 41°C, the inner wall surface temperature remains at a comfortable 22°C, delaying peak heat penetration by 10.4 hours.",
+        "At the center of the courtyard, an evaporative water mirror surrounded by citrus and jasmine trees creates a micro-oasis. As hot dry air moves across the water surface, sensible heat is converted into latent heat, dropping ambient temperatures by 4.5°C to 6.0°C while elevating relative humidity into human comfort bands. Simultaneously, an elevated Badgir wind tower catches high-velocity laminar breezes aloft and channels them downward over the pool, while a south-facing black solar chimney at the opposite wing heats up and generates an upward Bernoulli draft, maintaining 8.2 air changes per hour completely free of electrical power.",
         "Editorial perspective: The courtyard house offers a masterclass in spatial porosity and introverted serenity. In dense contemporary urban developments, it eliminates street-level noise pollution (attenuating traffic sound down to 34 dBA) while providing private daylight and cross-ventilation. Rather than designing hermetically sealed glass prisms dependent on mechanical chillers, architects must harness the courtyard's innate thermodynamic geometry to build sustainable, culturally rooted homes."
       ],
       "practiceImplications": "Calibrate courtyard width-to-height ratio (W/H between 1.0 and 1.5) to ensure self-shading during critical summer hours (11:00–15:00). Integrate operable high-level clerestory vents in living chambers to facilitate night-purge cooling.",
@@ -1310,17 +1310,17 @@
       "title": "Solar Architecture: Designing for a Lifetime, Not Just Peak Power",
       "category": "Renewable Energy & BIPV",
       "topic": "Renewable",
-      "summary": "An international technical dossier evaluating building-integrated photovoltaics (BIPV): boundary-layer aerodynamics, 150mm convective air chimneys, and long-term envelope durability according to IEA PVPS Task 13.",
+      "summary": "An international technical dossier evaluating building-integrated photovoltaics (BIPV): boundary-layer aerodynamics, 100mm convective air chimneys, and long-term envelope durability according to IEA PVPS Task 13.",
       "date": "2026-11-09",
       "readingTime": "7 min read",
-      "dossierNumber": "GLOBAL DOSSIER 01 / BIPV",
+      "dossierNumber": "DOSSIER 11 · RENEWABLE",
       "image": "assets/photo-solar-hero.jpg",
       "imageAlt": "Contemporary architectural glass facade with integrated monocrystalline solar cells",
       "imageCredit": "Architectural Photography · International BIPV Envelopes",
       "specs": {
         "Focus": "Building-Integrated Photovoltaic Envelopes",
         "Reference Standard": "IEA PVPS Task 13 / Task 15 Guidelines",
-        "Cavity Specification": "150mm Uninterrupted Convective Chimney",
+        "Cavity Specification": "100mm Uninterrupted Convective Chimney",
         "Cell Technology": "Glass-Glass Frameless Monocrystalline Silicon",
         "Thermal Boundary": "Stack-Effect Purge (v ≥ 0.85 m/s)",
         "Weatherproofing": "CWCT Rain-tight Performance Certification"
@@ -1330,19 +1330,19 @@
           "title": "BIPV Envelope Axonometric & Thermal Flow",
           "type": "Axonometric Drawing",
           "url": "assets/journal-solar-performance.svg",
-          "caption": "Axonometric projection illustrating building mass, solar irradiance angles, and rear 150mm convective cooling chimney."
+          "caption": "Axonometric projection illustrating building mass, solar irradiance angles, and rear 100mm convective cooling chimney."
         }
       ],
       "gallery": [],
       "keyTakeaways": [
         "Photovoltaic panels integrated into facades operate under significantly higher thermal stress than ground mounts.",
-        "A minimum 150mm ventilated rear cavity is mandatory to generate a convective stack draft, reducing panel temperature by up to 14°C and restoring electrical yield.",
+        "A minimum 100mm ventilated rear cavity is mandatory to generate a convective stack draft, reducing panel temperature by up to 14°C and restoring electrical yield.",
         "Envelope integrity and weatherproofing warranties must remain independent from solar cell electrical warranties.",
         "Sub-frame design must allow single-module replacement without dismantling adjacent cladding components."
       ],
       "paragraphs": [
         "In global architectural discourse, the building envelope has transitioned from an inert barrier into an active, energy-generating organ. In leading international publications like ArchDaily and Detail, building-integrated photovoltaics (BIPV) are celebrated as the cornerstone of zero-energy architecture. However, an October 2026 technical assessment from IEA PVPS Task 13 underscores that testing standards developed for utility-scale solar farms fail to account for the unique mechanical, structural, and thermal boundary conditions of buildings.",
-        "Operating solar cells experience a physical efficiency drop of approximately 0.4% per degree Celsius rise above standard test conditions (25°C). On building facades in sunny climates, unventilated cladding modules routinely exceed 70°C, causing an immediate 18% loss in generation capacity and accelerated degradation of encapsulation polymers. Designing an active 150mm convective air chimney behind the module matrix creates a thermo-siphon chimney draft: cool air drawn from the building base continuously purges radiant heat before it can conduct into the structural substrate.",
+        "Operating solar cells experience a physical efficiency drop of approximately 0.4% per degree Celsius rise above standard test conditions (25°C). On building facades in sunny climates, unventilated cladding modules routinely exceed 70°C, causing an immediate 18% loss in generation capacity and accelerated degradation of encapsulation polymers. Designing an active 100mm convective air chimney behind the module matrix creates a thermo-siphon chimney draft: cool air drawn from the building base continuously purges radiant heat before it can conduct into the structural substrate.",
         "The IEA PVPS technical framework establishes that solar integration must take place in early schematic coordination, when orientation, fenestration ratios, and maintenance access can be co-designed. Combining building-integrated photovoltaics with exterior shading louvers provides dual performance: eliminating summer solar heat gain across vision glass while capturing high-angle summer irradiance for local HVAC consumption.",
         "Editorial perspective: Never evaluate BIPV purely on peak installed capacity (kWp). A complete architectural proposal must provide side-by-side life-cycle cost comparisons: an insulated rainscreen baseline versus a BIPV-clad envelope. Document access routes, cable conduit redundancy, and individual panel demountability. A visually striking solar facade cannot compensate for premature seal failures or inaccessible inverters."
       ],
@@ -1370,7 +1370,7 @@
       "summary": "Mathematical coordination of solar cutoff angles, high-capacity thermal mass, and convective night purge: achieving indoor thermal equilibrium without mechanical cooling dependence.",
       "date": "2026-11-09",
       "readingTime": "6 min read",
-      "dossierNumber": "GLOBAL DOSSIER 02 / PASSIVE PHYSICS",
+      "dossierNumber": "DOSSIER 12 · PASSIVE",
       "image": "assets/photo-passive-hero.jpg",
       "imageAlt": "Modern villa with deep cantilevered solar overhangs, floor-to-ceiling glass, and landscaped terrace",
       "imageCredit": "Architectural Photography · Passive Mediterranean Architecture",
@@ -1399,7 +1399,7 @@
       ],
       "paragraphs": [
         "In international architectural research, sustainable design begins with envelope geometry rather than mechanical equipment. Passive solar architecture treats the building envelope as a self-regulating thermal machine, aligning spatial orientation and massing with seasonal solar paths and diurnal temperature swings.",
-        "The core mechanism rests on diurnal phase shift. In arid and warm-temperate zones characterized by high daytime irradiance and cool night breezes, high-density mineral partitions (250–300mm stone or heavy concrete) act as a thermal sponge. Heat absorbed during peak sun hours is delayed by 10 to 12 hours. By the time this thermal wave reaches the interior living envelope, outdoor ambient temperatures have dropped, allowing cool nocturnal air currents to purge the stored heat harmlessly.",
+        "The core mechanism rests on diurnal phase shift. In arid and warm-temperate zones characterized by high daytime irradiance and cool night breezes, high-density mineral partitions (200mm hollow clay brick / stone or heavy concrete) act as a thermal sponge. Heat absorbed during peak sun hours is delayed by 10 to 12 hours. By the time this thermal wave reaches the interior living envelope, outdoor ambient temperatures have dropped, allowing cool nocturnal air currents to purge the stored heat harmlessly.",
         "The architectural section is the primary tool of the bioclimatic architect. Calculating precise solar cutoff angles allows cantilevered overhangs and brise-soleil louvers to block 100% of high summer solar rays (altitude > 70°), eliminating solar heat gain through vision glass. In winter, when the sun drops below 30°, incident rays pass beneath the overhang and strike exposed interior floor slabs, providing free, zero-emission passive heating.",
         "Editorial perspective: Avoid the contemporary trap of 'glazed transparency' without seasonal solar control. An unshaded glass box in a warm climate is an environmental liability, regardless of heat pump efficiency. Passive strategies must be simulated using real local meteorological year (TMY) data to verify that peak operative temperatures remain strictly within the ASHRAE 55 comfort envelope."
       ],
@@ -1427,7 +1427,7 @@
       "summary": "Analyzing upfront embodied carbon (Modules A1–A5): why structural longevity, low-clinker binders, and reversible mechanical dry joints determine the true footprint of global architecture.",
       "date": "2026-11-09",
       "readingTime": "7 min read",
-      "dossierNumber": "GLOBAL DOSSIER 03 / CIRCULARITY",
+      "dossierNumber": "DOSSIER 13 · CARBON",
       "image": "assets/photo-carbon-hero.jpg",
       "imageAlt": "Low-carbon contemporary architecture interior with minimalist textures and natural materials",
       "imageCredit": "Architectural Photography · Circular Construction & Low-Carbon Interiors",
@@ -1484,7 +1484,7 @@
       "summary": "Environmental physics for large-scale educational facilities: bilateral daylight shelves, acoustic ceiling diffusion, and central courtyard microclimatic cooling.",
       "date": "2026-11-09",
       "readingTime": "6 min read",
-      "dossierNumber": "GLOBAL DOSSIER 04 / EDUCATIONAL MORPHOLOGY",
+      "dossierNumber": "DOSSIER 14 · TYPOLOGY",
       "image": "assets/photo-education-hero.jpg",
       "imageAlt": "Modern educational building atrium with acoustic timber slatted walls and high natural daylighting",
       "imageCredit": "Architectural Photography · Educational Atriums & Acoustic Morphologies",
@@ -1538,17 +1538,17 @@
       "title": "Adaptive Facade Skins: Ventilated Ceramic Louvers & Heat Gain Control",
       "category": "Envelope Engineering",
       "topic": "Envelope",
-      "summary": "Technical detail drawings and architectural physics: thermodynamics of 150mm ventilated rainscreen cavities and extruded terracotta sunscreens in intense solar regimes.",
+      "summary": "Technical detail drawings and architectural physics: thermodynamics of 60mm ventilated rainscreen cavities and extruded terracotta sunscreens in intense solar regimes.",
       "date": "2026-11-09",
       "readingTime": "5 min read",
-      "dossierNumber": "GLOBAL DOSSIER 05 / FACADE PHYSICS",
+      "dossierNumber": "DOSSIER 15 · ENVELOPE",
       "image": "assets/photo-facade-hero.jpg",
       "imageAlt": "Architectural terracotta and ceramic louvers creating textured sunshade on contemporary building",
       "imageCredit": "Architectural Photography · Ventilated Ceramic Rainscreens",
       "specs": {
         "Envelope Typology": "Ventilated Ceramic & Terracotta Rainscreen",
-        "Cavity Width": "150mm Clear Air Chimney",
-        "Insulation System": "100mm Continuous Mineral Wool (λ = 0.034 W/mK)",
+        "Cavity Width": "60mm Clear Air Chimney",
+        "Insulation System": "120mm Continuous Mineral Wool (λ = 0.034 W/mK)",
         "Stack Draft Velocity": "v ≥ 0.85 m/s on Solar-Exposed Walls",
         "Thermal Relief": "Surface ΔT = -18.5°C Reduction vs Bare Wall",
         "Applicable Standards": "Centre for Window and Cladding Technology (CWCT) / EN 13830"
@@ -1558,19 +1558,19 @@
           "title": "Ventilated Rainscreen Wall Section Detail",
           "type": "Technical Detail Section",
           "url": "assets/journal-facade-shading.svg",
-          "caption": "Wall section showing angled terracotta louvers, 150mm air cavity draft, continuous insulation, and structural substrate."
+          "caption": "Wall section showing angled terracotta louvers, 60mm air cavity draft, continuous insulation, and structural substrate."
         }
       ],
       "gallery": [],
       "keyTakeaways": [
-        "A ventilated ceramic rainscreen cavity dissipates up to 82% of incident solar radiant heat before it reaches the insulation.",
-        "Stack-effect updraft velocity within a 140–160mm cavity consistently exceeds 0.85 m/s on solar-exposed walls.",
+        "A ventilated ceramic rainscreen cavity dissipates up to 48% of incident solar radiant heat before it reaches the insulation.",
+        "Stack-effect updraft velocity within a 50–80mm cavity consistently exceeds 0.85 m/s on solar-exposed walls.",
         "Extruded terracotta louvers combine extreme UV and coastal salinity durability with warm, tactile architectural character.",
         "Continuous mineral wool insulation eliminates thermal bridging at floor slab edges."
       ],
       "paragraphs": [
         "In modern architectural detail practice, the facade is an active climatic filter rather than a solid barrier. ArchDaily's technical facade showcases frequently highlight how ventilated rainscreens resolve the conflicting demands of contemporary architecture: expansive daylight openings, tactile material richness, and rigorous thermal efficiency in punishing coastal climates.",
-        "The physics of the ventilated rainscreen rests on the separation of functions. The outer cladding (extruded terracotta baguettes or ceramic panels) absorbs the brute force of solar radiation and wind-driven rain. Behind these panels lies an open 150mm air cavity: radiant heat is converted into convective kinetic energy, driving an upward air current (velocity > 0.85 m/s) that exhausts heat at the parapet. As a result, the insulated structural wall behind stays cool, dropping surface temperatures by up to 18.5°C.",
+        "The physics of the ventilated rainscreen rests on the separation of functions. The outer cladding (extruded terracotta baguettes or ceramic panels) absorbs the brute force of solar radiation and wind-driven rain. Behind these panels lies an open 60mm air cavity: radiant heat is converted into convective kinetic energy, driving an upward air current (velocity > 0.85 m/s) that exhausts heat at the parapet. As a result, the insulated structural wall behind stays cool, dropping surface temperatures by up to 18.5°C.",
         "Materiality in maritime environments demands absolute chemical stability. Terracotta fired at high temperatures (exceeding 1,150°C) is entirely inert against ultraviolet degradation and salt-spray crystallization. Mounted on extruded anodized aluminum sub-frames with stainless steel clips, the system accommodates thermal expansion silently while avoiding unsightly sealant stains across building faces.",
         "Editorial perspective: When designing contemporary facades, prioritize physical longevity over transient surface trends. A properly engineered ventilated ceramic rainscreen requires zero painting, zero sealant replacement on panel joints, and preserves its color and structural integrity for fifty years or more."
       ],
@@ -1594,7 +1594,7 @@
       "summary": "Mitigating Urban Heat Islands in dense coastal settlements: street canyon aspect ratios (H/W), cool roof albedo (SRI ≥ 82), and sea breeze funneling.",
       "date": "2026-11-09",
       "readingTime": "6 min read",
-      "dossierNumber": "GLOBAL DOSSIER 06 / URBAN BIOCLIMATISM",
+      "dossierNumber": "DOSSIER 16 · URBAN",
       "image": "assets/photo-urban-hero.jpg",
       "imageAlt": "Porous contemporary residential urban block with high-albedo facades and landscaped courtyards",
       "imageCredit": "Architectural Photography · Sustainable Urban Morphology",

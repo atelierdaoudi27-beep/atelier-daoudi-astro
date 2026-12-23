@@ -39,7 +39,7 @@
 
   <!-- Heavy Rear North Wall (Storage) -->
   <rect x="250" y="240" width="60" height="280" fill="#88927e" stroke="#292d27" stroke-width="2"/>
-  <text x="210" y="380" fill="#292d27" font-family="'Courier New', monospace" font-size="11" transform="rotate(-90 210,380)" font-weight="bold">INSULATED NORTH MASS (U = 0.22 W/m²K)</text>
+  <text x="210" y="380" fill="#292d27" font-family="'Courier New', monospace" font-size="11" transform="rotate(-90 210,380)" font-weight="bold">INSULATED NORTH MASS (U = 0.24 W/m²·K)</text>
 
   <!-- Roof Structure with Calibrated South Overhang -->
   <polygon points="210,240 980,240 980,270 940,270 940,260 250,260 250,240" fill="#3b5249" stroke="#292d27" stroke-width="2"/>
